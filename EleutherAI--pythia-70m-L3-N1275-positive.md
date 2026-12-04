@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-04)
+**Latest status:** VERIFIED (2026-12-04)
 
-> Retrospectively, the pole peaks on light words that characterize a person -- with, of, from, to, no, born, unable, low, age -- when the head is a common person noun or pronoun (patient, man/men, woman/women, boy(s), girl(s), parents, people, he/she) or the phrase is a fixed biography/legal collocation (years of age, were of ancestry, have no X, sentenced to, retirement from, was born, was unable), with strength highest for prototypical heads with characterizing complements. The same tokens stay at baseline with inanimate heads (table, floats, boxes, report, robot, desks), with place complements after non-privileged heads (fishermen/divers/children/students/soldiers/daughter/son of a place; divers from Malta), with definite full-NP subjects before born (The boy was born), and near the line for rare sea-occupation heads and concrete gear complements (firefighter with a helmet); non-English byte fragments and HTML tag boundaries form a separate light-fragment offshoot.
+> Retrospectively, the pole peaks on a light trigger word (with, of, from, to, no, born, unable, low, age) at the moment it completes a familiar person-involving formula: a characterizing, medical, legal or biographical phrase headed by or about a person (patient/woman/men with X, men/women of X, parents were of X descent, years of age, have/show no idea/remorse, sentenced/time to, retirement from X, was born/was unable with pronominal or indefinite subjects, from + origin with common human heads such as students/soldiers/men/children), with strength highest for pronominal subjects and prototypical complements. The same tokens stay at baseline in short single-clause controls with purely inanimate heads (table/house with, room of, letter to, printer/machine unable, idea born, prices low, There is no signal, report has no appendix), with definite full-NP subjects before born (The boy was born), with of + place after non-men/women heads (students/soldiers/children of + place), and with from + origin after rare sea-occupation heads (fishermen/divers); a repeated trigger or a second trigger deeper in a passage can push an otherwise weak peak over the line, concrete gear complements (firefighter with a helmet) straddle the line either way, and non-English byte fragments plus HTML '><' boundaries form a separate light-fragment offshoot.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-04 07:18 | [20261204T071841Z](EleutherAI--pythia-70m-L3-N1275-positive-20261204T071841Z), revises [20261204T063017Z](EleutherAI--pythia-70m-L3-N1275-positive-20261204T063017Z) | review | VERIFIED | 1.00 | 0.10 | Retrospectively, the pole peaks on a light trigger word (with, of, from, to, no, born,... |
 | 2026-12-04 06:30 | [20261204T063017Z](EleutherAI--pythia-70m-L3-N1275-positive-20261204T063017Z), revises [20261204T060022Z](EleutherAI--pythia-70m-L3-N1275-positive-20261204T060022Z) | review | NEEDS_REVISION | 0.82 | 0.10 | Retrospectively, the pole peaks on light words that characterize a person -- with, of,... |
 | 2026-12-04 06:00 | [20261204T060022Z](EleutherAI--pythia-70m-L3-N1275-positive-20261204T060022Z) | review | NEEDS_REVISION | 0.78 | 0.10 | The pole is broad: it fires on high-frequency grammatical/light tokens — 'with', 'of',... |
 

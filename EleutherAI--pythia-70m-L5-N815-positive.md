@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-02)
+**Latest status:** REJECTED (2026-12-04)
 
 > Retrospective and heavily length/accumulation-driven: this pole ramps up over a running clause and peaks on a closed-class binder (French whole-token preposition 'dans/sur/avec/à/de', a bare 'l', an English 'of/with/on/at/from/in/per/onto', a possessive ''s', an article after 'from'/'with') only when a substantial multi-token clause has already accumulated before it; its strongest single-input effect is the peak token itself (0.82-1.00 of the replacing-one-token effect at French 'dans'), it is near-zero on short English sentences regardless of how many prepositions they contain, and it fires on quoted/cited function words only in so far as the surrounding prose is long. It is not a lookahead unit (kurtosis 3.4, promoted set incoherent), and it is not the free-adjunct detector of N548+ (that pole stays low on lexically governed prepositions and fires at text start; this one fires strongest after long French prose).
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-04 07:32 | [20261204T073215Z](EleutherAI--pythia-70m-L5-N815-positive-20261204T073215Z), revises [20261202T123356Z](EleutherAI--pythia-70m-L5-N815-positive-20261202T123356Z) | review | REJECTED | 0.50 | 0.10 | Retrospective and heavily length/accumulation-driven: this pole ramps up over a... |
 | 2026-12-02 13:28 | [20261202T132837Z](EleutherAI--pythia-70m-L5-N815-positive-20261202T132837Z), revises [20261202T123356Z](EleutherAI--pythia-70m-L5-N815-positive-20261202T123356Z) | review | NEEDS_REVISION (self-reviewed) | 0.72 | 0.10 | Retrospective and heavily length/accumulation-driven: this pole ramps up over a... |
 | 2026-12-02 12:33 | [20261202T123356Z](EleutherAI--pythia-70m-L5-N815-positive-20261202T123356Z) | review | REJECTED (self-reviewed) | 0.55 | 0.10 | Retrospective: this pole fires on the closed-class function word that opens a nominal... |
 
