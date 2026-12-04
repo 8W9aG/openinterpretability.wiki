@@ -2,14 +2,16 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-30)
+**Latest status:** NEEDS_REVISION (2026-12-03)
 
-> A saturating GELU-dip pole whose pre-activation turns moderately negative when the current token leaves a phrase open and waiting for its head. In English the reliable trigger is a lowercase ' the' (or ' that'/' this', or the noun just after it) following a preposition or verb ('at the sky', 'into the town', 'from the shop'), and transitive verbs that await their object ('gave', 'saw', 'built', 'sold') also fire; text in other languages or scripts and dotted or camelCase code nearly always holds a firing sub-word piece. It is silent (peak below 0.04) on English text whose objects are only pronouns or bare nouns plus adverbs ('He looked at them now.', 'We walked into town today.'), on pronouns, intransitive verbs, adverbs, conjunctions, punctuation and sentence-initial capitals, and it stays near zero on phrases built from ' a', ' my', ' our' or ' their' plus an adjective ('She is a good teacher.'), because those push the pre-activation past the dip (below about -2).
+> Retrospective: the pole fires when the current token extends nominal material — reliably on the article ' the' and possessives ('my'/'our'/'his'/'their'), on stacked or coordinated adjectives, bare noun/adjective/gerund lists and spelled-out numerals, on the second piece of a fixed compound or name ('Kent-wood', 'Wild-ers', 'Coun-cils', 'Mathe-matical', 'Banking reform', 'create_-missing'), on strongly collocated continuations ('hearing on', 'are most', clause-linking 'that'/'what'), on non-English subword pieces, and on discourse interjections ('Yes'/'No'/'Maybe'). It stays near zero on short pronoun-subject clauses with a motion or perception verb and no article, possessive, adjective, compound, coordination, complementizer or interjection ('He looked at them now', 'We walked into town today', 'They looked under this'), on lone 'a' plus a single adjective ('She is a good teacher'), and on isolated conjunctions, prepositions, pronouns and punctuation.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-03 12:52 | [20261203T125213Z](EleutherAI--pythia-70m-L5-N1966-negative-20261203T125213Z), revises [20261130T045716Z](EleutherAI--pythia-70m-L5-N1966-negative-20261130T045716Z) | review | NEEDS_REVISION (self-reviewed) | 0.69 | 0.10 | Retrospective: the pole fires when the current token extends nominal material —... |
+| 2026-12-03 12:42 | [20261203T124226Z](EleutherAI--pythia-70m-L5-N1966-negative-20261203T124226Z), revises [20261130T045716Z](EleutherAI--pythia-70m-L5-N1966-negative-20261130T045716Z) | review | NEEDS_REVISION (self-reviewed) | 0.72 | 0.10 | Retrospective: the pole fires when the current token extends nominal material —... |
 | 2026-11-30 04:57 | [20261130T045716Z](EleutherAI--pythia-70m-L5-N1966-negative-20261130T045716Z), revises [20261130T044141Z](EleutherAI--pythia-70m-L5-N1966-negative-20261130T044141Z) | review | NEEDS_REVISION | 0.82 | 0.10 | A saturating GELU-dip pole whose pre-activation turns moderately negative when the... |
 | 2026-11-30 04:41 | [20261130T044141Z](EleutherAI--pythia-70m-L5-N1966-negative-20261130T044141Z), revises [20261130T042702Z](EleutherAI--pythia-70m-L5-N1966-negative-20261130T042702Z) | review | NEEDS_REVISION | 0.89 | 0.10 | A broad, saturating GELU-dip pole (fires at or near its 0.17 ceiling on about 40% of... |
 | 2026-11-30 04:27 | [20261130T042702Z](EleutherAI--pythia-70m-L5-N1966-negative-20261130T042702Z) | review | NEEDS_REVISION | 0.71 | 0.10 | A broad, saturating GELU-dip pole (near max on many tokens). In English it fires on... |

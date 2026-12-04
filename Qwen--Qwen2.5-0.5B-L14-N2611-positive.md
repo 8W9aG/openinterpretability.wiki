@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-11-16)
+**Latest status:** VERIFIED (2026-12-02)
 
 > Fires on text about cultivating crops or plants (agronomy/horticulture: fields, soil, fertilizer or pesticide application, irrigation, weeds competing with crops, plants grown under given conditions, harvests, drought, lawns): activation switches on at the first crop/plant-cultivation word and stays high over the following tokens of that clause, usually peaking on the verbs, prepositions, conjunctions and punctuation after the topic word (e.g. 'applied', 'for', 'under', 'during', 'and', '.') rather than on the topic noun itself; one short sentence is enough, no long context is required. It is weak (under about 30% of max) for livestock/animal husbandry and forestry/logging, and near zero for the same sentence frames about non-agricultural subjects (finance, plumbing, cell culture, computers, cooking, code).
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-02 23:23 | [20261202T232356Z](Qwen--Qwen2.5-0.5B-L14-N2611-positive-20261202T232356Z) | reevaluation | VERIFIED | 0.95 | 0.10 | Fires on text about cultivating crops or plants (agronomy/horticulture: fields, soil,... |
 | 2026-11-16 16:55 | [20261116T165503Z](Qwen--Qwen2.5-0.5B-L14-N2611-positive-20261116T165503Z) | reevaluation | VERIFIED | 0.95 | 0.9 | Fires on text about cultivating crops or plants (agronomy/horticulture: fields, soil,... |
 | 2026-10-23 07:02 | [20261023T070215Z](Qwen--Qwen2.5-0.5B-L14-N2611-positive-20261023T070215Z) | review | VERIFIED | 0.95 | 0.7 | Fires on text about cultivating crops or plants (agronomy/horticulture: fields, soil,... |
 

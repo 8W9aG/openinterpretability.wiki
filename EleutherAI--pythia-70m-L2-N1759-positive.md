@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-02)
+**Latest status:** REJECTED (2026-12-04)
 
 > A retrospective multi-word/boundary bridge detector, not a phrase-closer: it fires on the short function-word, punctuation or merged-token bridge that joins two contentful units - the preposition heading a bare locative/manner/benefit complement ('over medium heat', 'for taste', 'at sea level', 'to the corner shop'), the hyphen/apostrophe/pipe/comma/bigram break inside a compound or list, or a bare number or superlative mid-clause. Its scale tracks how compactly a single bridging token carries the whole transition relative to the anchor phrase: strongest when a lone short connector does the joining ('over a ... pan', 'Fitness FOR a', 'un\u2019ottima', 'non-fiction'), moderate on the same connectors in ordinary prose; it is not set by the head noun, and full-word or long-distance rewrites that dissolve the two-word merge drop it.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-04 02:58 | [20261204T025833Z](EleutherAI--pythia-70m-L2-N1759-positive-20261204T025833Z), revises [20261202T145341Z](EleutherAI--pythia-70m-L2-N1759-positive-20261202T145341Z) | review | REJECTED | 0.53 | 0.10 | A retrospective multi-word/boundary bridge detector, not a phrase-closer: it fires on... |
 | 2026-12-02 16:21 | [20261202T162151Z](EleutherAI--pythia-70m-L2-N1759-positive-20261202T162151Z), revises [20261202T145341Z](EleutherAI--pythia-70m-L2-N1759-positive-20261202T145341Z) | review | NEEDS_REVISION (self-reviewed) | 0.62 | 0.10 | A retrospective multi-word/boundary bridge detector, not a phrase-closer: it fires on... |
 | 2026-12-02 14:53 | [20261202T145341Z](EleutherAI--pythia-70m-L2-N1759-positive-20261202T145341Z) | review | REJECTED (self-reviewed) | 0.54 | 0.10 | A retrospective phrase-level 'qualifier/phrase-final delimiter' unit: it fires at the... |
 

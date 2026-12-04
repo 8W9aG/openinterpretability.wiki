@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-12-02)
+**Latest status:** NEEDS_REVISION (2026-12-04)
 
 > Fires on short, high-frequency, word/character-final pieces that close a unit at a boundary: the sentence-initial coordinators 'And'/'But' (its own maximum, before a space), the final piece of a split word ('sick|les', 'Bron|ze', 'Mac|le|od', 'less|ons', 'Cant|on|ment'), and the trailing UTF-8 continuation bytes of non-Latin characters. It is a 'this piece terminates a word/character, whitespace and a new clause are coming' feature, strongest at the start of a clause and weak-but-nonzero at any word end; single-token ordinary prose sits at a moderate baseline (~0.45) because it contains such word-final pieces.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-04 04:06 | [20261204T040624Z](EleutherAI--pythia-70m-L1-N1232-positive-20261204T040624Z), revises [20261202T122908Z](EleutherAI--pythia-70m-L1-N1232-positive-20261202T122908Z) | review | NEEDS_REVISION | 0.64 | 0.10 | Fires on short, high-frequency, word/character-final pieces that close a unit at a... |
 | 2026-12-02 13:27 | [20261202T132715Z](EleutherAI--pythia-70m-L1-N1232-positive-20261202T132715Z), revises [20261202T122908Z](EleutherAI--pythia-70m-L1-N1232-positive-20261202T122908Z) | review | REJECTED (self-reviewed) | 0.53 | 0.10 | Fires on short, high-frequency, word/character-final pieces that close a unit at a... |
 | 2026-12-02 12:29 | [20261202T122908Z](EleutherAI--pythia-70m-L1-N1232-positive-20261202T122908Z) | review | REJECTED (self-reviewed) | 0.48 | 0.10 | Fires on a subword token that does not begin its word — a continuation fragment... |
 

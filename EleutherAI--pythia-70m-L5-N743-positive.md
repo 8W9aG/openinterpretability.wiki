@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-30)
+**Latest status:** NEEDS_REVISION (2026-12-03)
 
-> Peaks (0.45-1.0 of max) on a number right after a quantity or statistics frame (less/more than, nearly, about, approximately, roughly, 'median/mean age (weight, height) of', 'aged N to M', 'took N'), and on a time or focus adverb (still, now, currently, only) right after a PERSON subject plus copula or auxiliary ('He is still', 'My brother is still', "I'm currently", 'We have only'); the same adverb after an inanimate subject ('It is still', 'The server is still') stays below 0.25. A weaker floor of about 0.3 comes only from the first '.' token of a text in any language or code (sentence end, 'Mr.', '3.5', 'foo.bar'; later full stops and '!', '?', ',' stay low) and from ' and' closing a clause; label or date numbers ('page 37', 'bus 37', 'version 5', 'in 1990'), unhedged numbers after action verbs ('ate six', 'costs 20', 'worked for 12 years') and texts with no '.' and none of these slots (code without dots, markup, lists, questions, exclamations) stay inactive.
+> Broad retrospective English-prose continuation signal: weakly to moderately active (about 0.25-0.45 of max) on most ordinary English sentences, including simple descriptions ('He is a tall man'), inanimate-subject clauses ('It is currently raining'), bare date or label numbers ('founded in 1990', 'page 14'), short questions, exclamations, and list fragments. It peaks strongest (about 0.6-1.0 of max) on restrictive, modal, or quantifying continuations that extend a long prior context: 'only'/'still'/'currently' after a modal or auxiliary, 'must'/'can' after a pronoun subject, numbers after quantity or range frames ('at least an hour', '1-89 years', 'for four minutes', '14 saves'), determiners introducing elaborating nouns ('an hour', 'a Bachelor'), and infinitival 'to' after necessity or preparation adjectives; non-English text, code, math, and markup stay near zero.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-03 13:43 | [20261203T134347Z](EleutherAI--pythia-70m-L5-N743-positive-20261203T134347Z), revises [20261130T032922Z](EleutherAI--pythia-70m-L5-N743-positive-20261130T032922Z) | review | NEEDS_REVISION | 0.67 | 0.10 | Broad retrospective English-prose continuation signal: weakly to moderately active... |
 | 2026-11-30 03:29 | [20261130T032922Z](EleutherAI--pythia-70m-L5-N743-positive-20261130T032922Z), revises [20261130T025256Z](EleutherAI--pythia-70m-L5-N743-positive-20261130T025256Z) | review | NEEDS_REVISION | 0.75 | 0.10 | Peaks (0.45-1.0 of max) on a number right after a quantity or statistics frame... |
 | 2026-11-30 02:52 | [20261130T025256Z](EleutherAI--pythia-70m-L5-N743-positive-20261130T025256Z), revises [20261130T022834Z](EleutherAI--pythia-70m-L5-N743-positive-20261130T022834Z) | review | NEEDS_REVISION | 0.72 | 0.10 | Peaks (0.5-0.8 of max) on a quantity introduced by a quantity modifier: a number right... |
 | 2026-11-30 02:28 | [20261130T022834Z](EleutherAI--pythia-70m-L5-N743-positive-20261130T022834Z), revises [20261130T013906Z](EleutherAI--pythia-70m-L5-N743-positive-20261130T013906Z) | review | NEEDS_REVISION | 0.85 | 0.10 | Fires in the predicate slot just after a subject's copula or auxiliary... |

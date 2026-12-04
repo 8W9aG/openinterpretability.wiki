@@ -2,14 +2,16 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-23)
+**Latest status:** REJECTED (2026-12-03)
 
-> Copying a rare, meaningless subword string from earlier context: fires (about 0.4-0.7 of max) on the inner fragments of a second mention of an unfamiliar word that the tokenizer cuts into nonsense pieces (Bod|ode|w|ry|d, V|and|ers|loot, z|ook|o, MK|RT|PL|V, Land|ew|ed|n|ack), when the same word already appeared earlier, because the model can only predict those pieces by copying. It stays below about 0.2 when the word is new to the context (first mention, or a different rare word earlier), when the repeated word is common or one token (London, cat, Smith), and on short ordinary text; longer passages show only scattered blips (up to about 0.4, e.g. on list numbers 2, 3, 4 or chat-log lines) that this reading treats as background.
+> N207+ measures how strong the break between text units is at the current position: strongest on newline or blank-line whitespace, next on the token that closes a sentence or a labelled line ('.', '…', ':'), weaker on a comma or a clause-opening ' that', and lowest on plain running words inside a line - and it stays raised for the first token or two after the break. It is content- and language-independent: regrouping the same words onto separate lines raises it, a single unbroken line of the same prose stays at its low running level (documents of short lines - math working, tables, chat turns, code - are active throughout, solid prose paragraphs mostly quiet), apart from scattered mid-line blips on a rare capitalised name's first fragment, an odd number or a URL delimiter.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-03 20:18 | [20261203T201824Z](EleutherAI--pythia-70m-L5-N207-positive-20261203T201824Z), revises [20261203T194314Z](EleutherAI--pythia-70m-L5-N207-positive-20261203T194314Z) | review | REJECTED | 0.53 | 0.10 | N207+ measures how strong the break between text units is at the current position:... |
+| 2026-12-03 19:43 | [20261203T194314Z](EleutherAI--pythia-70m-L5-N207-positive-20261203T194314Z), revises [20261123T090829Z](EleutherAI--pythia-70m-L5-N207-positive-20261123T090829Z) | review | NEEDS_REVISION | 0.68 | 0.10 | Retrospective structured-layout segment detector: background activity builds with the... |
 | 2026-11-23 09:08 | [20261123T090829Z](EleutherAI--pythia-70m-L5-N207-positive-20261123T090829Z), revises [20261123T083757Z](EleutherAI--pythia-70m-L5-N207-positive-20261123T083757Z) | review | NEEDS_REVISION | 0.72 | 0.10 | Copying a rare, meaningless subword string from earlier context: fires (about 0.4-0.7... |
 | 2026-11-23 08:37 | [20261123T083757Z](EleutherAI--pythia-70m-L5-N207-positive-20261123T083757Z), revises [20261123T080608Z](EleutherAI--pythia-70m-L5-N207-positive-20261123T080608Z) | review | NEEDS_REVISION | 0.75 | 0.10 | An in-context repetition (induction) detector: it fires on tokens that re-enact a... |
 | 2026-11-23 08:06 | [20261123T080608Z](EleutherAI--pythia-70m-L5-N207-positive-20261123T080608Z), revises [20261123T073743Z](EleutherAI--pythia-70m-L5-N207-positive-20261123T073743Z) | review | NEEDS_REVISION | 0.70 | 0.10 | A context-level register detector: fires broadly (above 0.25 of max on many tokens)... |

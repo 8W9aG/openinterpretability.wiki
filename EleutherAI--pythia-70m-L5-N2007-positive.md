@@ -2,14 +2,18 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-12-02)
+**Latest status:** REJECTED (2026-12-03)
 
-> Fires broadly (0.3-0.9 of max) on nearly all ordinary English prose, including banal narrative, at whatever function word or numeral happens to carry a mid-clause hinge — a coordinator ('or', 'and'), a preposition ('of', 'for', 'below'), a quantifier ('a couple', 'few', '1,100'), a presentational verb ('shows', 'comprises', 'offer', 'claimed') or a unit numeral ('7', '950', '10') — with the strongest peaks in clauses that quantify or characterise a tangible thing (metals, gas, snow, wood, coins). It is not a detector for those words themselves (they occur everywhere); it is a weak, broadly-distributed mid-clause composition/quantity context unit whose effect on the output is small (ablation KL ~0.001).
+> On Latin-script text the pole idles at 0.3-0.55 of max on ordinary function words (or/of/for/below/comprises/offer); it rises to 0.6-1.0 at the word that binds or completes a concrete expository specification — material composition, measured quantity/capacity, or step-by-step physical, monetary or procedural observation — drawing on tens of tokens of prior specification context. Non-Latin-script prose and content-free whitespace stay below 0.25 of max; the Jacobian promotion of construction-trade nouns is a downstream bias, not the measured trigger.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-03 16:00 | [20261203T160034Z](EleutherAI--pythia-70m-L5-N2007-positive-20261203T160034Z), revises [20261203T153239Z](EleutherAI--pythia-70m-L5-N2007-positive-20261203T153239Z) | review | REJECTED | 0.45 | 0.10 | On Latin-script text the pole idles at 0.3-0.55 of max on ordinary function words... |
+| 2026-12-03 15:32 | [20261203T153239Z](EleutherAI--pythia-70m-L5-N2007-positive-20261203T153239Z), revises [20261203T145439Z](EleutherAI--pythia-70m-L5-N2007-positive-20261203T145439Z) | review | NEEDS_REVISION | 0.67 | 0.10 | This pole fires, in Latin-script text, on the token that completes a specification or... |
+| 2026-12-03 14:54 | [20261203T145439Z](EleutherAI--pythia-70m-L5-N2007-positive-20261203T145439Z), revises [20261203T142213Z](EleutherAI--pythia-70m-L5-N2007-positive-20261203T142213Z) | review | NEEDS_REVISION | 0.87 | 0.10 | This pole fires on the token where a descriptive passage pins a concrete physical... |
+| 2026-12-03 14:22 | [20261203T142213Z](EleutherAI--pythia-70m-L5-N2007-positive-20261203T142213Z), revises [20261202T143205Z](EleutherAI--pythia-70m-L5-N2007-positive-20261202T143205Z) | review | REJECTED | 0.57 | 0.10 | Fires broadly (0.3-0.9 of max) on nearly all ordinary English prose, including banal... |
 | 2026-12-02 16:10 | [20261202T161035Z](EleutherAI--pythia-70m-L5-N2007-positive-20261202T161035Z), revises [20261202T143205Z](EleutherAI--pythia-70m-L5-N2007-positive-20261202T143205Z) | review | REJECTED (self-reviewed) | 0.49 | 0.10 | Fires broadly (0.3-0.9 of max) on nearly all ordinary English prose, including banal... |
 | 2026-12-02 14:32 | [20261202T143205Z](EleutherAI--pythia-70m-L5-N2007-positive-20261202T143205Z) | review | REJECTED (self-reviewed) | 0.55 | 0.10 | This pole is driven by token identity rather than by any semantic class: it fires on a... |
 
