@@ -4,12 +4,13 @@
 
 **Latest status:** NEEDS_REVISION (2026-12-04)
 
-> This is a broad detector of repeated, format-heavy text rather than of a topic: it is weakly active across ordinary prose and turns strong in passages built from repeated machine-like items (code calls and declarations, TeX formula rows, log or warning boilerplate, table and list rows, notification headers), where it peaks on the token that recurs inside those items - for example ' said' in repeated dialogue tags, ' discussion' in repeated notification headers, '(' in repeated calls, '=' and ';' in formula rows, '.-' list markers. Strength rises with the number of prior items sharing the pattern (a single line stays in the weak band, four to six repeated lines reach the active band), while varied prose, single sentences and one-off technical descriptions without repeated lines stay below the line.
+> This is a broad neuron, not a topic or genre detector: ordinary English prose and narrative are active-weak, peaking somewhere around 0.25-0.45 of max in most texts longer than a dozen tokens, and the pole stays under the 0.25 line only on short or sparse text (fragments, short sentences of common words, lists of distinct concrete nouns, a single unfamiliar word, non-Latin script). It reaches the strong band (over 0.5) only where the local span repeats one formal notational shape three or more times - runs of assignment, call or declaration lines such as 'P(A) = 0.3; P(B) = 0.4;' or 'SetAverageWindow(3); SetDeconIterations(3);', URL path templates such as '.../default/data/read/[table]/[id]', and number-plus-unit clauses such as '32.8% in BTCa, 47.3% in CBD' - and there it peaks on the recurring notation slot token (the ';', ');', '(', ' in', ' increased', ' delete'), while a single such item, and any repetition of ordinary prose words (repeating 'crew' or 'mat'), leaves it in the weak-to-mid band.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-04 16:03 | [20261204T160353Z](EleutherAI--pythia-70m-L5-N1518-positive-20261204T160353Z), revises [20261204T153535Z](EleutherAI--pythia-70m-L5-N1518-positive-20261204T153535Z) | review | NEEDS_REVISION | 0.66 | 0.11 | This is a broad neuron, not a topic or genre detector: ordinary English prose and... |
 | 2026-12-04 15:35 | [20261204T153535Z](EleutherAI--pythia-70m-L5-N1518-positive-20261204T153535Z) | reevaluation | NEEDS_REVISION | 0.68 | 0.11 | This is a broad detector of repeated, format-heavy text rather than of a topic: it is... |
 | 2026-12-04 13:45 | [20261204T134503Z](EleutherAI--pythia-70m-L5-N1518-positive-20261204T134503Z) | review | NEEDS_REVISION | 0.68 | 0.10 | This is a broad detector of repeated, format-heavy text rather than of a topic: it is... |
 

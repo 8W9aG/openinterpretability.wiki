@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-04)
+**Latest status:** VERIFIED (2026-12-04)
 
-> Broad unit: it is weakly active almost everywhere but fires strongest on word forms that are unfamiliar to an English-dominant LM - non-English Latin-script words (Italian, French, Latin, Spanish, Portuguese, German), English Greco-Latin scientific/medical vocabulary (immunohistochemical, microvascular, photosynthetic, specimen, configuration) and code identifiers - and the peak lands on the unfamiliar word itself or on its most unusual subword fragment (ita, iz, ation, vascular, IM). So text whose running content is largely such material reaches 0.4-0.7 of max, ordinary modern English prose only 0.15-0.45 (crossing the line when the sentence holds a three-syllable loanword such as version, district, specific or update), while narrative, dialogue and citation- or format-only lines built from the most frequent short English words stay at 0.0-0.15 and are near-silent.
+> Broad, continuously graded 'lexical rarity of the running text' dial rather than a trigger detector: activation climbs with the density of low-frequency material in the preceding ~100 tokens, so non-English Latin-script clauses, Greco-Latin technical vocabulary ('immunohistochemical', 'microvascular'), institutional name strings ('Kolkata International Theatre Festival', 'United States Bankruptcy Court') and scholarly boilerplate ('supplementary information ... available at') reach 0.5-0.85 of max, ordinary modern English prose carrying common multi-syllable words ('version', 'committee', 'district', 'separate', 'into two sections') sits just above the line at 0.25-0.45, and code identifiers and comments are weakly active at 0.25-0.35. Only connected prose or dialogue built entirely from short high-frequency English words ('pot', 'fire', 'gate', 'lane', 'soup') stays below the line at 0.0-0.2, and the peak token is merely wherever the rarest or most subword-split word of the phrase falls, so token identity does not predict it; the mechanism is retrospective (67% of input attribution is more than 16 tokens back, mean distance 135.7; position explains 1%), with the promoted word-tail fragments ('velopment', 'idity', 'eters') indicating more of the same rare vocabulary rather than one specific next token.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-04 17:17 | [20261204T171757Z](EleutherAI--pythia-70m-L4-N1996-positive-20261204T171757Z), revises [20261204T155334Z](EleutherAI--pythia-70m-L4-N1996-positive-20261204T155334Z) | review | VERIFIED | 1.00 | 0.11 | Broad, continuously graded 'lexical rarity of the running text' dial rather than a... |
 | 2026-12-04 15:53 | [20261204T155334Z](EleutherAI--pythia-70m-L4-N1996-positive-20261204T155334Z), revises [20261204T153125Z](EleutherAI--pythia-70m-L4-N1996-positive-20261204T153125Z) | review | NEEDS_REVISION | 0.82 | 0.11 | Broad unit: it is weakly active almost everywhere but fires strongest on word forms... |
 | 2026-12-04 15:31 | [20261204T153125Z](EleutherAI--pythia-70m-L4-N1996-positive-20261204T153125Z) | review | NEEDS_REVISION | 0.82 | 0.11 | Broad unit, weakly active on ordinary prose content words and near-silent on function... |
 

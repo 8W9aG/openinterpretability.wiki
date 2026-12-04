@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-12-03)
+**Latest status:** NEEDS_REVISION (2026-12-03)
 
-> On Latin-script text the pole idles at 0.3-0.55 of max on ordinary function words (or/of/for/below/comprises/offer); it rises to 0.6-1.0 at the word that binds or completes a concrete expository specification — material composition, measured quantity/capacity, or step-by-step physical, monetary or procedural observation — drawing on tens of tokens of prior specification context. Non-Latin-script prose and content-free whitespace stay below 0.25 of max; the Jacobian promotion of construction-trade nouns is a downstream bias, not the measured trigger.
+> N2007+ is a retrospective detector of the slot where a concrete physical noun or a measured quantity enters an English descriptive or commercial passage: it peaks (about 0.6-1.0 of max) on the light token immediately before such a noun - the coordinator between two materials ('silver [[or]] palladium'), the preposition after a unit ('MW [[of]] electricity'), the first token of a count ('of [[7]],000 kg', 'a [[950]]-metre'), the quantifier ('a [[few]] feet'), or the verb that introduces the object ('The diagram above [[shows]] water'). The same light words, numbers and sentence frames followed by abstract, social, emotional or mathematical nouns ('fairness or loyalty', 'a few doubts', 'shows doubt'), narrative or dialogue about people, code, and non-English text stay below about 0.25 of max.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-03 16:35 | [20261203T163500Z](EleutherAI--pythia-70m-L5-N2007-positive-20261203T163500Z), revises [20261203T160034Z](EleutherAI--pythia-70m-L5-N2007-positive-20261203T160034Z) | review | NEEDS_REVISION | 0.62 | 0.10 | N2007+ is a retrospective detector of the slot where a concrete physical noun or a... |
 | 2026-12-03 16:00 | [20261203T160034Z](EleutherAI--pythia-70m-L5-N2007-positive-20261203T160034Z), revises [20261203T153239Z](EleutherAI--pythia-70m-L5-N2007-positive-20261203T153239Z) | review | REJECTED | 0.45 | 0.10 | On Latin-script text the pole idles at 0.3-0.55 of max on ordinary function words... |
 | 2026-12-03 15:32 | [20261203T153239Z](EleutherAI--pythia-70m-L5-N2007-positive-20261203T153239Z), revises [20261203T145439Z](EleutherAI--pythia-70m-L5-N2007-positive-20261203T145439Z) | review | NEEDS_REVISION | 0.67 | 0.10 | This pole fires, in Latin-script text, on the token that completes a specification or... |
 | 2026-12-03 14:54 | [20261203T145439Z](EleutherAI--pythia-70m-L5-N2007-positive-20261203T145439Z), revises [20261203T142213Z](EleutherAI--pythia-70m-L5-N2007-positive-20261203T142213Z) | review | NEEDS_REVISION | 0.87 | 0.10 | This pole fires on the token where a descriptive passage pins a concrete physical... |

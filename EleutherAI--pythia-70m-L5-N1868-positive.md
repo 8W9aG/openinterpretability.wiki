@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-02)
+**Latest status:** NEEDS_REVISION (2026-12-03)
 
 > Retrospective subword-piece detector tied to a split token: the pole fires on the letter-group that a tokenizer emitted when a word was cut, at exactly the point where the word continues ('te|g|aan', 'a| g|irdle', 'Robin| Be|hn', 'George| In|ness', 'して|お|り', 'ge|w|ä|sser'), and it fires at essentially the same strength whether the same surface word appears joined or split — 'by a girdle' (0.85 on ' g') barely moves when rewritten 'a great girdle' (0.65 on ' g'), and the joined 'naartegaan' still keeps a mid-word fragment (0.45 on 'g'). Its output direction promotes the tail of such a word ('ages', 'agers', 'age', 'icate', 'umn') and suppresses whole-word function tokens ('on', 'upon', ' regards'), i.e. it pushes the layer toward "we are inside a word, expect more letters". Being a tokenizer-boundary/word-shape unit rather than a semantic one, it fires across languages and registers, so topic, source and script explain little of its variance (each language's contribution ~4 bits of 0.05).
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-03 09:49 | [20261203T094920Z](EleutherAI--pythia-70m-L5-N1868-positive-20261203T094920Z), revises [20261202T141434Z](EleutherAI--pythia-70m-L5-N1868-positive-20261202T141434Z) | review | NEEDS_REVISION | 0.72 | 0.10 | Retrospective subword-piece detector tied to a split token: the pole fires on the... |
 | 2026-12-02 16:06 | [20261202T160610Z](EleutherAI--pythia-70m-L5-N1868-positive-20261202T160610Z), revises [20261202T141434Z](EleutherAI--pythia-70m-L5-N1868-positive-20261202T141434Z) | review | NEEDS_REVISION (self-reviewed) | 0.70 | 0.10 | Retrospective subword-piece detector tied to a split token: the pole fires on the... |
 | 2026-12-02 14:14 | [20261202T141434Z](EleutherAI--pythia-70m-L5-N1868-positive-20261202T141434Z) | review | NEEDS_REVISION (self-reviewed) | 0.65 | 0.10 | This pole is a retrospective mid-word fragment detector with a narrow lexical bias: it... |
 

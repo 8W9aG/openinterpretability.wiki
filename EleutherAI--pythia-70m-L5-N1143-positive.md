@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-12-03)
+**Latest status:** NEEDS_REVISION (2026-12-03)
 
 > This pole fires when the current token is a member of a small extensionally defined set of frequent single tokens: most strongly the intra-word hyphen (peak joining a tens-word to a ones-word such as twenty-four, weaker on other compound hyphens), and at lower strength the freestanding frequent tokens to, for, a, than, so, only, far, behind, a/To and the frequent participle considered, regardless of clause role, voice, or surrounding context length; it stays near-silent on open-class content words, whitespace and line breaks, spaced tens+ones pairings (twenty four), and bare tens+plural pairings (twenty fours). It reacts to the token just read (retrospective): the peak sits on the trigger itself and replacing that token alone abolishes activation.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-03 18:49 | [20261203T184900Z](EleutherAI--pythia-70m-L5-N1143-positive-20261203T184900Z), revises [20261203T155605Z](EleutherAI--pythia-70m-L5-N1143-positive-20261203T155605Z) | review | NEEDS_REVISION (self-reviewed) | 0.60 | 0.10 | This pole fires when the current token is a member of a small extensionally defined... |
 | 2026-12-03 18:38 | [20261203T183801Z](EleutherAI--pythia-70m-L5-N1143-positive-20261203T183801Z), revises [20261203T155605Z](EleutherAI--pythia-70m-L5-N1143-positive-20261203T155605Z) | review | REJECTED (self-reviewed) | 0.57 | 0.10 | This pole fires when the current token is a member of a small extensionally defined... |
 | 2026-12-03 16:07 | [20261203T160714Z](EleutherAI--pythia-70m-L5-N1143-positive-20261203T160714Z), revises [20261203T155605Z](EleutherAI--pythia-70m-L5-N1143-positive-20261203T155605Z) | review | NEEDS_REVISION (self-reviewed) | 0.62 | 0.10 | This pole fires when the current token is a member of a small extensionally defined... |
 | 2026-12-03 15:56 | [20261203T155605Z](EleutherAI--pythia-70m-L5-N1143-positive-20261203T155605Z), revises [20261203T153911Z](EleutherAI--pythia-70m-L5-N1143-positive-20261203T153911Z) | review | NEEDS_REVISION (self-reviewed) | 0.60 | 0.10 | Retrospectively, this pole fires on a tightly bound clause-internal function morpheme... |
