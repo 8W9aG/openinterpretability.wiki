@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-03)
+**Latest status:** NEEDS_REVISION (2026-12-05)
 
-> H2 is a parallel-slot repeat head: it fires at a token that begins or sits in the same position of a repeated local template, such as the next numbered list item or option, the next line of a repeated key/value, include, field or tag block, or the next member of a run of identical tokens, and it attends back to the corresponding token of the previous repetition (for example 'name' after the earlier '.', 'Filename' after 'dest', 'delay' after the earlier '/'). It stays weak when the same token or punctuation occurs in text with no earlier parallel element to align to, and its OV write promotes no coherent token (median own-logit rank 20948), so its effect is structural bookkeeping rather than a token prediction.
+> H2 is a broad early-layer run accumulator: on a token that continues a run of same-class items (numeric fragments, a repeated spaced operator such as ' -', ' =' or ' +', byte fragments of a split script, or the next item of a repeated list or code template) it attends back to the matching earlier items, so its write grows along the run and decays over the next few tokens. Predict ACTIVE (0.25-0.60) for four or more consecutive numeric tokens (lists like '3, 5, 7, 9, 11', decimal lists, array literals such as '[1, 2, 3, 4, 5, 6]'), runs of five or more ' -', ' =' or ' +', six-or-more-item word lists (0.25-0.43), and long runs of byte-split Tamil or Bengali text; predict INACTIVE (0.05-0.23) for runs of '*', '_', '.' or single letters, short path or filename lists, and texts holding at most two numeric tokens; two- or three-item runs sit near the line (0.14-0.26) and ordinary prose is weakly active (0.15-0.35), so neither is a predicted class.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 22:30 | [20261205T223057Z](EleutherAI--pythia-70m-L2-H2-20261205T223057Z) | review | NEEDS_REVISION | 0.78 | 0.11 | H2 is a broad early-layer run accumulator: on a token that continues a run of... |
 | 2026-12-03 02:19 | [20261203T021924Z](EleutherAI--pythia-70m-L2-H2-20261203T021924Z) | review | NEEDS_REVISION | 0.70 | 0.10 | H2 is a parallel-slot repeat head: it fires at a token that begins or sits in the same... |
 | 2026-11-30 05:12 | [20261130T051207Z](EleutherAI--pythia-70m-L2-H2-20261130T051207Z) | review | VERIFIED | 0.93 | 0.10 | Broad early head whose write builds up across consecutive digit-bearing items in the... |
 | 2026-11-29 21:56 | [20261129T215648Z](EleutherAI--pythia-70m-L2-H2-20261129T215648Z), revises [20261129T213825Z](EleutherAI--pythia-70m-L2-H2-20261129T213825Z) | review | NEEDS_REVISION | 0.82 | 0.10 | Broad early head whose write grows with how many digit-bearing items sit in the last... |

@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-11-29)
+**Latest status:** VERIFIED (2026-12-05)
 
 > A dense, weakly selective dial that is strongest (0.5-1.0 of max) on structured and non-English text: the attribute name and '="' right after an HTML tag name ('<img[[ class]]', '<img[[ src]]', '<a[[ href]]'), '#[[include]]' and 'import[[ org]]' in runs of such lines, a LaTeX subscript body after '_{', the indentation and closing '}' of code blocks, and word-internal pieces of non-English or rare words ('ge[[gr]]ündet', 'Bul[[ld]]ogs'); ordinary narrative, news, academic and question prose over about 15 tokens is weakly active (0.25-0.55) on one or two scattered tokens, often the second word of a common collocation ('all[[ day]]', 'phone[[ rang]]', 'How[[ do]]', 'who[[ lived]]'). Predicted inactive (below 0.25 of max) are only three kinds of text: comma-separated lists of everyday concrete nouns (foods, animals, furniture, colours; not names, weekdays or numbers), one short word repeated ('no no no', 'OK OK OK'), and short warm personal notes between friends or family (thanks, love, missing someone, sympathy, congratulations) that contain no wh-question.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 05:34 | [20261205T053420Z](EleutherAI--pythia-70m-L3-N1002-positive-20261205T053420Z), revises [20261129T024528Z](EleutherAI--pythia-70m-L3-N1002-positive-20261129T024528Z) | reevaluation | VERIFIED | 0.85 | 0.11 | A dense, weakly selective dial that is strongest (0.5-1.0 of max) on structured and... |
 | 2026-11-29 03:07 | [20261129T030741Z](EleutherAI--pythia-70m-L3-N1002-positive-20261129T030741Z), revises [20261129T024528Z](EleutherAI--pythia-70m-L3-N1002-positive-20261129T024528Z) | review | VERIFIED | 0.85 | 0.10 | A dense, weakly selective dial that is strongest (0.5-1.0 of max) on structured and... |
 | 2026-11-29 02:45 | [20261129T024528Z](EleutherAI--pythia-70m-L3-N1002-positive-20261129T024528Z), revises [20261128T215709Z](EleutherAI--pythia-70m-L3-N1002-positive-20261128T215709Z) | review | NEEDS_REVISION | 0.88 | 0.10 | A dense register dial that is high in anything other than plain everyday English. It... |
 | 2026-11-28 21:57 | [20261128T215709Z](EleutherAI--pythia-70m-L3-N1002-positive-20261128T215709Z), revises [20261128T212005Z](EleutherAI--pythia-70m-L3-N1002-positive-20261128T212005Z) | review | NEEDS_REVISION | 0.70 | 0.10 | A dense, weakly selective neuron whose strong firing (about 0.4-0.9 of max) is on the... |

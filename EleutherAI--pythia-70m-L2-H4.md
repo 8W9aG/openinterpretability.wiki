@@ -2,14 +2,16 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-11-30)
+**Latest status:** VERIFIED (2026-12-05)
 
-> Broad previous-token head over the predicate of a clause: predict ordinary prose with any verb or preposition taking an object active-weak, with strength on the material after the verb (objects, adverbs, prepositional phrases) and near zero on clause-initial subject noun phrases, the copula, 'and', and sentence punctuation. Strongest (0.5 to 1.0 of max) on the first word right after a preposition ('for', 'at', 'in', 'on', 'to', 'of', 'into', 'under') or a transitive or speech verb ('told', 'gave', 'measured'), attending about 0.9 to that governing word: usually 'the'/'a'/'this', but also a number, name, pronoun or LaTeX '\' after 'in'; strength fades over the next 2 to 4 tokens of the phrase. Predict whole texts inactive when they are only bare noun phrases, interjections or discourse words, comma lists of numbers, or short copular clauses 'The N is/was ADJ.'. Short intransitive sentences ('The man laughed.') may cross weakly on the verb.
+> Broad, retrospective 'complement-opener' head: at each position it attends almost entirely (weight 0.87-1.00) to the word just before it, or two back when a one-letter or name-initial piece intervenes, and its write is large when that attended word is a preposition ('at', 'to', 'in', 'on', 'of', 'from', 'by') or a verb - copulas ('was', 'were', 'is'), speech verbs ('told'), ordinary verbs ('spent', 'sailed'), gerunds ('scouring', 'explaining') - so the peak falls on whichever token opens that word's complement (a determiner, possessive, proper name, number, adjective or noun), not on a fixed vocabulary item (the head copies nothing: OV copying score -0.09, median own-logit rank about 24,000). It is broad: determiners are the densest tag (54% of them above the line) and running English prose crosses weakly somewhere (0.25-0.45), long passages push a determiner after 'at'/'to'/'told' to 0.5-1.0, while bare trigger bigrams and 2-5 token fragments ('at the', 'There at the shore.') and texts without English word-to-word relator structure (bare word or noun lists, repeated single tokens, digits, symbol strings) stay below the line.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 10:05 | [20261205T100550Z](EleutherAI--pythia-70m-L2-H4-20261205T100550Z), revises [20261205T095222Z](EleutherAI--pythia-70m-L2-H4-20261205T095222Z) | review | VERIFIED | 0.97 | 0.11 | Broad, retrospective 'complement-opener' head: at each position it attends almost... |
+| 2026-12-05 09:52 | [20261205T095222Z](EleutherAI--pythia-70m-L2-H4-20261205T095222Z) | review | NEEDS_REVISION | 0.84 | 0.11 | Broad previous-token attention head: it writes hardest (about 0.35 of max up to max in... |
 | 2026-11-30 00:49 | [20261130T004936Z](EleutherAI--pythia-70m-L2-H4-20261130T004936Z) | review | VERIFIED | 0.93 | 0.10 | Broad previous-token head over the predicate of a clause: predict ordinary prose with... |
 | 2026-11-18 01:23 | [20261118T012342Z](EleutherAI--pythia-70m-L2-H4-20261118T012342Z) | review | VERIFIED | 0.82 | 0.10 | Broad previous-token head: predict ordinary prose active-weak (most sentences cross... |
 

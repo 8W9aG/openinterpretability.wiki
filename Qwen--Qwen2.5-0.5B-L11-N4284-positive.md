@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-04)
+**Latest status:** REJECTED (2026-12-05)
 
-> Retrospective: the pole peaks on the delimiter or attaching function word (`,`, `.`, `;`, `:`, `":`, ` =`, `?`+newline, `(`, a file extension like `.lua`, or a clause-opening `that`/`in`/`som`/`og`) that closes one item of a repeated structural frame — a key-to-value pair, an assignment, a path in a file listing, a problem in a drill list, an entry in a rare-name/appositive/counsel list, or a freshly finished clause — and it fires hardest when the item just closed is lexically distinctive (rare names, long identifiers, unusual digit strings; elevated model surprisal in the 1-4 tokens before the boundary, e.g. '"negPre":', 'DataTable tabula =', 'fontloader-basics-nod.lua', "VDR's root that", 'factor of 117741 and 39?'). The very same delimiter sits near zero or goes negative when it instead continues a predictable same-category run — serial commas between common short items ('London, Paris', 'England, Wales, and Northern Ireland'), and/but coordination commas, trivial filler keys ('{"a": 1}'), or an already-seen identical line — which is exactly where the unit's negative pole (boilerplate identifiers 'postalcode'/'columnName'/'serviceName' promoted by its lens) takes over.
+> Retrospective: the pole marks a phrase boundary the model did not see coming, peaking on the delimiter or attaching function word (`,`, `.`, `"`, 的, ` et`, ` to`, ` is`) that closes a word the left context made unexpected - an off-default collocation ('glum day' rather than 'rainy day'), a rare or garbled token, a missing comma ('essay assistance you') - and falling to near zero when the same delimiter closes a predictable slot such as a cliche, a familiar 'Smith et al.', or a serial name list. Lexical rarity alone does not fire it: a rare surname or a long number inside a predictable list or drill slot stays inactive.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 22:01 | [20261205T220157Z](Qwen--Qwen2.5-0.5B-L11-N4284-positive-20261205T220157Z), revises [20261104T222823Z](Qwen--Qwen2.5-0.5B-L11-N4284-positive-20261104T222823Z) | review | REJECTED | 0.54 | 0.11 | Retrospective: the pole marks a phrase boundary the model did not see coming, peaking... |
 | 2026-11-04 22:28 | [20261104T222823Z](Qwen--Qwen2.5-0.5B-L11-N4284-positive-20261104T222823Z) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.67 | 0.8 | Retrospective: the pole peaks on the delimiter or attaching function word (`,`, `.`,... |
 | 2026-10-24 20:57 | [20261024T205709Z](Qwen--Qwen2.5-0.5B-L11-N4284-positive-20261024T205709Z) | review | NEEDS_REVISION (self-reviewed) | 0.67 | 0.7 | Retrospective: the pole peaks on the delimiter or attaching function word (`,`, `.`,... |
 
