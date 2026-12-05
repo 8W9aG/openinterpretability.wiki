@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-24)
+**Latest status:** VERIFIED (2026-12-05)
 
-> This head fires retrospectively on tokens that immediately continue a stereotyped boilerplate/template frame -- license and copyright scaffolds ('Use of this source code is governed by ...', 'Licensed to the Apache Software Foundation under ...', 'WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either ...') and fixed legal formulae ('except for establishing [res judicata]') -- with peak attention weight near 1.0 on an anchor word 1-4 tokens back inside the frame (OV circuit suppresses rather than copies, copying score -0.66; previous-token 0.29, duplicate/induction ~0). Rewording the frame while keeping its meaning strongly reduces firing, replacing only the words after the peak leaves firing unchanged, and isolated novel prose or ordinary code stays below the line.
+> This head fires inside spans whose wording is reproduced from a stored surface frame rather than composed freely: licence/copyright notice phrasing ('...except in compliance with the License', '...subject to the terms and conditions of the License'), machine banners, markup/config/URL/identifier scaffolding, the wiki geography-stub frame ('X is a village in the administrative district of Gmina Y, within Z County, ... Voivodeship, in ... Poland', which still fires when the named slots are replaced with ordinary words) and lorem ipsum, where it attends with weight near 1.0 to an anchor word 1-5 tokens back and its OV suppresses that anchor (OV copy score -0.66). It also fires inside a long (about 40+ token) verbatim repeat of an earlier passage, and it stays below the line on freely composed prose of any genre - narrative, news, technical, descriptive or legal - even when that prose contains a proper name or the same words ('terms and conditions', 'compliance'); a short sentence built around a bare URL is the borderline case that can reach just over the line.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 06:39 | [20261205T063930Z](EleutherAI--pythia-70m-L5-H1-20261205T063930Z) | review | VERIFIED | 0.97 | 0.11 | This head fires inside spans whose wording is reproduced from a stored surface frame... |
 | 2026-11-24 18:21 | [20261124T182138Z](EleutherAI--pythia-70m-L5-H1-20261124T182138Z) | review | NEEDS_REVISION (self-reviewed) | 0.75 | 0.10 | This head fires retrospectively on tokens that immediately continue a stereotyped... |
 | 2026-11-22 18:04 | [20261122T180406Z](EleutherAI--pythia-70m-L5-H1-20261122T180406Z) | review | VERIFIED (self-reviewed) | 0.97 | 0.10 | The head fires inside runs of wording the model has memorized verbatim: licence and... |
 | 2026-11-17 21:31 | [20261117T213139Z](EleutherAI--pythia-70m-L5-H1-20261117T213139Z), revises [20261115T103922Z](EleutherAI--pythia-70m-L5-H1-20261115T103922Z) | review | VERIFIED | 0.88 | 0.10 | Fires on tokens of text that the model can reproduce word for word: memorized... |

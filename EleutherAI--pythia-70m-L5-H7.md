@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-11-17)
+**Latest status:** VERIFIED (2026-12-05)
 
-> L5/H7 fires (above 0.25 x max) only inside stock, web-duplicated boilerplate that the model recognises from a distinctive cue, and stays elevated for the rest of that passage: software licence/warranty headers in their canonical wording ('except in compliance with the License', 'redistribute it and/or modify', all-caps 'WITHOUT WARRANTY OF ANY KIND'), lorem ipsum, DOCTYPE/xmlns/CDN URLs ('www.w3.org', 'ajax.googleapis.com/ajax/libs/jquery'), stock code idioms ('#include <stdlib.h>', 'matplotlib.pyplot', 'main(String[] args'), and site furniture ('This article is from the archive of our partner', 'Posted by admin', 'protected by reCAPTCHA and the Google Privacy Policy'); romanised Hindi also sits just above the line (~2.5). Ordinary prose, dialogue, news, non-English prose, recipes, tables, JSON, SQL, ordinary code, famous literary quotations, paraphrased or lowercase licence wording, and mentions of boilerplate words in normal sentences stay below the line (peaks about 0.6-1.9).
+> L5/H7 is a stock-formula detector: with near one-hot attention on the current or the immediately preceding token it writes a fixed direction (OV copying score -0.45, so it suppresses rather than echoes the attended token), and the write is large only while the model is reading a canonical formula from duplicated web or software documents - licence/warranty wording ('free software; you can redistribute it', 'except in compliance with the License', the capitalised 'THE SOFTWARE IS PROVIDED AS IS' block), XML/HTML headers and page furniture ('<?xml version=... encoding=...?>', '<!DOCTYPE html> ... xmlns=http://www.w3.org/...', 'Posted by', 'Permalink'), CDN and licence URLs ('ajax.googleapis.com/.../jquery.min.js', 'apache.org/licenses/LICENSE-2.0'), javadoc navigation bars, and 'Lorem ipsum' - and it stays elevated across the surrounding run. It sits at its floor (below 0.2 x max) on ordinary prose, on a single stock word used in a new sentence ('Posted notices', 'The copyright on the song', 'in compliance with our packaging rules'), on fresh comments and markup without a canonical formula, and on short fragments of a formula given alone; leftovers are rare subword pieces from non-Latin scripts and pointer syntax (Devanagari, Korean, Tamil, Bengali text and 'char **argv' reach 0.25-0.41).
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 06:10 | [20261205T061058Z](EleutherAI--pythia-70m-L5-H7-20261205T061058Z) | review | VERIFIED | 0.93 | 0.11 | L5/H7 is a stock-formula detector: with near one-hot attention on the current or the... |
 | 2026-11-17 18:41 | [20261117T184145Z](EleutherAI--pythia-70m-L5-H7-20261117T184145Z), revises [20261117T164927Z](EleutherAI--pythia-70m-L5-H7-20261117T164927Z) | review | VERIFIED | 1.00 | 0.10 | L5/H7 fires (above 0.25 x max) only inside stock, web-duplicated boilerplate that the... |
 | 2026-11-17 16:49 | [20261117T164927Z](EleutherAI--pythia-70m-L5-H7-20261117T164927Z) | review | NEEDS_REVISION (self-reviewed) | 0.60 | 0.9 | L5/H7 is a committed-continuation head: it attends one-hot to the current token or the... |
 

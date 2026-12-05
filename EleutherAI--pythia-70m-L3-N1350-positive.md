@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-11-18)
+**Latest status:** VERIFIED (2026-12-05)
 
 > A retrospective time/duration-slot detector: it fires once the text opens a slot for a length of time, on the duration-taking predicate and its complement words ('waited', 'stayed there for a', 'sentenced to', 'took two', 'lasted ninety', 'for 180', 'over the next 21', 'at least', 'a long', the 'i = 0' loop start, date fields like '2018-08-29') at about 0.4-0.8 of max even when the unit that follows is not time ('walked for two miles', 'sentenced to death', 'for 12 dollars'), and peaks (0.6-1.0) on a time unit that fills the slot ('days', 'months', 'hours', 'a while', 'time'). Any time word outside such a slot ('office hours', 'the days of our lives', 'in March', 'until midnight', 'tomorrow morning') still sits weakly active at about 0.25-0.55 of max; numbers and units with no duration predicate ('walked two miles', 'paid for two tickets', 'two people', '40 kilograms', 'ten stories', 'invited to dinner') and time words used as names ('Happy Hours') stay below about 0.2.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 12:27 | [20261205T122735Z](EleutherAI--pythia-70m-L3-N1350-positive-20261205T122735Z), revises [20261118T192626Z](EleutherAI--pythia-70m-L3-N1350-positive-20261118T192626Z) | review | VERIFIED | 0.88 | 0.11 | A retrospective time/duration-slot detector: it fires once the text opens a slot for a... |
 | 2026-11-18 19:45 | [20261118T194510Z](EleutherAI--pythia-70m-L3-N1350-positive-20261118T194510Z), revises [20261118T192626Z](EleutherAI--pythia-70m-L3-N1350-positive-20261118T192626Z) | review | VERIFIED | 0.95 | 0.10 | A retrospective time/duration-slot detector: it fires once the text opens a slot for a... |
 | 2026-11-18 19:26 | [20261118T192626Z](EleutherAI--pythia-70m-L3-N1350-positive-20261118T192626Z) | review | NEEDS_REVISION | 0.85 | 0.10 | Fires on tokens that state a span of elapsed time or a calendar date/timestamp: it... |
 

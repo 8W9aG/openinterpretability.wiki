@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-11-03)
+**Latest status:** NEEDS_REVISION (2026-12-05)
 
 > Fires (retrospectively) on the token where someone's turn or response in an exchange is introduced or named: most strongly the opening quotation mark or colon that begins a quoted utterance right after a speech-act tag ("interrupted, “", "continued:", "interjected, “"), then reply/speech-act verbs in dialogue tags (answered, replied, insisted, suggested, asked, demanded; not non-speech tags like nodded, smiled, sighed) and nouns naming a chosen strategic response (move, switch, pick, choice, action, response, reply, counsel/defense), but not plain nouns like bill, plan, idea, trip or hire. A separate strong token-level offshoot: 'dominant' (and weaker 'recessive') as a mode of genetic inheritance ("autosomal dominant", "the gene is dominant"), plus 'no matter what'.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 11:56 | [20261205T115656Z](Qwen--Qwen2.5-0.5B-L6-N3619-negative-20261205T115656Z) | reevaluation | NEEDS_REVISION | 0.78 | 0.11 | Fires (retrospectively) on the token where someone's turn or response in an exchange... |
 | 2026-11-03 03:29 | [20261103T032933Z](Qwen--Qwen2.5-0.5B-L6-N3619-negative-20261103T032933Z) | review | VERIFIED | 0.78 | 0.8 | Fires (retrospectively) on the token where someone's turn or response in an exchange... |
 | 2026-10-28 03:45 | [20261028T034554Z](Qwen--Qwen2.5-0.5B-L6-N3619-negative-20261028T034554Z) | review | VERIFIED | 0.82 | 0.7 | Fires (retrospectively) on the token where someone's turn or response in an exchange... |
 | 2026-10-22 03:30 | [20261022T033005Z](Qwen--Qwen2.5-0.5B-L6-N3619-negative-20261022T033005Z) | review | VERIFIED | 0.78 | 0.7 | Fires (retrospectively) on the token where someone's turn or response in an exchange... |

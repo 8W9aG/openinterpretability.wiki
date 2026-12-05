@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-11-28)
+**Latest status:** NEEDS_REVISION (2026-12-05)
 
-> Broad structural (fuzzy) induction head: on a token that fills the same slot as an earlier item of a repeated row/list/citation/label template (a later list number, row label, speaker tag, year, or 'aOR'-style key, whether or not the token itself repeats), it attends with near-1.0 weight to the delimiter that followed the earlier analogue ('=', ':', ' -', '—', '._', ' (', '\n', '||') and is strong (>~4 of 8.3) when that delimiter is punctuation, weak (~2-3) when the earlier slot was followed by a word ('is', 'and') or in loosely parallel prose ('sat on the ... sat on'). Non-repeating prose, a single unrepeated row, and verbatim repeats of plain word lists stay near floor.
+> This is a broad structural-repeat (fuzzy-induction) head: it is strongest when the current token sits in a later copy of a formatted slot already present earlier in the text - a later row of a numbered or dash-delimited list, a later line of a '///<'-style comment column or '->' call chain, a later 'Label: value' line, or a later segment of a repeated URL path - and it attends with near-1.0 weight back to the delimiter that closed the matching earlier slot (newline, ':', ' -', '->', '....', '/', '|', or a run of spaces). It is weak on ordinary text (a lone '//', '->' or URL and short non-repeating prose stay at or near the floor, and repeated prose clause frames reach only the 0.2-0.4 band), and it becomes strong (about 0.45-0.8 of max) only when three or more aligned rows or columns recur with a shared template token or delimiter; its write is a weak copy (copying score +0.35), so it marks the repeat rather than naming the next token.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 11:40 | [20261205T114015Z](EleutherAI--pythia-70m-L3-H0-20261205T114015Z) | review | NEEDS_REVISION | 0.65 | 0.11 | This is a broad structural-repeat (fuzzy-induction) head: it is strongest when the... |
 | 2026-11-28 23:53 | [20261128T235331Z](EleutherAI--pythia-70m-L3-H0-20261128T235331Z) | review | VERIFIED | 0.88 | 0.10 | Broad structural (fuzzy) induction head: on a token that fills the same slot as an... |
 | 2026-11-21 19:49 | [20261121T194922Z](EleutherAI--pythia-70m-L3-H0-20261121T194922Z) | review | VERIFIED (self-reviewed) | 0.95 | 0.10 | Retrospective template-continuation head: it fires when the current token continues a... |
 | 2026-11-19 09:59 | [20261119T095940Z](EleutherAI--pythia-70m-L3-H0-20261119T095940Z) | review | VERIFIED (self-reviewed) | 0.90 | 0.10 | This head fires on tokens that continue a repeated multi-token document template... |

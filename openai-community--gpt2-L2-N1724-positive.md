@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-11-20)
+**Latest status:** REJECTED (2026-12-05)
 
 > Fires retrospectively on the bare-infinitive token 'be' acting as copula or passive auxiliary directly licensed by a preceding modal (will/can/could/would), negation (not/n't), or subjunctive/imperative licensor (let), i.e. the '[modal/not/let] be + predicative/passive complement' construction. It stays near baseline on finite copulas (is/are/was) in the same frames and on other bare infinitives (seem/feel/denote/have) after the same licensors, and changing the complement word after 'be' does not change its peak.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 04:50 | [20261205T045003Z](openai-community--gpt2-L2-N1724-positive-20261205T045003Z) | reevaluation | REJECTED (self-reviewed) | 0.55 | 0.11 | Fires retrospectively on the bare-infinitive token 'be' acting as copula or passive... |
 | 2026-11-20 15:50 | [20261120T155044Z](openai-community--gpt2-L2-N1724-positive-20261120T155044Z) | reevaluation | REJECTED (self-reviewed) | 0.55 | 0.10 | Fires retrospectively on the bare-infinitive token 'be' acting as copula or passive... |
 | 2026-11-14 11:00 | [20261114T110050Z](openai-community--gpt2-L2-N1724-positive-20261114T110050Z) | review | REJECTED (self-reviewed) | 0.55 | 0.8 | Fires retrospectively on the bare-infinitive token 'be' acting as copula or passive... |
 
