@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **5889** · units: **3667** · NEEDS_REVISION: 2864 · REJECTED: 1404 · VERIFIED: 1621
+Experiments: **5891** · units: **3669** · NEEDS_REVISION: 2866 · REJECTED: 1404 · VERIFIED: 1621
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -92,6 +92,7 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
 | [2026-12-05](EleutherAI--pythia-70m-L5-N1839-positive-20261205T234205Z) | [EleutherAI/pythia-70m L5/N1839+](EleutherAI--pythia-70m-L5-N1839-positive) | review | NEEDS_REVISION | 0.79 | The pole fires on an interior or word-initial subword piece of a rare Latin-script word that is... |
+| [2026-12-05](openai-community--gpt2-L11-N1970-positive-20261205T233329Z) | [openai-community/gpt2 L11/N1970+](openai-community--gpt2-L11-N1970-positive) | review | NEEDS_REVISION (self-reviewed) | 0.62 | The pole fires on discourse-continuation words that open a new sentence or clause and move the... |
 | [2026-12-05](openai-community--gpt2-L5-N2559-positive-20261205T233241Z) | [openai-community/gpt2 L5/N2559+](openai-community--gpt2-L5-N2559-positive) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.85 | This pole is a retrospective detector of the closed-class word that heads a relational... |
 | [2026-12-05](Qwen--Qwen2.5-1.5B-L16-N5314-negative-20261205T232219Z) | [Qwen/Qwen2.5-1.5B L16/N5314−](Qwen--Qwen2.5-1.5B-L16-N5314-negative) | reevaluation | REJECTED (self-reviewed) | 0.57 | This pole fires retrospectively on the copula (is/be/was) or the head noun itself that completes... |
 | [2026-12-05](EleutherAI--pythia-70m-L5-N1889-positive-20261205T231959Z) | [EleutherAI/pythia-70m L5/N1889+](EleutherAI--pythia-70m-L5-N1889-positive) | review | NEEDS_REVISION | 0.62 | Broad: this pole is weakly active (about 0.35-0.5 of max) on almost any fluent English prose,... |
@@ -225,6 +226,7 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 | [2026-12-05](Qwen--Qwen2.5-1.5B-L5-N6511-negative-20261205T032635Z) | [Qwen/Qwen2.5-1.5B L5/N6511−](Qwen--Qwen2.5-1.5B-L5-N6511-negative) | review | NEEDS_REVISION | 0.70 | Retrospective detector for legal/judicial proceedings and institutions: it fires on the... |
 | [2026-12-05](EleutherAI--pythia-70m-L0-N648-positive-20261205T031340Z) | [EleutherAI/pythia-70m L0/N648+](EleutherAI--pythia-70m-L0-N648-positive) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.65 | Retrospective and context-free: at layer 0 this pole is a piece lookup, so its strength is a... |
 | [2026-12-05](EleutherAI--pythia-70m-L3-N1554-positive-20261205T031022Z) | [EleutherAI/pythia-70m L3/N1554+](EleutherAI--pythia-70m-L3-N1554-positive) | review | NEEDS_REVISION | 0.72 | Fires strongest (about 0.55-0.9 of max) on the closing token of a bracketed aside that restates... |
+| [2026-12-05](EleutherAI--pythia-70m-L2-N1740-positive-20261205T030809Z) | [EleutherAI/pythia-70m L2/N1740+](EleutherAI--pythia-70m-L2-N1740-positive) | review | NEEDS_REVISION | 0.68 | This early-layer pole fires on the token that closes a multi-token lexical unit begun by the... |
 | [2026-12-05](EleutherAI--pythia-70m-L4-N1452-positive-20261205T025525Z) | [EleutherAI/pythia-70m L4/N1452+](EleutherAI--pythia-70m-L4-N1452-positive) | review | REJECTED | 0.53 | Broad and retrospective. Its strong peaks sit on the token that completes a specific,... |
 | [2026-12-05](EleutherAI--pythia-70m-L3-N97-positive-20261205T025500Z) | [EleutherAI/pythia-70m L3/N97+](EleutherAI--pythia-70m-L3-N97-positive) | review | NEEDS_REVISION | 0.90 | This pole fires retrospectively on the opening of a third-person subject-predicate unit in... |
 | [2026-12-05](EleutherAI--pythia-70m-L0-N1842-positive-20261205T025053Z) | [EleutherAI/pythia-70m L0/N1842+](EleutherAI--pythia-70m-L0-N1842-positive) | review | NEEDS_REVISION | 0.93 | This pole is a context-free layer-0 unigram lookup (token identity explains 100% of variance and... |
