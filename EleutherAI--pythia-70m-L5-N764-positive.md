@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-04)
+**Latest status:** NEEDS_REVISION (2026-12-05)
 
 > The pole fires retrospectively inside a clause that literally predicates an observable physical behavior, composition, measured quantity, or state of the concrete physical substance, material, foodstuff, component, or structure that the clause is about (a material exhibits emission, gold is 99.9 percent pure, spices are combined, fabric sticks, a pan is smoking hot, an ingredient list), peaking on the light connective words (with, and, of, are, they, it, commas) or the material/property term inside that predication. Clauses about people, organizations, abstract ideas, software, or financial positions stay near zero even when they borrow the same syntax or mention a material in passing, as do instructions that merely move, store, assign, configure, or trade matter without predicating its physical state, and metaphorical physical vocabulary applied to abstractions; isolated firings on section/version numbers (2., 2-DoF, 2-step, FDTD) and stray code/math symbols are acknowledged leftovers outside this claim.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 01:39 | [20261205T013926Z](EleutherAI--pythia-70m-L5-N764-positive-20261205T013926Z), revises [20261204T200028Z](EleutherAI--pythia-70m-L5-N764-positive-20261204T200028Z) | review | NEEDS_REVISION | 0.80 | 0.11 | The pole fires retrospectively inside a clause that literally predicates an observable... |
 | 2026-12-04 20:22 | [20261204T202247Z](EleutherAI--pythia-70m-L5-N764-positive-20261204T202247Z), revises [20261204T200028Z](EleutherAI--pythia-70m-L5-N764-positive-20261204T200028Z) | review | NEEDS_REVISION (self-reviewed) | 0.68 | 0.11 | The pole fires retrospectively inside a clause that literally predicates an observable... |
 | 2026-12-04 20:00 | [20261204T200028Z](EleutherAI--pythia-70m-L5-N764-positive-20261204T200028Z) | review | NEEDS_REVISION | 0.75 | 0.11 | The pole fires in expository, technical or instructional prose that characterises... |
 
