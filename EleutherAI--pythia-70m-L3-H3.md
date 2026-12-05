@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-30)
+**Latest status:** VERIFIED (2026-12-05)
 
-> Induction-style copy head: strongly active (about 0.4-1.0 of max) on an early or middle piece of the second or later occurrence of a rare multi-token word, name, identifier or number phrase already seen in the context ('ull' of a repeated 'Skullpocket', 'NOT' of a repeated 'ENOTSUP', ' Number' of a repeated 'Bureau Number 37970', the '#' of '#endif' after '#ifdef', ' ن' of a repeated 'نادي'), where it attends to the distinctive token that followed the earlier copy; it is also broadly active (0.4-0.7) on Tamil, Devanagari and Bengali text, whose byte-fragment tokens recur constantly. First mentions, ordinary English prose with no repeat, single unrepeated sentences in Cyrillic, Greek, Arabic or CJK, and repeats made only of common words ('The cat sat on the mat' twice) stay below about 0.2; repeated short names, comma lists and loose parallel phrases sometimes cross only weakly (0.25-0.4).
+> Broad induction (repeat-and-copy) head: at token t it attends to the token that followed the most recent earlier occurrence of t's own token and copies that token into the residual (copying score +0.66, and the peak's attention lands on exactly that follower in the top examples). It is strong (about 0.3-1.0 of max) where the copied follower is a distinctive piece - a repeated multi-token name, identifier, code directive, number, list item or template slot ('Moondram Pirai', '#endif' after '#ifdef', 'float valve', 'sum(values)', a repeated 'budget'/'theatre' clause frame), repeated word pieces in compounds ('saturated/monounsaturated/polyunsaturated'), repeated clauses ('Сегодня хорошая погода' twice), and longer Arabic, Devanagari, Bengali, Tamil, Korean, Chinese and Greek text, whose recurring byte-fragment tokens provide an earlier match on a large share of tokens even without a repeated word. It is weak (0.0-0.24) on first mentions and unique text with no earlier copy (single code lines, one-off prose, a few-token non-Latin sentence such as 'ذهبت إلى السوق.'), and on repeats whose copied follower is an ordinary function or common word (repeated 'the'/'of', 'The cat sat on the mat' twice, the repeated one-token names in 'Skullpocket the gnome...' and 'The engineer met Quillon...', 'The report on the state of the region...'); repeats of a common content word straddle the line (about 0.15-0.55), and very short non-Latin sentences can fall below it.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 18:22 | [20261205T182247Z](EleutherAI--pythia-70m-L3-H3-20261205T182247Z) | review | VERIFIED | 0.93 | 0.11 | Broad induction (repeat-and-copy) head: at token t it attends to the token that... |
 | 2026-11-30 03:24 | [20261130T032408Z](EleutherAI--pythia-70m-L3-H3-20261130T032408Z) | review | NEEDS_REVISION | 0.78 | 0.10 | Induction-style copy head: strongly active (about 0.4-1.0 of max) on an early or... |
 | 2026-11-24 21:51 | [20261124T215114Z](EleutherAI--pythia-70m-L3-H3-20261124T215114Z) | review | NEEDS_REVISION (self-reviewed) | 0.64 | 0.10 | An induction (repeat-and-copy) head: at token t it attends to the token that... |
 | 2026-11-18 05:16 | [20261118T051632Z](EleutherAI--pythia-70m-L3-H3-20261118T051632Z) | review | VERIFIED (self-reviewed) | 0.80 | 0.10 | Broad induction-style head that is at most weakly active on ordinary prose without... |
