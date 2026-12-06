@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **5925** · units: **3690** · NEEDS_REVISION: 2885 · REJECTED: 1407 · VERIFIED: 1633
+Experiments: **5929** · units: **3692** · NEEDS_REVISION: 2887 · REJECTED: 1407 · VERIFIED: 1635
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -91,6 +91,10 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-06](openai-community--gpt2-L6-N2687-positive-20261206T114213Z) | [openai-community/gpt2 L6/N2687+](openai-community--gpt2-L6-N2687-positive) | review | VERIFIED (self-reviewed) | 0.90 | The pole fires on the word that completes a clause stating a stable fact about a character or... |
+| [2026-12-06](EleutherAI--pythia-70m-L1-N155-positive-20261206T112550Z) | [EleutherAI/pythia-70m L1/N155+](EleutherAI--pythia-70m-L1-N155-positive) | review | NEEDS_REVISION | 0.78 | A broad, retrospective token-identity detector (token identity explains 52% of its variance): it... |
+| [2026-12-06](openai-community--gpt2-L9-N330-positive-20261206T110920Z) | [openai-community/gpt2 L9/N330+](openai-community--gpt2-L9-N330-positive) | reevaluation | NEEDS_REVISION | 0.73 | Fires on runs of ALL-CAPS English text (headlines, section headings, names and case captions in... |
+| [2026-12-06](EleutherAI--pythia-70m-L1-N1605-positive-20261206T110644Z) | [EleutherAI/pythia-70m L1/N1605+](EleutherAI--pythia-70m-L1-N1605-positive) | review | VERIFIED | 0.75 | The pole is a retrospective intra-word detector: it fires when the current token is a... |
 | [2026-12-06](EleutherAI--pythia-70m-L0-N2032-positive-20261206T104422Z) | [EleutherAI/pythia-70m L0/N2032+](EleutherAI--pythia-70m-L0-N2032-positive) | review | NEEDS_REVISION | 0.84 | This is a layer-0, purely retrospective token-identity detector: 100% of the input attribution... |
 | [2026-12-06](EleutherAI--pythia-70m-L2-N431-positive-20261206T104357Z) | [EleutherAI/pythia-70m L2/N431+](EleutherAI--pythia-70m-L2-N431-positive) | review | NEEDS_REVISION (self-reviewed) | 0.70 | Retrospective superposed layer-2 pole firing across five token-plus-context triggers: (1) '... |
 | [2026-12-06](Qwen--Qwen2.5-1.5B-L12-N323-positive-20261206T102029Z) | [Qwen/Qwen2.5-1.5B L12/N323+](Qwen--Qwen2.5-1.5B-L12-N323-positive) | review | VERIFIED | 0.93 | Retrospective detector of a formal-register action head in a compact coordination: it fires when... |

@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-11)
+**Latest status:** NEEDS_REVISION (2026-12-06)
 
 > Fires on runs of ALL-CAPS English text (headlines, section headings, names and case captions in capitals), peaking at 0.55-1.0 of max on capitalised function words and word pieces inside a multi-word caps run (' THROUGH'/'OUGH', ' THE', ' FOR', ' TO', ' ON', 'ING', 'ENT', 'ARD', the '-' in 'ANNE-MARIE'), from the second caps word onward; Title Case headlines reach only about 0.4-0.65 (e.g. 'Gobbles Up', 'Puts Us') and the same words in lowercase stay low. Floor: the first token of any prompt sits at about 0.20 of max, short plain lowercase sentences with concrete nouns and verbs peak at 0.20-0.25, but longer ordinary prose often reaches 0.25-0.35 on pronouns, auxiliaries and 'that'/'to' (weakly active), so a negative must be short plain prose, code, or lowercase text.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-06 11:09 | [20261206T110920Z](openai-community--gpt2-L9-N330-positive-20261206T110920Z) | reevaluation | NEEDS_REVISION | 0.73 | 0.11 | Fires on runs of ALL-CAPS English text (headlines, section headings, names and case... |
 | 2026-11-11 20:21 | [20261111T202145Z](openai-community--gpt2-L9-N330-positive-20261111T202145Z) | reevaluation | NEEDS_REVISION | 0.73 | 0.8 | Fires on runs of ALL-CAPS English text (headlines, section headings, names and case... |
 | 2026-10-27 20:04 | [20261027T200433Z](openai-community--gpt2-L9-N330-positive-20261027T200433Z) | review | NEEDS_REVISION | 0.73 | 0.7 | Fires on runs of ALL-CAPS English text (headlines, section headings, names and case... |
 
