@@ -4,13 +4,14 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **5929** · units: **3692** · NEEDS_REVISION: 2887 · REJECTED: 1407 · VERIFIED: 1635
+Experiments: **5948** · units: **3702** · NEEDS_REVISION: 2897 · REJECTED: 1409 · VERIFIED: 1642
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
 
 | Date | Unit | Outcome | Active share | Page |
 | --- | --- | --- | --- | --- |
+| 2026-12-06 16:18 | EleutherAI/pythia-70m L3/N1084− | default-on | 76% | [20261206T161854Z](Stop-EleutherAI--pythia-70m-L3-N1084-negative-20261206T161854Z) |
 | 2026-12-05 20:05 | EleutherAI/pythia-70m L5/N86− | default-on | 79% | [20261205T200500Z](Stop-EleutherAI--pythia-70m-L5-N86-negative-20261205T200500Z) |
 | 2026-12-05 16:43 | EleutherAI/pythia-70m L2/N1108− | default-on | 58% | [20261205T164332Z](Stop-EleutherAI--pythia-70m-L2-N1108-negative-20261205T164332Z) |
 | 2026-12-05 10:44 | openai-community/gpt2 L0/N2495− | default-on | 83% | [20261205T104452Z](Stop-openai-community--gpt2-L0-N2495-negative-20261205T104452Z) |
@@ -91,6 +92,25 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-06](EleutherAI--pythia-70m-L2-H5-20261206T190300Z) | [EleutherAI/pythia-70m L2/H5](EleutherAI--pythia-70m-L2-H5) | review | NEEDS_REVISION | 0.78 | Broad, retrospective attention head that reads line starts: it is active-weak (0.25-0.40 of max)... |
+| [2026-12-06](EleutherAI--pythia-70m-L5-N458-negative-20261206T182857Z) | [EleutherAI/pythia-70m L5/N458−](EleutherAI--pythia-70m-L5-N458-negative) | review | NEEDS_REVISION | 0.70 | N458- is the GELU-dip (negative) half of neuron 458 and is broad: about half of the scan's... |
+| [2026-12-06](Qwen--Qwen2.5-1.5B-L9-N6960-positive-20261206T175440Z) | [Qwen/Qwen2.5-1.5B L9/N6960+](Qwen--Qwen2.5-1.5B-L9-N6960-positive) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.71 | Fires retrospectively when text reports that an agent (I, we, a court, board, or authors) has... |
+| [2026-12-06](EleutherAI--pythia-70m-L2-N2026-positive-20261206T175026Z) | [EleutherAI/pythia-70m L2/N2026+](EleutherAI--pythia-70m-L2-N2026-positive) | review | VERIFIED | 0.80 | Retrospective detector for English mathematical vocabulary: it fires (0.4-1.0 of max) on tokens... |
+| [2026-12-06](openai-community--gpt2-L6-N864-positive-20261206T174913Z) | [openai-community/gpt2 L6/N864+](openai-community--gpt2-L6-N864-positive) | review | VERIFIED (self-reviewed) | 1.00 | The pole fires on the word that carries a turn in a TinyStories-style story: a character feeling... |
+| [2026-12-06](EleutherAI--pythia-70m-L4-H6-20261206T172917Z) | [EleutherAI/pythia-70m L4/H6](EleutherAI--pythia-70m-L4-H6) | review | VERIFIED | 0.75 | L4/H6 is a broad single-anchor copy head: at each position it writes the value of the one token... |
+| [2026-12-06](EleutherAI--pythia-70m-L4-H6-20261206T165627Z) | [EleutherAI/pythia-70m L4/H6](EleutherAI--pythia-70m-L4-H6) | review | NEEDS_REVISION | 0.72 | L4/H6 is a broad single-anchor copy head: its attention is near-uniform over the earlier context... |
+| [2026-12-06](openai-community--gpt2-L2-N152-positive-20261206T163539Z) | [openai-community/gpt2 L2/N152+](openai-community--gpt2-L2-N152-positive) | review | VERIFIED | 0.93 | Retrospective lexical detector for English measurement vocabulary: the pole fires whenever the... |
+| [2026-12-06](Qwen--Qwen2.5-1.5B-L3-N8036-positive-20261206T161623Z) | [Qwen/Qwen2.5-1.5B L3/N8036+](Qwen--Qwen2.5-1.5B-L3-N8036-positive) | review | VERIFIED | 1.00 | The pole fires on the word-final subword fragment of a Romanian or Moldovan place or personal... |
+| [2026-12-06](Qwen--Qwen2.5-1.5B-L6-N2081-negative-20261206T154841Z) | [Qwen/Qwen2.5-1.5B L6/N2081−](Qwen--Qwen2.5-1.5B-L6-N2081-negative) | review | NEEDS_REVISION | 0.70 | Broad retrospective unit: at the 0.25 line it fires when the current token is a non-initial... |
+| [2026-12-06](EleutherAI--pythia-70m-L2-N1532-positive-20261206T151536Z) | [EleutherAI/pythia-70m L2/N1532+](EleutherAI--pythia-70m-L2-N1532-positive) | review | NEEDS_REVISION | 0.68 | The pole is a broad lexical-semantic unit: it is strongly active (0.4-2.2 of max) on abstract... |
+| [2026-12-06](Qwen--Qwen2.5-0.5B-L20-N564-positive-20261206T143409Z) | [Qwen/Qwen2.5-0.5B L20/N564+](Qwen--Qwen2.5-0.5B-L20-N564-positive) | reevaluation | REJECTED (self-reviewed) | 0.50 | This pole fires retrospectively when the current token names a mind, mental faculty, or inner... |
+| [2026-12-06](Qwen--Qwen2.5-1.5B-L8-N4173-positive-20261206T143036Z) | [Qwen/Qwen2.5-1.5B L8/N4173+](Qwen--Qwen2.5-1.5B-L8-N4173-positive) | review | REJECTED | 0.57 | Retrospective uncertainty detector: the pole fires when the current token is a surprising... |
+| [2026-12-06](Qwen--Qwen2.5-1.5B-L8-N4173-positive-20261206T140527Z) | [Qwen/Qwen2.5-1.5B L8/N4173+](Qwen--Qwen2.5-1.5B-L8-N4173-positive) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.70 | This pole fires on the single token that closes a word opening a conventional designation - an... |
+| [2026-12-06](Qwen--Qwen2.5-1.5B-L26-H6-20261206T140301Z) | [Qwen/Qwen2.5-1.5B L26/H6](Qwen--Qwen2.5-1.5B-L26-H6) | review | NEEDS_REVISION | 0.68 | Retrospective numeral head that fires on the digits of a multi-digit numeral in a fixed... |
+| [2026-12-06](Qwen--Qwen2.5-0.5B-L6-N18-negative-20261206T133127Z) | [Qwen/Qwen2.5-0.5B L6/N18−](Qwen--Qwen2.5-0.5B-L6-N18-negative) | review | VERIFIED | 0.79 | The pole encodes the CONTAINER concept: it peaks on a word that names a hollow receptacle or... |
+| [2026-12-06](EleutherAI--pythia-70m-L1-N514-positive-20261206T132036Z) | [EleutherAI/pythia-70m L1/N514+](EleutherAI--pythia-70m-L1-N514-positive) | review | NEEDS_REVISION | 0.82 | This is a determiner-phrase and quantified-nominal head detector: it fires strongly (0.75-1.3 of... |
+| [2026-12-06](EleutherAI--pythia-70m-L4-N860-positive-20261206T123143Z) | [EleutherAI/pythia-70m L4/N860+](EleutherAI--pythia-70m-L4-N860-positive) | review | VERIFIED | 0.93 | A broad, graded retrospective detector of the English vocabulary of empirical evidence: it is... |
+| [2026-12-06](EleutherAI--pythia-70m-L4-N860-positive-20261206T121625Z) | [EleutherAI/pythia-70m L4/N860+](EleutherAI--pythia-70m-L4-N860-positive) | review | NEEDS_REVISION | 0.88 | A retrospective detector of the vocabulary of empirical examination and its records: it peaks on... |
 | [2026-12-06](openai-community--gpt2-L6-N2687-positive-20261206T114213Z) | [openai-community/gpt2 L6/N2687+](openai-community--gpt2-L6-N2687-positive) | review | VERIFIED (self-reviewed) | 0.90 | The pole fires on the word that completes a clause stating a stable fact about a character or... |
 | [2026-12-06](EleutherAI--pythia-70m-L1-N155-positive-20261206T112550Z) | [EleutherAI/pythia-70m L1/N155+](EleutherAI--pythia-70m-L1-N155-positive) | review | NEEDS_REVISION | 0.78 | A broad, retrospective token-identity detector (token identity explains 52% of its variance): it... |
 | [2026-12-06](openai-community--gpt2-L9-N330-positive-20261206T110920Z) | [openai-community/gpt2 L9/N330+](openai-community--gpt2-L9-N330-positive) | reevaluation | NEEDS_REVISION | 0.73 | Fires on runs of ALL-CAPS English text (headlines, section headings, names and case captions in... |

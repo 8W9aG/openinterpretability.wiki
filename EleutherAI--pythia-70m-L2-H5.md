@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-28)
+**Latest status:** NEEDS_REVISION (2026-12-06)
 
-> Broad early head, measured on every token including the first: plain English prose is active-weak about one text in four (0.2-0.4 of max, usually on the first one to three tokens such as 'She', 'Many', 'After', 'He said'), and non-English Latin-script prose (Turkish, Spanish, Polish, Portuguese) is active on nearly every token at 0.35-0.55, highest on diacritic byte-fragment tokens. It is strongest (0.6-1.0 of max) on the line-start indentation token of a C/Java/PHP block-comment line ('     ' before '*') when the previous comment line also began with indentation + '*' (it attends back to that earlier '*'), strong (0.4-0.5) on the newline ending the second or later of several equally indented code or ' *' lines, and on 'using' after a byte-order mark at document start (0.72); the only class predicted inactive is a numbered English list item 'D. <plain English sentence>' of 7-15 tokens, and markdown '-' bullets, '>' quotes and '#' comment lines stay at or below 0.3.
+> Broad, retrospective attention head that reads line starts: it is active-weak (0.25-0.40 of max) when a text opens with a leading-whitespace run or with a '*', '-', '>', '#' marker, and when a text has three or more lines that begin with leading whitespace even after a plain title line, peaking on the opening indentation token or on the newline that ends an indented line, and strongest (0.40-1.0) in a multi-line comment block whose lines begin with whitespace+'*'. It is also active-weak (0.35-0.56) on non-English Latin-script prose (Polish, Dutch, Turkish, German, Spanish, French) and on single-line English or short code only through its high-value tokens: the openings 'Many', 'Thanks', 'She', 'We', 'Last', 'using', the phrase 'The trial court', a pronoun's ' said'/' walked', a sentence-final 'last summer/month/week', and a '#' or '-' between one-letter items or a '*' after 'see' ('see * for details', 'a # b # c', 'a - b - c'). It is inactive (<0.25) otherwise, including a multi-line text whose lines start in column 0 with plain words or digits, a text that begins with a plain column-0 line and then has '#', '-', '>' markers only on later lines, and a 'last summer' that is not sentence-final.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-06 19:03 | [20261206T190300Z](EleutherAI--pythia-70m-L2-H5-20261206T190300Z) | review | NEEDS_REVISION | 0.78 | 0.11 | Broad, retrospective attention head that reads line starts: it is active-weak... |
 | 2026-11-28 17:19 | [20261128T171954Z](EleutherAI--pythia-70m-L2-H5-20261128T171954Z) | review | NEEDS_REVISION | 0.75 | 0.10 | Broad early head, measured on every token including the first: plain English prose is... |
 | 2026-11-18 01:53 | [20261118T015345Z](EleutherAI--pythia-70m-L2-H5-20261118T015345Z), revises [20261118T014428Z](EleutherAI--pythia-70m-L2-H5-20261118T014428Z) | review | VERIFIED | 1.00 | 0.10 | Broad early head, measured on every token including the first. Predict plain English... |
 | 2026-11-18 01:44 | [20261118T014428Z](EleutherAI--pythia-70m-L2-H5-20261118T014428Z) | review | NEEDS_REVISION | 0.88 | 0.10 | Broad early head: predict short English prose active-weak about one time in five... |
