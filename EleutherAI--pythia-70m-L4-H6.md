@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-05)
+**Latest status:** VERIFIED (2026-12-06)
 
-> L4/H6 is a broad single-anchor copy head: at each position it puts nearly all its attention (0.9-1.0) on one earlier token and copies that token's identity forward (OV copy score +0.67), so its strength is the distance of that anchor's write from the head's mean write and a text's peak is set by its most distinctive anchor, which is usually not the peak token itself. It is strong (0.45-1.0 of max) when the anchor is an orthographically distinctive token - a numeral, a non-Latin glyph, a symbol such as '][' or '-', or a rare proper-name/brand subword fragment (Saskatoon -> 'oon', Fujisaki -> 'aki', Toronto, Kowalczyk, Zaremba) - active-weak (0.2-0.45) on ordinary prose where the anchor is a common word (weekdays, spelled-out numbers, Cyrillic and short code are therefore not floor cases), and 0 only in clauses with no anchor at all, built solely from the most frequent function words and pronouns (e.g. 'they were there and then they were not there'), where every position parks on the first-token sink and the mean-subtracted write cancels.
+> L4/H6 is a broad single-anchor copy head: at each position it gives nearly all its attention to one earlier or current token and writes that token's value forward, so a position's strength is how far that one anchor's write lies from the head's mean write, and a text's peak is set by its most distinctive anchored token rather than by the peak token itself. Strength rises as the anchored token gets rarer: strong (0.4-1.0 of max) on rare proper-name fragments, byte-fragmented non-Latin runs, and bracketed number/symbol sequences in citations and ranges (Saskatoon, Fujisaki, Toronto, ][, 19-20); weak-active (0.25-0.6) when the text's least-common content word is a moderately infrequent English word (road, bridge, river, path, bus, car, water, wall, room, window, engine, animal, violin, mountain, rail); and at or below the floor (0.00-0.25) when every content word is very frequent (report, committee, family, king, doctor, letter, paper, book, person, problem, story, idea, plan, town, city, street, year, day) or the text is only function words, plus short Russian-Cyrillic and Greek passages. A rare form only counts when the head anchors it, so a bare year numeral at the end of a clause ("The year was 1992.") or a surname that tokenizes into frequent pieces (Devgan) leaves the text at the floor.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-06 06:51 | [20261206T065135Z](EleutherAI--pythia-70m-L4-H6-20261206T065135Z) | review | VERIFIED | 0.89 | 0.11 | L4/H6 is a broad single-anchor copy head: at each position it gives nearly all its... |
 | 2026-12-05 15:23 | [20261205T152310Z](EleutherAI--pythia-70m-L4-H6-20261205T152310Z) | review | NEEDS_REVISION | 1.00 | 0.11 | L4/H6 is a broad single-anchor copy head: at each position it puts nearly all its... |
 | 2026-11-28 11:11 | [20261128T111123Z](EleutherAI--pythia-70m-L4-H6-20261128T111123Z) | review | NEEDS_REVISION | 0.80 | 0.10 | Bimodal single-anchor copy head: at each token it either parks on a sink (the... |
 | 2026-11-28 03:47 | [20261128T034712Z](EleutherAI--pythia-70m-L4-H6-20261128T034712Z) | review | VERIFIED | 0.89 | 0.10 | Bimodal single-anchor pointer: at each token the head either parks on a sink (the... |

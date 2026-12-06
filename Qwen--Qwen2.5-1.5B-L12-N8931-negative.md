@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-11-30)
+**Latest status:** VERIFIED (2026-12-06)
 
 > Fires on 'otherwise' / 'other' / 'else' when it sits right after a coordinator or contrast word ('or', 'and', 'but', 'or perhaps', 'or any', comma) that follows a just-mentioned item, extending that item to 'in other ways / other members of its class'. It is strongest on 'otherwise' in 'X or otherwise Y' / 'small but otherwise comfortable' (about 0.6-1.0 of max), moderate on 'or other N' (0.4-0.6, 'or' beating 'and', weaker after long lists of concrete nouns or names), and weak on 'or anyone else'. The same words with no coordinated anchor right before them ('each other', 'no other choice', 'except where otherwise noted', 'someone else', bare 'Students with other ...') stay below about 0.15.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-06 05:31 | [20261206T053114Z](Qwen--Qwen2.5-1.5B-L12-N8931-negative-20261206T053114Z), revises [20261130T013954Z](Qwen--Qwen2.5-1.5B-L12-N8931-negative-20261130T013954Z) | review | VERIFIED | 0.78 | 0.11 | Fires on 'otherwise' / 'other' / 'else' when it sits right after a coordinator or... |
 | 2026-11-30 02:21 | [20261130T022133Z](Qwen--Qwen2.5-1.5B-L12-N8931-negative-20261130T022133Z), revises [20261130T013954Z](Qwen--Qwen2.5-1.5B-L12-N8931-negative-20261130T013954Z) | review | VERIFIED | 0.80 | 0.10 | Fires on 'otherwise' / 'other' / 'else' when it sits right after a coordinator or... |
 | 2026-11-30 01:39 | [20261130T013954Z](Qwen--Qwen2.5-1.5B-L12-N8931-negative-20261130T013954Z) | review | NEEDS_REVISION | 0.75 | 0.10 | Fires on the word that opens a catch-all extension of a coordinated list, chiefly '... |
 

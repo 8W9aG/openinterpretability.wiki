@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-11-18)
+**Latest status:** VERIFIED (2026-12-06)
 
 > Graded number neuron: it fires strongly (0.55-1.0 of max) on a mid-sentence cardinal number, in digits or words, that a measuring frame introduces as an amount: after 'at', 'to', 'every', 'for', 'after', 'averaging', 'the first/next', or 'a/an' plus a hyphenated unit ('heated at [80]', 'every [5] minutes', 'sentenced to [twelve]', 'a [45]-minute', with the hyphen also strong). Any other mid-sentence number, a bare count ('bought 4 apples') or a label of a physical thing ('room 9', 'Version 4', 'extension 5512', 'Patient 12', 'bus 9', 'read chapter 9'), still gives weak activity of about 0.25-0.45 of max, so count it as weakly active; it is near zero for years ('in 1989', 'in 2010'), for document cross-references after 'see', 'in', 'turn to' or at sentence start ('See Figure 12', 'Table 3 lists', 'turn to page 47'), for a number right after the word 'number', and for non-number words (only 'at' after 'stored' reaches about 0.25 of max).
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-06 04:08 | [20261206T040807Z](EleutherAI--pythia-70m-L3-N456-positive-20261206T040807Z), revises [20261118T204826Z](EleutherAI--pythia-70m-L3-N456-positive-20261118T204826Z) | reevaluation | VERIFIED | 1.00 | 0.11 | Graded number neuron: it fires strongly (0.55-1.0 of max) on a mid-sentence cardinal... |
 | 2026-11-18 21:45 | [20261118T214555Z](EleutherAI--pythia-70m-L3-N456-positive-20261118T214555Z), revises [20261118T204826Z](EleutherAI--pythia-70m-L3-N456-positive-20261118T204826Z) | review | VERIFIED | 1.00 | 0.10 | Graded number neuron: it fires strongly (0.55-1.0 of max) on a mid-sentence cardinal... |
 | 2026-11-18 20:48 | [20261118T204826Z](EleutherAI--pythia-70m-L3-N456-positive-20261118T204826Z) | review | NEEDS_REVISION | 0.88 | 0.10 | Fires on a cardinal number (digits or a number word like 'eleven', 'ten') that the... |
 
