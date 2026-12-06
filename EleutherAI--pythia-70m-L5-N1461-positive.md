@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-27)
+**Latest status:** NEEDS_REVISION (2026-12-06)
 
 > The pole fires retrospectively on light, phrase-closing function tokens - commas, periods, colons, the clitics ' que'/' le'/' y' and short adverbs like ' also'/' currently'/' still' - and the passage's language sets its gain: 27% of tokens fire in Spanish prose and 15% in Portuguese, about 2% in English and other Latin-script text, and near 0% in Tamil, Bengali, Korean, Dutch, Polish, Ukrainian and code. Predict active for such a light token inside Spanish/Portuguese/Catalan/Galician text, and inactive for content words, non-Latin-script passages and code.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-06 01:09 | [20261206T010937Z](EleutherAI--pythia-70m-L5-N1461-positive-20261206T010937Z) | reevaluation | NEEDS_REVISION | 0.77 | 0.11 | The pole fires retrospectively on light, phrase-closing function tokens - commas,... |
 | 2026-11-27 09:39 | [20261127T093900Z](EleutherAI--pythia-70m-L5-N1461-positive-20261127T093900Z) | review | NEEDS_REVISION | 0.77 | 0.10 | The pole fires retrospectively on light, phrase-closing function tokens - commas,... |
 | 2026-11-17 19:10 | [20261117T191038Z](EleutherAI--pythia-70m-L5-N1461-positive-20261117T191038Z) | review | NEEDS_REVISION (self-reviewed) | 0.78 | 0.10 | The pole fires retrospectively on light, phrase-closing function tokens - commas,... |
 

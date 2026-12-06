@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **5891** · units: **3669** · NEEDS_REVISION: 2866 · REJECTED: 1404 · VERIFIED: 1621
+Experiments: **5901** · units: **3673** · NEEDS_REVISION: 2871 · REJECTED: 1405 · VERIFIED: 1625
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -91,6 +91,16 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-06](openai-community--gpt2-L6-N1128-positive-20261206T023349Z) | [openai-community/gpt2 L6/N1128+](openai-community--gpt2-L6-N1128-positive) | review | VERIFIED | 0.88 | OpenAI GPT-2 L6 N1128+ fires at a linking token — a hyphen, determiner, preposition, conjunction... |
+| [2026-12-06](openai-community--gpt2-L5-H6-20261206T022230Z) | [openai-community/gpt2 L5/H6](openai-community--gpt2-L5-H6) | review | REJECTED | 0.57 | A broad previous-token head: it attends almost entirely to the token immediately before it... |
+| [2026-12-06](Qwen--Qwen2.5-1.5B-L23-N7289-positive-20261206T020012Z) | [Qwen/Qwen2.5-1.5B L23/N7289+](Qwen--Qwen2.5-1.5B-L23-N7289-positive) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.65 | Fires on the last token before a clause's predicate (a modal or auxiliary such as 'will', "'ll",... |
+| [2026-12-06](EleutherAI--pythia-70m-L4-N2022-positive-20261206T014621Z) | [EleutherAI/pythia-70m L4/N2022+](EleutherAI--pythia-70m-L4-N2022-positive) | review | VERIFIED | 0.88 | The pole fires on a closed-class operator word in a clause's pre-predicate or quantifier zone:... |
+| [2026-12-06](EleutherAI--pythia-70m-L4-N2022-positive-20261206T013522Z) | [EleutherAI/pythia-70m L4/N2022+](EleutherAI--pythia-70m-L4-N2022-positive) | review | NEEDS_REVISION | 0.82 | The pole fires on a closed-class set or degree/negation operator standing in a clause's... |
+| [2026-12-06](EleutherAI--pythia-70m-L4-N2022-positive-20261206T012510Z) | [EleutherAI/pythia-70m L4/N2022+](EleutherAI--pythia-70m-L4-N2022-positive) | review | NEEDS_REVISION | 0.65 | The pole fires on a quantity/degree operator — the closed-class word that says how much or to... |
+| [2026-12-06](EleutherAI--pythia-70m-L5-N1461-positive-20261206T010937Z) | [EleutherAI/pythia-70m L5/N1461+](EleutherAI--pythia-70m-L5-N1461-positive) | reevaluation | NEEDS_REVISION | 0.77 | The pole fires retrospectively on light, phrase-closing function tokens - commas, periods,... |
+| [2026-12-06](EleutherAI--pythia-70m-L1-N1093-positive-20261206T010509Z) | [EleutherAI/pythia-70m L1/N1093+](EleutherAI--pythia-70m-L1-N1093-positive) | review | VERIFIED | 0.84 | L1/N1093+ is a broad, token-identity-driven layer-1 pole (token id alone explains 54% of its... |
+| [2026-12-06](Qwen--Qwen2.5-1.5B-L26-N2919-positive-20261206T004140Z) | [Qwen/Qwen2.5-1.5B L26/N2919+](Qwen--Qwen2.5-1.5B-L26-N2919-positive) | review | VERIFIED | 0.85 | This pole fires, retrospectively, on the opening sub-token of a word that the tokenizer has to... |
+| [2026-12-06](EleutherAI--pythia-70m-L1-N1093-positive-20261206T000029Z) | [EleutherAI/pythia-70m L1/N1093+](EleutherAI--pythia-70m-L1-N1093-positive) | review | NEEDS_REVISION | 0.68 | L1/N1093+ is a broad layer-1 lexical token-identity unit: it peaks strongly (0.6-1.0 x max) on... |
 | [2026-12-05](EleutherAI--pythia-70m-L5-N1839-positive-20261205T234205Z) | [EleutherAI/pythia-70m L5/N1839+](EleutherAI--pythia-70m-L5-N1839-positive) | review | NEEDS_REVISION | 0.79 | The pole fires on an interior or word-initial subword piece of a rare Latin-script word that is... |
 | [2026-12-05](openai-community--gpt2-L11-N1970-positive-20261205T233329Z) | [openai-community/gpt2 L11/N1970+](openai-community--gpt2-L11-N1970-positive) | review | NEEDS_REVISION (self-reviewed) | 0.62 | The pole fires on discourse-continuation words that open a new sentence or clause and move the... |
 | [2026-12-05](openai-community--gpt2-L5-N2559-positive-20261205T233241Z) | [openai-community/gpt2 L5/N2559+](openai-community--gpt2-L5-N2559-positive) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.85 | This pole is a retrospective detector of the closed-class word that heads a relational... |
