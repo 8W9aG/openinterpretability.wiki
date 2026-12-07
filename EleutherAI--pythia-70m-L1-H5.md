@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-11-28)
+**Latest status:** REJECTED (2026-12-05)
 
-> Broad previous-token head: predict ordinary English text of five or more words ACTIVE, weakly (about 0.25-0.5 of max) on some ordinary noun or verb, whether or not it contains a trigger, and strongly active (0.55-1.0 of max) on the word right after 'how'/'How' when that word is the degree adjective/adverb/quantifier it modifies ('how much/big/secure/protected/glad'), and somewhat less (about 0.5-0.7) on the noun after 'both' ('both sides'), 'of' in 'what kind of', and the verb after 'To'/'to' or 'When' ('To achieve', 'When evaluating'). The only inactive classes are a single-token word or interjection with punctuation ('Yes.', 'Hello.', 'Right?', 'Stop!') and bare decimals, percentages, prices and fractions ('3.14159', '98.6', '3.5%', '$1,299.00', '1/2'); short sentences of three or four words and non-English text sit near the line and are not part of the claim.
+> Broad previous-token head: it attends back to a closed-class phrase-opener and its write departs far from its average write only when the current token is the phrase head that opener scopes - a gradable degree word after how (how well/much/long/quickly), a noun after what or after a quantifier/numeral (what kind/time, both sides, each side, two sides), a bare verb after infinitival to (to help/establish), or a participle after when (when purchasing/walking) - so such licensed bigrams peak at 0.4-1.0 on that head word or on the 'of' of 'kind of'. Without a licensed pair it is weak: ordinary English prose of two or more words is active-weak (0.2-0.45, on a preposition, pronoun or an unlicensed wh-word such as 'at how' or 'me how', so this band straddles the line), while one-word prompts, numeral/symbol strings, repeated-token strings and short sentences whose only pairs are very frequent ones ('I know how the story ends', 'I know what the answer is', 'I know the kind of music') stay below 0.25.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 14:32 | [20261205T143253Z](EleutherAI--pythia-70m-L1-H5-20261205T143253Z) | review | REJECTED | 0.57 | 0.11 | Broad previous-token head: it attends back to a closed-class phrase-opener and its... |
 | 2026-11-28 11:34 | [20261128T113414Z](EleutherAI--pythia-70m-L1-H5-20261128T113414Z) | review | VERIFIED | 0.97 | 0.10 | Broad previous-token head: predict ordinary English text of five or more words ACTIVE,... |
 | 2026-11-26 09:26 | [20261126T092602Z](EleutherAI--pythia-70m-L1-H5-20261126T092602Z), revises [20261124T054157Z](EleutherAI--pythia-70m-L1-H5-20261124T054157Z) | review | REJECTED (self-reviewed) | 0.57 | 0.10 | Broad query-gated previous-token head: the current word's query controls attention... |
 | 2026-11-24 05:41 | [20261124T054157Z](EleutherAI--pythia-70m-L1-H5-20261124T054157Z) | review | REJECTED (self-reviewed) | 0.53 | 0.10 | This head acts retrospectively on the content word immediately following a... |

@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-11-16)
+**Latest status:** VERIFIED (2026-12-05)
 
 > The positive pole is a layer-0 token detector for CHANNEL: it fires whenever the current token is the word 'channel' in its common BPE forms (' channel', '-channel', '_channel', 'Channel', 'channels', ' CHANNEL', 'channelId') or in translation ('通道', '频道', 'канал', 'kênh'), and it shows graded partial activation on a halo of tokens whose embeddings carry the same bounded-passage/connector sense (lane, passage, ford, crossing, tunnel, bridge, corridor, doorway, hatch, driveway, freeway, highway, dam, ditch, pavement, inlet, outlet, sink, junction, intersection, port, harbor, HDMI, adapter, plug, interface, viewport, iframe, beacon). Firing is retrospective and essentially token-driven — it is set by the current token's own embedding (the same token fires at a similar strength in different carriers and at different positions; open-route nouns like road, street, path and route and tube nouns like pipe, tube and duct stay below the halo level, and unrelated nouns like cabinet and table do not fire), with a few unrelated rare tokens from the same embedding neighbourhood (e.g. Renault, Chen, Refuge, Meadow) firing at the moderate halo level.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 22:15 | [20261205T221511Z](Qwen--Qwen2.5-0.5B-L0-N4065-positive-20261205T221511Z) | reevaluation | VERIFIED | 0.89 | 0.11 | The positive pole is a layer-0 token detector for CHANNEL: it fires whenever the... |
 | 2026-11-16 02:59 | [20261116T025916Z](Qwen--Qwen2.5-0.5B-L0-N4065-positive-20261116T025916Z) | review | VERIFIED | 0.89 | 0.9 | The positive pole is a layer-0 token detector for CHANNEL: it fires whenever the... |
 | 2026-11-13 16:44 | [20261113T164437Z](Qwen--Qwen2.5-0.5B-L0-N4065-positive-20261113T164437Z) | review | VERIFIED (self-reviewed) | 1.00 | 0.8 | The positive pole is a layer-0 token detector for CHANNEL: it fires whenever the... |
 
