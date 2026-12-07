@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-11-16)
+**Latest status:** REJECTED (2026-12-06)
 
 > This pole fires when the current token is a non-final part of a conventionalized multi-token unit — a proper name, title, idiom, hyphenated compound, noun-plus-complement construction, or long word — so that the unit is underway but not yet complete. The same surface token fires weakly when the unit is broken (compositional or novel use) or when it is chunk-final.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-06 22:56 | [20261206T225625Z](openai-community--gpt2-L7-N2159-positive-20261206T225625Z) | reevaluation | REJECTED | 0.57 | 0.11 | This pole fires when the current token is a non-final part of a conventionalized... |
 | 2026-11-16 02:17 | [20261116T021724Z](openai-community--gpt2-L7-N2159-positive-20261116T021724Z) | review | REJECTED | 0.57 | 0.9 | This pole fires when the current token is a non-final part of a conventionalized... |
 | 2026-11-12 08:28 | [20261112T082824Z](openai-community--gpt2-L7-N2159-positive-20261112T082824Z) | review | REJECTED (self-reviewed) | 0.27 | 0.8 | This pole fires when the current token is a non-final part of a conventionalized... |
 
