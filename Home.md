@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **6360** · units: **3950** · NEEDS_REVISION: 3072 · REJECTED: 1536 · VERIFIED: 1752
+Experiments: **6366** · units: **3956** · NEEDS_REVISION: 3074 · REJECTED: 1539 · VERIFIED: 1753
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -422,6 +422,12 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L18-N444-negative-20261207T194138Z) | [Qwen/Qwen2.5-0.5B L18/N444−](Qwen--Qwen2.5-0.5B-L18-N444-negative) | review | REJECTED (self-reviewed) | 0.59 | This pole is a weak, broad detector of quantified-mass / quantified-set phrasing: it fires on... |
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L4-N2514-positive-20261207T193737Z) | [Qwen/Qwen2.5-0.5B L4/N2514+](Qwen--Qwen2.5-0.5B-L4-N2514-positive) | review | REJECTED (self-reviewed) | 0.49 | A broad, retrospective "word-final segment closed" detector: the pole peaks on a content-word... |
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L22-N1019-positive-20261207T193655Z) | [Qwen/Qwen2.5-0.5B L22/N1019+](Qwen--Qwen2.5-0.5B-L22-N1019-positive) | review | VERIFIED (self-reviewed) | 0.92 | A context-gated plural/3rd-person-plural agreement detector: the pole fires where a long,... |
+| [2026-12-07](Qwen--Qwen2.5-0.5B-L17-N2794-positive-20261207T192516Z) | [Qwen/Qwen2.5-0.5B L17/N2794+](Qwen--Qwen2.5-0.5B-L17-N2794-positive) | review | REJECTED (self-reviewed) | 0.47 | This pole spikes on the final segment of an inflected nominal form when that segment is a... |
+| [2026-12-07](Qwen--Qwen2.5-0.5B-L5-N2883-positive-20261207T192420Z) | [Qwen/Qwen2.5-0.5B L5/N2883+](Qwen--Qwen2.5-0.5B-L5-N2883-positive) | review | NEEDS_REVISION (self-reviewed) | 0.64 | Retrospective detector of the word-final sibilant/alveolar suffix chunk: the pole fires on the... |
+| [2026-12-07](Qwen--Qwen2.5-0.5B-L18-N429-positive-20261207T192331Z) | [Qwen/Qwen2.5-0.5B L18/N429+](Qwen--Qwen2.5-0.5B-L18-N429-positive) | review | VERIFIED (self-reviewed) | 0.80 | A broad, sharply-gated post-modifier linker detector: the unit reads a just-completed head... |
+| [2026-12-07](Qwen--Qwen2.5-0.5B-L0-N706-positive-20261207T191822Z) | [Qwen/Qwen2.5-0.5B L0/N706+](Qwen--Qwen2.5-0.5B-L0-N706-positive) | review | REJECTED (self-reviewed) | 0.58 | Broad, retrospective "less-predictable content word just read" marker: strength rises at the... |
+| [2026-12-07](Qwen--Qwen2.5-0.5B-L4-N4858-positive-20261207T191500Z) | [Qwen/Qwen2.5-0.5B L4/N4858+](Qwen--Qwen2.5-0.5B-L4-N4858-positive) | review | NEEDS_REVISION (self-reviewed) | 0.69 | Fires on the closing subword of a plural human-group noun — the plural/agentive suffix that... |
+| [2026-12-07](Qwen--Qwen2.5-0.5B-L23-N26-negative-20261207T191158Z) | [Qwen/Qwen2.5-0.5B L23/N26−](Qwen--Qwen2.5-0.5B-L23-N26-negative) | review | REJECTED (self-reviewed) | 0.43 | A broad retrospective 'clause-junction' detector: the pole peaks on a short high-frequency... |
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L20-N3855-negative-20261207T185425Z) | [Qwen/Qwen2.5-0.5B L20/N3855−](Qwen--Qwen2.5-0.5B-L20-N3855-negative) | review | NEEDS_REVISION (self-reviewed) | 0.71 | Retrospectively, this pole marks a slot where an already-introduced third-person plural referent... |
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L15-N3954-negative-20261207T185005Z) | [Qwen/Qwen2.5-0.5B L15/N3954−](Qwen--Qwen2.5-0.5B-L15-N3954-negative) | review | NEEDS_REVISION (self-reviewed) | 0.64 | This pole fires on the finite agreement slot of a definite singular count-NP — the... |
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L21-N1688-positive-20261207T184842Z) | [Qwen/Qwen2.5-0.5B L21/N1688+](Qwen--Qwen2.5-0.5B-L21-N1688-positive) | review | VERIFIED (self-reviewed) | 0.90 | A narrow, essentially Greek-script unit: it peaks on the small Greek subword fragment that bears... |
