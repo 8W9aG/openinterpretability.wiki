@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **6474** · units: **4003** · NEEDS_REVISION: 3127 · REJECTED: 1552 · VERIFIED: 1795
+Experiments: **6481** · units: **4009** · NEEDS_REVISION: 3131 · REJECTED: 1553 · VERIFIED: 1797
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -100,14 +100,21 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-08](EleutherAI--pythia-70m-L3-N1451-positive-20261208T230033Z) | [EleutherAI/pythia-70m L3/N1451+](EleutherAI--pythia-70m-L3-N1451-positive) | review | REJECTED | 0.57 | Broad, retrospective unit for quantity and extent: it is strongly active (0.5-1.0 of max) on a... |
+| [2026-12-08](EleutherAI--pythia-70m-L2-N891-positive-20261208T225438Z) | [EleutherAI/pythia-70m L2/N891+](EleutherAI--pythia-70m-L2-N891-positive) | review | VERIFIED | 0.80 | Broad, retrospective surface-form unit: it sits at about 0.18-0.24 of max on ordinary... |
+| [2026-12-08](EleutherAI--pythia-70m-L3-N1685-positive-20261208T224713Z) | [EleutherAI/pythia-70m L3/N1685+](EleutherAI--pythia-70m-L3-N1685-positive) | review | VERIFIED | 0.75 | The pole fires retrospectively on the token that quantifies, grades, compares or negates rather... |
+| [2026-12-08](EleutherAI--pythia-70m-L2-N1558-positive-20261208T224441Z) | [EleutherAI/pythia-70m L2/N1558+](EleutherAI--pythia-70m-L2-N1558-positive) | review | NEEDS_REVISION | 0.85 | Retrospective: this pole fires when the current token completes a frequent chunk -- the second... |
+| [2026-12-08](EleutherAI--pythia-70m-L5-N271-positive-20261208T223246Z) | [EleutherAI/pythia-70m L5/N271+](EleutherAI--pythia-70m-L5-N271-positive) | review | NEEDS_REVISION | 0.82 | Retrospective relational-proposition detector: it fires on of, in, on, at, to, from and for when... |
 | [2026-12-08](EleutherAI--pythia-70m-L2-N1305-positive-20261208T222511Z) | [EleutherAI/pythia-70m L2/N1305+](EleutherAI--pythia-70m-L2-N1305-positive) | review | VERIFIED | 0.72 | The pole is broad and retrospective: it runs a weak baseline of about 0.18-0.22 of max under... |
 | [2026-12-08](EleutherAI--pythia-70m-L0-N489-positive-20261208T221436Z) | [EleutherAI/pythia-70m L0/N489+](EleutherAI--pythia-70m-L0-N489-positive) | review | VERIFIED | 0.93 | A layer-0, context-free current-token detector: activation depends only on the current token... |
+| [2026-12-08](EleutherAI--pythia-70m-L0-N921-positive-20261208T221244Z) | [EleutherAI/pythia-70m L0/N921+](EleutherAI--pythia-70m-L0-N921-positive) | review | NEEDS_REVISION | 0.85 | At layer 0 the pole is a context-free BPE-token lookup - 100% of each peak's input attribution... |
 | [2026-12-08](EleutherAI--pythia-70m-L0-N193-positive-20261208T220402Z) | [EleutherAI/pythia-70m L0/N193+](EleutherAI--pythia-70m-L0-N193-positive) | review | VERIFIED | 0.90 | Retrospective layer-0 token detector: the current token alone sets the value (token identity... |
 | [2026-12-08](EleutherAI--pythia-70m-L2-N1088-positive-20261208T220300Z) | [EleutherAI/pythia-70m L2/N1088+](EleutherAI--pythia-70m-L2-N1088-positive) | review | VERIFIED | 0.90 | Broad unit: it is predicted active (typically 0.3-0.9 of max) exactly when a text contains at... |
 | [2026-12-08](EleutherAI--pythia-70m-L0-N547-positive-20261208T215146Z) | [EleutherAI/pythia-70m L0/N547+](EleutherAI--pythia-70m-L0-N547-positive) | review | VERIFIED | 0.85 | This layer-0 pole is a single-token travel/transport-and-fare detector: it fires on the token in... |
 | [2026-12-08](EleutherAI--pythia-70m-L2-N1171-positive-20261208T214447Z) | [EleutherAI/pythia-70m L2/N1171+](EleutherAI--pythia-70m-L2-N1171-positive) | review | VERIFIED | 0.95 | Broad running-line unit: activation is set by how much continuous space-separated text the model... |
 | [2026-12-08](EleutherAI--pythia-70m-L4-N1729-positive-20261208T214438Z) | [EleutherAI/pythia-70m L4/N1729+](EleutherAI--pythia-70m-L4-N1729-positive) | review | NEEDS_REVISION | 0.72 | The pole is a retrospective detector of the onset of a 'with'/'by'/'using' complement that says... |
 | [2026-12-08](EleutherAI--pythia-70m-L3-H5-20261208T213545Z) | [EleutherAI/pythia-70m L3/H5](EleutherAI--pythia-70m-L3-H5) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.97 | L3/H5 is an induction (repeat-continuation) head: it fires while the current tokens extend a... |
+| [2026-12-08](EleutherAI--pythia-70m-L4-N1837-positive-20261208T213416Z) | [EleutherAI/pythia-70m L4/N1837+](EleutherAI--pythia-70m-L4-N1837-positive) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.70 | Retrospective numeral-quantity unit: this pole's bulk activity follows a token that is the... |
 | [2026-12-08](EleutherAI--pythia-70m-L0-N489-positive-20261208T213413Z) | [EleutherAI/pythia-70m L0/N489+](EleutherAI--pythia-70m-L0-N489-positive) | review | NEEDS_REVISION | 0.88 | A layer-0, context-free token-identity detector: it saturates at the unit's maximum exactly when... |
 | [2026-12-08](EleutherAI--pythia-70m-L0-N193-positive-20261208T213146Z) | [EleutherAI/pythia-70m L0/N193+](EleutherAI--pythia-70m-L0-N193-positive) | review | NEEDS_REVISION | 0.85 | Retrospective, context-free Layer-0 token detector that fires on five tight token families: (1)... |
 | [2026-12-08](EleutherAI--pythia-70m-L1-N172-positive-20261208T212745Z) | [EleutherAI/pythia-70m L1/N172+](EleutherAI--pythia-70m-L1-N172-positive) | review | NEEDS_REVISION | 0.75 | Broad, retrospective token-level unit: it is weakly active (0.25-0.4 x max) on single... |
