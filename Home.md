@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **6354** · units: **3945** · NEEDS_REVISION: 3070 · REJECTED: 1535 · VERIFIED: 1749
+Experiments: **6355** · units: **3945** · NEEDS_REVISION: 3070 · REJECTED: 1535 · VERIFIED: 1750
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -97,6 +97,7 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-08](Qwen--Qwen2.5-0.5B-L9-N3275-positive-20261208T055957Z) | [Qwen/Qwen2.5-0.5B L9/N3275+](Qwen--Qwen2.5-0.5B-L9-N3275-positive) | review | VERIFIED | 0.90 | Pole N3275+ fires on plural first- or third-person reference to a human group inside a clause... |
 | [2026-12-08](Qwen--Qwen2.5-0.5B-L3-N2456-positive-20261208T055446Z) | [Qwen/Qwen2.5-0.5B L3/N2456+](Qwen--Qwen2.5-0.5B-L3-N2456-positive) | review | VERIFIED | 1.00 | Retrospective dial on rare s-final word pieces: the pole fires when the current subword token... |
 | [2026-12-08](openai-community--gpt2-L6-N2620-positive-20261208T055140Z) | [openai-community/gpt2 L6/N2620+](openai-community--gpt2-L6-N2620-positive) | review | VERIFIED (self-reviewed) | 0.97 | The pole fires on the comma that follows a short reply opener at the start of a spoken turn: a... |
 | [2026-12-08](Qwen--Qwen2.5-0.5B-L9-N3275-positive-20261208T053304Z) | [Qwen/Qwen2.5-0.5B L9/N3275+](Qwen--Qwen2.5-0.5B-L9-N3275-positive) | review | NEEDS_REVISION | 0.68 | The pole fires on explicit plural human-group reference carried by a strong cue: a plural... |
