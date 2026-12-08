@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-12-08)
+**Latest status:** VERIFIED (2026-12-08)
 
-> Fires most strongly (above ~0.65 of max) on semantically light 'frame' words that head a fixed quantifier, connective or hedging construction: category/quantity nouns (kind(s), sort, type, bunch, lot), connective nouns (result, consequence, addition, contrast, fact, particular, pros) and raising verbs (seem(s)/seemed, appears), peaking when they complete phrases like 'of any/some/every kind/sort', 'as a result', 'in addition/contrast/fact', 'Something seems'; ordinary content words in the same slot ('of every color', 'as a rule', 'a group of', 'looks') reach only ~0.3-0.5 of max, and everything is damped in the first ~5 tokens of a text. A weaker secondary source is the middle subword piece of long non-English words (Dutch, Spanish, Slavic) split into several fragments.
+> The pole is broad and retrospective: it runs a weak baseline of about 0.18-0.22 of max under nearly every token, so it crosses the 0.25 line on most running text - most passages of about ten or more tokens, and almost any shorter passage that has a comma, an internal sentence break, a prepositional or adverbial phrase ('to the shop', 'in the park', 'early in the morning'), markup, code, a URL, a version string or a labelled hash line, or a long word the tokenizer splits into pieces ('durchgeführt', 'zorgvuldig', 'unobtrusively') - peaking at 0.3-0.6, usually on a complement's head noun, a following function word, or a mid-word fragment. It stays below the line only on short (about seven tokens or fewer) single-clause texts that begin with a determiner or pronoun and state one plain condition or action with no comma, prepositional/adverbial phrase or split word (e.g. 'The X was Y.', 'She bought a car.', 'The matter is settled now.'), on short unstructured token lines made of bare digits, hex or single letters ('1 2 3 4', 'Check bytes deadbeef 0xcafebabe') or a lone ID/UUID, on isolated single words, and on the Lorem ipsum and quick-brown-fox word lists.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 22:25 | [20261208T222511Z](EleutherAI--pythia-70m-L2-N1305-positive-20261208T222511Z), revises [20261208T212046Z](EleutherAI--pythia-70m-L2-N1305-positive-20261208T212046Z) | review | VERIFIED | 0.72 | 0.11 | The pole is broad and retrospective: it runs a weak baseline of about 0.18-0.22 of max... |
 | 2026-12-08 21:20 | [20261208T212046Z](EleutherAI--pythia-70m-L2-N1305-positive-20261208T212046Z) | reevaluation | REJECTED | 0.53 | 0.11 | Fires most strongly (above ~0.65 of max) on semantically light 'frame' words that head... |
 | 2026-11-29 01:57 | [20261129T015704Z](EleutherAI--pythia-70m-L2-N1305-positive-20261129T015704Z) | review | REJECTED | 0.53 | 0.10 | Fires most strongly (above ~0.65 of max) on semantically light 'frame' words that head... |
 
