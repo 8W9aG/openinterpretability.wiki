@@ -11,6 +11,8 @@
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-11-30 08:53 | [20261130T085332Z](EleutherAI--pythia-70m-L4-H7-20261130T085332Z) | review | REJECTED (self-reviewed) | 0.50 | 0.10 | L4/H7 is a broad content-carrying head: its attention stays parked on the text's first... |
+| 2026-11-25 02:07 | [20261125T020703Z](EleutherAI--pythia-70m-L4-H7-20261125T020703Z), revises [20261125T012159Z](EleutherAI--pythia-70m-L4-H7-20261125T012159Z) | review | NEEDS_REVISION (self-reviewed) | 0.85 | 0.10 | L4/H7 copies one earlier token: at every position it puts 0.93-1.0 of its attention on... |
+| 2026-11-25 01:21 | [20261125T012159Z](EleutherAI--pythia-70m-L4-H7-20261125T012159Z) | review | NEEDS_REVISION (self-reviewed) | 0.68 | 0.10 | L4/H7 is a broad copy head: at almost every token it puts nearly all of its attention... |
 | 2026-11-18 22:44 | [20261118T224403Z](EleutherAI--pythia-70m-L4-H7-20261118T224403Z), revises [20261118T201608Z](EleutherAI--pythia-70m-L4-H7-20261118T201608Z) | review | VERIFIED | 0.80 | 0.10 | A broad head whose activity grows with how much text it has read: on the first ~8... |
 | 2026-11-18 20:16 | [20261118T201608Z](EleutherAI--pythia-70m-L4-H7-20261118T201608Z), revises [20261118T194708Z](EleutherAI--pythia-70m-L4-H7-20261118T194708Z) | review | NEEDS_REVISION | 0.75 | 0.10 | A second-member head: on ordinary prose it is silent (strength 0, attention parked on... |
 | 2026-11-18 19:47 | [20261118T194708Z](EleutherAI--pythia-70m-L4-H7-20261118T194708Z), revises [20261118T191537Z](EleutherAI--pythia-70m-L4-H7-20261118T191537Z) | review | NEEDS_REVISION | 0.75 | 0.10 | A sequence-continuation head that is silent (strength ~0, attention parked on the... |

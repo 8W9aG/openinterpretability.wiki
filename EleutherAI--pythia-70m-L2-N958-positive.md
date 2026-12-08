@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-04)
+**Latest status:** NEEDS_REVISION (2026-12-08)
 
 > N958 fires retrospectively on a token that is only a piece of a longer word, not a word in its own right: word-internal and word-final subword fragments in morphologically rich or non-Latin-script text ('iel' in udzieliło, 'ун' in рахунку, 'ин' in Кетамин, 'ute' in auteur, 'yd' in yaşanmamasıydı, 'sk' in Buczyńskiego) and word-initial fragments of long words (' str', ' Su', ' anim', ' di' are among its highest-mean tokens). Ordinary whole-word English prose keeps it low, with two acknowledged leftovers: the similative 'as' after not/almost/at least/be, whose complement is still to come, and replacement-character tokens from corrupted encodings.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 18:27 | [20261208T182749Z](EleutherAI--pythia-70m-L2-N958-positive-20261208T182749Z), revises [20261204T011442Z](EleutherAI--pythia-70m-L2-N958-positive-20261204T011442Z) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.88 | 0.11 | N958 fires retrospectively on a token that is only a piece of a longer word, not a... |
 | 2026-12-04 02:17 | [20261204T021748Z](EleutherAI--pythia-70m-L2-N958-positive-20261204T021748Z), revises [20261204T011442Z](EleutherAI--pythia-70m-L2-N958-positive-20261204T011442Z) | review | NEEDS_REVISION (self-reviewed) | 0.88 | 0.10 | N958 fires retrospectively on a token that is only a piece of a longer word, not a... |
 | 2026-12-04 01:14 | [20261204T011442Z](EleutherAI--pythia-70m-L2-N958-positive-20261204T011442Z) | review | NEEDS_REVISION | 0.80 | 0.10 | Fires retrospectively when the current token is a highly predictable local... |
 

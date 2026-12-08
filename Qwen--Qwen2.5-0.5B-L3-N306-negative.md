@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-24)
+**Latest status:** VERIFIED (2026-12-08)
 
-> The pole detects the lexical field of inherited culture: it fires on culture/cultural, heritage, tradition(s)/traditional, history/historic, the stems ' pat' (patrimony, patina), ' archae'/'olog'/'ologie' (archaeology), 'lore' (folklore) and 'picturesque', including the cognates that share these tokens in other languages (patrimonio, tradicion, Tradition, 'وطني', 'قدس'). It is keyed to those word forms rather than to the heritage topic - a bare mention of the word 'culture' still fires (1.2) and so does ' pat' in patita or patrolling (2.7 and 2.2 in the scan) - while passages that carry the heritage idea in other words (museum, monument, artifact, ancient, medieval, festival, crafts, cuisine, architecture, 'songs and stories handed down') and the laboratory senses of ' culture' (cell culture, yogurt culture) stay below the active threshold; the same neuron's positive pole instead rises on shopping/product text (2.8 on a '$9.99' game blurb versus 0.1 on the culture sentences).
+> The pole is a form-keyed detector of the inherited-culture and history vocabulary: it reaches the activation line on the word forms heritage, tradition(s), traditional, cultural, historic, tolerate/tolerant, patrimony and patina, and on the Latin pieces those forms split into ('-ition' in a capitalised 'Tradition', 'trad-', 'toler-', 'cul-' as in 'cul ture', '-able' in 'heritable'), whatever the sense. It stays below the line when the same idea is carried by other words (museum, artifacts, archaeology, folklore, customs, antiquity, historical) and on generic Latinate or journalistic vocabulary (institutional, literature, economic); 'culture' is a weak-band form that only reaches the line after a learned lead-in, and the noun 'tolerance' and 'tolerated' stay below while 'tolerant', 'tolerate' and capitalised 'Tolerance' fire.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 20:30 | [20261208T203000Z](Qwen--Qwen2.5-0.5B-L3-N306-negative-20261208T203000Z), revises [20261124T112816Z](Qwen--Qwen2.5-0.5B-L3-N306-negative-20261124T112816Z) | review | VERIFIED | 0.85 | 0.11 | The pole is a form-keyed detector of the inherited-culture and history vocabulary: it... |
 | 2026-11-24 11:28 | [20261124T112816Z](Qwen--Qwen2.5-0.5B-L3-N306-negative-20261124T112816Z) | review | NEEDS_REVISION | 0.82 | 0.10 | The pole detects the lexical field of inherited culture: it fires on culture/cultural,... |
 | 2026-11-21 20:31 | [20261121T203154Z](Qwen--Qwen2.5-0.5B-L3-N306-negative-20261121T203154Z) | review | VERIFIED (self-reviewed) | 0.88 | 0.10 | The pole detects the lexical field of inherited culture: it fires on culture/cultural,... |
 

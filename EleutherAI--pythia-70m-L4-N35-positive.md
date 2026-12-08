@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-12-02)
+**Latest status:** REJECTED (2026-12-08)
 
 > The pole marks a word-onset sub-token that carries the *content* of the statement rather than its scaffolding: it fires on the first piece of a low-frequency, morphologically complex word ('d|ixième', 'z|daniem', 'g|iorni', 'd|ient', 's|близили', 'p|oursuit', 'k|orte') when that word sits right after a short high-frequency function word, and on the first piece of an information-bearing short token after such a function word ('$|50', ' can| op', ' available| through', ' file in |the|', ' * |more'). Function words themselves ('est', 'ensuite', 'il', 'in', 'die') stay at the floor; what fires is the following word's onset, i.e. the splice from scaffolding to content. It is retrospective (ablation KL 0.0011, mechanism=retrospective; 61% of attribution lies far back in context, so this is a register/spacing prior that flags an upcoming low-frequency onset rather than a specific predicted token).
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 21:01 | [20261208T210129Z](EleutherAI--pythia-70m-L4-N35-positive-20261208T210129Z), revises [20261202T144239Z](EleutherAI--pythia-70m-L4-N35-positive-20261202T144239Z) | reevaluation | REJECTED (self-reviewed) | 0.51 | 0.11 | The pole marks a word-onset sub-token that carries the *content* of the statement... |
 | 2026-12-02 16:14 | [20261202T161400Z](EleutherAI--pythia-70m-L4-N35-positive-20261202T161400Z), revises [20261202T144239Z](EleutherAI--pythia-70m-L4-N35-positive-20261202T144239Z) | review | REJECTED (self-reviewed) | 0.51 | 0.10 | The pole marks a word-onset sub-token that carries the *content* of the statement... |
 | 2026-12-02 14:42 | [20261202T144239Z](EleutherAI--pythia-70m-L4-N35-positive-20261202T144239Z) | review | REJECTED (self-reviewed) | 0.42 | 0.10 | The pole fires on the first sub-token of a *low-frequency, morphologically complex... |
 

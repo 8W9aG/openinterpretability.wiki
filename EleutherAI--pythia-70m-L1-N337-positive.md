@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-04)
+**Latest status:** VERIFIED (2026-12-08)
 
-> Retrospective subword-piece detector: the pole fires when the current token is a fragment of a longer word spelled across a token boundary, either a leading fragment that anticipates a completion (sed-, DES-, sir-) or a trailing continuation (-mt, -ant, -kl, -static, -anger, -olev, -n, Devanagari -ं), peaking at the boundary; short whole-word tokens that frequently serve as compound or inflection pieces (side as in seaside/outside, there as in thereby/therein, depends as depend+-s) drive it through the same direction, most strongly after frequent collocates (League, house/city, -osis nouns).
+> Broad, mostly volume-driven detector: in natural running text it reaches the line as soon as the stretch is long enough to contain one ambiguous content word, so a multi-clause sentence, or a single clause of roughly a dozen or more tokens, is active-weak in English and in any other language (measured peaks ' released' 0.83, ' come' 0.64, ' ist' 0.50, 'У' 0.43, ' sat' 0.25), while only short single-clause fragments of the most frequent everyday words (about ten tokens or fewer) and code stay below. Superimposed on that is a near-maximum band of sparse token types that fire however short the surrounding text is — ' there' in every context, ' course', 'harmless', 'promises', the pieces 'uster'/'ering'/'static', and the German 'Die' — while the sibling inflection 'promised' stays quiet.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 19:15 | [20261208T191534Z](EleutherAI--pythia-70m-L1-N337-positive-20261208T191534Z), revises [20261204T191655Z](EleutherAI--pythia-70m-L1-N337-positive-20261204T191655Z) | review | VERIFIED | 0.79 | 0.11 | Broad, mostly volume-driven detector: in natural running text it reaches the line as... |
 | 2026-12-04 19:16 | [20261204T191655Z](EleutherAI--pythia-70m-L1-N337-positive-20261204T191655Z) | reevaluation | NEEDS_REVISION | 0.80 | 0.11 | Retrospective subword-piece detector: the pole fires when the current token is a... |
 | 2026-12-04 19:12 | [20261204T191229Z](EleutherAI--pythia-70m-L1-N337-positive-20261204T191229Z) | review | NEEDS_REVISION | 0.80 | 0.10 | Retrospective subword-piece detector: the pole fires when the current token is a... |
 

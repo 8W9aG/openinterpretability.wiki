@@ -4,12 +4,13 @@
 
 **Latest status:** NEEDS_REVISION (2026-12-05)
 
-> Broad, retrospective unit of ordinary connected text: it is near zero on degenerate or impoverished input (one token type repeated — a single word, numeral word or letter —, spelled-out counting or month lists, whitespace, texts of one or two tokens) and it saturates at 0.9–1.0 of max across any span that keeps adding ordinary lexical variety, in prose, dialogue, code, any script or language, with the peaks carried by frequent function words, punctuation, newlines and common word pieces inside such a varied span. It is not a length, topic, part-of-speech, language, source or surprisal unit: a 20-token monotone run stays silent while an absurd continuation ('hallway' to 'potato') or a repeated whole phrase leaves its reading unchanged, and a few short simple sentences stay at zero with no shared feature I can name, so a short clause's reading is the weakest part of this hypothesis.
+> Broad retrospective integrator over a multi-dozen-token window: it climbs toward its ceiling on essentially any running text that is not highly predictable closed-vocabulary English — varied prose, dialogue and code in any language or script, and also unfamiliar or degenerate stretches such as rare-word and single-letter loops (potato, z), 'and'/'or' loops, foreign-language enumerations (uno dos tres, janvier fevrier), digit strings, function-word salads, and repeated whole phrases. It stays near zero only on trivially short inputs and on sustained highly predictable closed-vocabulary English: monotone loops of a single common word (the, of, cat), short-period article or noun cycles (the a an; cat dog bird fish), canonical English month/number-word orderings, and short familiar sentence stretches of common words with no novelty.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 03:10 | [20261205T031042Z](EleutherAI--pythia-70m-L3-N483-negative-20261205T031042Z), revises [20261205T024133Z](EleutherAI--pythia-70m-L3-N483-negative-20261205T024133Z) | review | NEEDS_REVISION | 0.70 | 0.11 | Broad retrospective integrator over a multi-dozen-token window: it climbs toward its... |
 | 2026-12-05 02:41 | [20261205T024133Z](EleutherAI--pythia-70m-L3-N483-negative-20261205T024133Z), revises [20261205T020831Z](EleutherAI--pythia-70m-L3-N483-negative-20261205T020831Z) | review | NEEDS_REVISION | 0.86 | 0.11 | Broad, retrospective unit of ordinary connected text: it is near zero on degenerate or... |
 | 2026-12-05 02:08 | [20261205T020831Z](EleutherAI--pythia-70m-L3-N483-negative-20261205T020831Z) | review | NEEDS_REVISION | 0.67 | 0.11 | Broad, slowly integrating unpredictability unit: the pole's strength at a position... |
 

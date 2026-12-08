@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-05)
+**Latest status:** NEEDS_REVISION (2026-12-08)
 
-> Broad: weakly active (0.25-0.4x max) on ordinary English prose content words, and sharply peaked (0.6-1.0x max) where an entity is presented in a state rather than as the agent of an action - locative and positional verbs in finite form (stood, stands, sits, lies, lay, hung) and configurational, dimensional and inscriptional verbs in their passive, participial or attributive forms (was covered, was built, was closed, was broken, shaped, measured, written, laid, worn, located, trimmed, designed, published), plus stative property, dimension and persistence phrases (large and heavy, two hundred feet tall, a record low, still waiting). The same transitive verbs in active-voice eventive use (the smith built the gate, they covered the road with snow, the maid closed the window), eventive passives of non-configurational verbs (was read, was held, was lost), and short conversational, instructional or code text stay below the line.
+> Broad English state-and-property unit: it fires when the text contains a word describing a thing's or situation's condition, fixed state or measured property - a condition participle used non-finitely or as a modifier (covered, kept, set, made, built, written, closed, started, loaded, cleared, folded, painted, patched, buried, bent, torn, boarded, swollen, stacked, carved, broken, aged, planted), a position verb of physical position (stood, stands, sits, lay, hung) plus 'standing' and 'stood' in any use (including 'standing committee' and 'stood for election'), a dimension or quality adjective (long, short, narrow, quiet, thin, tall, wide, heavy, large), or the persistence adverb 'still'; register does not matter, so institutional, legal, technical, code-comment and code-string contexts count, as do bare lists of such words. English text whose state words are only finite transitive action verbs with an agent and object ('the staff cleaned the room', 'the reporter covered the trial', 'the board made a decision'), eventive passives such as 'was held in Vienna', administrative questions with none of these words, and non-English text (Spanish, French, Cyrillic) stay below the line.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 19:44 | [20261208T194452Z](EleutherAI--pythia-70m-L5-N254-positive-20261208T194452Z), revises [20261205T002353Z](EleutherAI--pythia-70m-L5-N254-positive-20261205T002353Z) | review | NEEDS_REVISION | 0.60 | 0.11 | Broad English state-and-property unit: it fires when the text contains a word... |
 | 2026-12-05 00:23 | [20261205T002353Z](EleutherAI--pythia-70m-L5-N254-positive-20261205T002353Z), revises [20261204T235716Z](EleutherAI--pythia-70m-L5-N254-positive-20261204T235716Z) | review | NEEDS_REVISION | 0.60 | 0.11 | Broad: weakly active (0.25-0.4x max) on ordinary English prose content words, and... |
 | 2026-12-04 23:57 | [20261204T235716Z](EleutherAI--pythia-70m-L5-N254-positive-20261204T235716Z) | review | NEEDS_REVISION | 0.78 | 0.11 | Broad final-layer unit: weakly active (0.25-0.4x max) on ordinary English prose... |
 
