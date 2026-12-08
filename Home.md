@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **6355** · units: **3945** · NEEDS_REVISION: 3070 · REJECTED: 1535 · VERIFIED: 1750
+Experiments: **6358** · units: **3948** · NEEDS_REVISION: 3071 · REJECTED: 1535 · VERIFIED: 1752
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -97,6 +97,8 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-08](Qwen--Qwen2.5-0.5B-L17-N1449-positive-20261208T063811Z) | [Qwen/Qwen2.5-0.5B L17/N1449+](Qwen--Qwen2.5-0.5B-L17-N1449-positive) | review | VERIFIED | 0.88 | Qwen2.5-0.5B L17/N1449+ is a very sparse retrospective detector for a coordinated subject list... |
+| [2026-12-08](Qwen--Qwen2.5-0.5B-L21-N4307-positive-20261208T062726Z) | [Qwen/Qwen2.5-0.5B L21/N4307+](Qwen--Qwen2.5-0.5B-L21-N4307-positive) | review | VERIFIED | 0.93 | The pole is a retrospective English plural-noun unit whose output direction promotes the... |
 | [2026-12-08](Qwen--Qwen2.5-0.5B-L9-N3275-positive-20261208T055957Z) | [Qwen/Qwen2.5-0.5B L9/N3275+](Qwen--Qwen2.5-0.5B-L9-N3275-positive) | review | VERIFIED | 0.90 | Pole N3275+ fires on plural first- or third-person reference to a human group inside a clause... |
 | [2026-12-08](Qwen--Qwen2.5-0.5B-L3-N2456-positive-20261208T055446Z) | [Qwen/Qwen2.5-0.5B L3/N2456+](Qwen--Qwen2.5-0.5B-L3-N2456-positive) | review | VERIFIED | 1.00 | Retrospective dial on rare s-final word pieces: the pole fires when the current subword token... |
 | [2026-12-08](openai-community--gpt2-L6-N2620-positive-20261208T055140Z) | [openai-community/gpt2 L6/N2620+](openai-community--gpt2-L6-N2620-positive) | review | VERIFIED (self-reviewed) | 0.97 | The pole fires on the comma that follows a short reply opener at the start of a spoken turn: a... |
@@ -430,6 +432,7 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L21-N387-negative-20261207T180728Z) | [Qwen/Qwen2.5-0.5B L21/N387−](Qwen--Qwen2.5-0.5B-L21-N387-negative) | review | VERIFIED | 0.83 | Broad, sparse detector of non-English clausal text: it is strongly active (0.5-1.0x max) on the... |
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L16-N3891-negative-20261207T175436Z) | [Qwen/Qwen2.5-0.5B L16/N3891−](Qwen--Qwen2.5-0.5B-L16-N3891-negative) | review | REJECTED (self-reviewed) | 0.47 | This pole fires on the copular/equative slot ('was', 'is', 'est', 'remains', 'be', 'as') that... |
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L22-N4334-positive-20261207T175359Z) | [Qwen/Qwen2.5-0.5B L22/N4334+](Qwen--Qwen2.5-0.5B-L22-N4334-positive) | review | REJECTED (self-reviewed) | 0.55 | The pole fires on short high-frequency function tokens and pronouns sitting mid-clause in... |
+| [2026-12-07](Qwen--Qwen2.5-0.5B-L7-N870-positive-20261207T174524Z) | [Qwen/Qwen2.5-0.5B L7/N870+](Qwen--Qwen2.5-0.5B-L7-N870-positive) | review | NEEDS_REVISION (self-reviewed) | 0.60 | A word-final inflectional-ending / plural-suffix pole: it fires on the sub-token that closes a... |
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L18-N3864-positive-20261207T174454Z) | [Qwen/Qwen2.5-0.5B L18/N3864+](Qwen--Qwen2.5-0.5B-L18-N3864-positive) | review | VERIFIED (self-reviewed) | 0.79 | This pole marks the moment a context has settled on a two-person group and prepares a plural... |
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L18-N4771-positive-20261207T174033Z) | [Qwen/Qwen2.5-0.5B L18/N4771+](Qwen--Qwen2.5-0.5B-L18-N4771-positive) | review | REJECTED (self-reviewed) | 0.50 | Retrospective and extremely sparse: this unit fires almost only on short function-word tokens... |
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L0-N2432-positive-20261207T174004Z) | [Qwen/Qwen2.5-0.5B L0/N2432+](Qwen--Qwen2.5-0.5B-L0-N2432-positive) | review | REJECTED (self-reviewed) | 0.53 | A broad, low-specificity NOUN detector that fires hardest on generic, weakly-referential common... |
