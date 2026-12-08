@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **6346** · units: **3940** · NEEDS_REVISION: 3065 · REJECTED: 1535 · VERIFIED: 1746
+Experiments: **6348** · units: **3941** · NEEDS_REVISION: 3067 · REJECTED: 1535 · VERIFIED: 1746
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -97,6 +97,8 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-08](Qwen--Qwen2.5-0.5B-L23-N2777-positive-20261208T043744Z) | [Qwen/Qwen2.5-0.5B L23/N2777+](Qwen--Qwen2.5-0.5B-L23-N2777-positive) | review | NEEDS_REVISION | 0.60 | This broad, retrospective pole fires on orthographic material that is not an ordinary English... |
+| [2026-12-08](Qwen--Qwen2.5-0.5B-L23-N2458-positive-20261208T043700Z) | [Qwen/Qwen2.5-0.5B L23/N2458+](Qwen--Qwen2.5-0.5B-L23-N2458-positive) | review | NEEDS_REVISION | 0.78 | The pole is a lookahead unit for a declarative clause's singular third-person subject: it fires... |
 | [2026-12-08](Qwen--Qwen2.5-0.5B-L17-N2856-negative-20261208T041007Z) | [Qwen/Qwen2.5-0.5B L17/N2856−](Qwen--Qwen2.5-0.5B-L17-N2856-negative) | review | VERIFIED | 0.82 | Retrospective: a biographical-identification detector that fires on the token linking a person's... |
 | [2026-12-08](Qwen--Qwen2.5-0.5B-L23-N2458-positive-20261208T040019Z) | [Qwen/Qwen2.5-0.5B L23/N2458+](Qwen--Qwen2.5-0.5B-L23-N2458-positive) | review | NEEDS_REVISION | 0.78 | The pole fires on the token that opens a clause's third-person-singular subject: the pronouns... |
 | [2026-12-08](Qwen--Qwen2.5-0.5B-L14-N3180-positive-20261208T034759Z) | [Qwen/Qwen2.5-0.5B L14/N3180+](Qwen--Qwen2.5-0.5B-L14-N3180-positive) | review | NEEDS_REVISION | 0.70 | The pole fires on the head of a noun phrase that names a specific, individually-known entity: a... |
