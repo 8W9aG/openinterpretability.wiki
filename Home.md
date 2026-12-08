@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **6384** · units: **3959** · NEEDS_REVISION: 3083 · REJECTED: 1541 · VERIFIED: 1760
+Experiments: **6389** · units: **3963** · NEEDS_REVISION: 3085 · REJECTED: 1541 · VERIFIED: 1763
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -97,6 +97,11 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-08](Qwen--Qwen2.5-0.5B-L22-N278-positive-20261208T112555Z) | [Qwen/Qwen2.5-0.5B L22/N278+](Qwen--Qwen2.5-0.5B-L22-N278-positive) | review | NEEDS_REVISION | 0.68 | The pole reads the spelling of the token it sits on: it fires when the current token's last... |
+| [2026-12-08](openai-community--gpt2-L4-N1625-positive-20261208T112058Z) | [openai-community/gpt2 L4/N1625+](openai-community--gpt2-L4-N1625-positive) | review | VERIFIED (self-reviewed) | 1.00 | The pole fires on the head word of a definite noun phrase, the word right after 'the' or a... |
+| [2026-12-08](Qwen--Qwen2.5-0.5B-L9-N1507-negative-20261208T110314Z) | [Qwen/Qwen2.5-0.5B L9/N1507−](Qwen--Qwen2.5-0.5B-L9-N1507-negative) | review | VERIFIED | 0.92 | This is a broad, graded, retrospective plural-number detector: it fires most at the token that... |
+| [2026-12-08](Qwen--Qwen2.5-0.5B-L17-N2220-positive-20261208T105454Z) | [Qwen/Qwen2.5-0.5B L17/N2220+](Qwen--Qwen2.5-0.5B-L17-N2220-positive) | review | VERIFIED | 0.78 | The pole fires on a proportional or partitive amount of a whole: a portion, fraction or totality... |
+| [2026-12-08](Qwen--Qwen2.5-0.5B-L4-N2514-positive-20261208T104232Z) | [Qwen/Qwen2.5-0.5B L4/N2514+](Qwen--Qwen2.5-0.5B-L4-N2514-positive) | review | NEEDS_REVISION | 0.82 | A retrospective detector of a rare word-final subword piece: it fires only when the current... |
 | [2026-12-08](Qwen--Qwen2.5-0.5B-L14-N4219-positive-20261208T103256Z) | [Qwen/Qwen2.5-0.5B L14/N4219+](Qwen--Qwen2.5-0.5B-L14-N4219-positive) | review | NEEDS_REVISION | 0.61 | The pole fires on the word-internal fragments the tokenizer produces when it splits a word into... |
 | [2026-12-08](Qwen--Qwen2.5-0.5B-L4-N2514-positive-20261208T100840Z) | [Qwen/Qwen2.5-0.5B L4/N2514+](Qwen--Qwen2.5-0.5B-L4-N2514-positive) | review | NEEDS_REVISION | 0.75 | A broad, retrospective "word-final segment closed" detector: the pole peaks on a content-word... |
 | [2026-12-08](Qwen--Qwen2.5-0.5B-L17-N2794-positive-20261208T100722Z) | [Qwen/Qwen2.5-0.5B L17/N2794+](Qwen--Qwen2.5-0.5B-L17-N2794-positive) | review | NEEDS_REVISION | 0.75 | Retrospective: the pole is a sparse detector of a plural-set nominal nucleus, firing on the... |

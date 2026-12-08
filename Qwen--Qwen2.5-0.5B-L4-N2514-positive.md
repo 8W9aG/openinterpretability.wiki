@@ -4,12 +4,13 @@
 
 **Latest status:** NEEDS_REVISION (2026-12-08)
 
-> A broad, retrospective "word-final segment closed" detector: the pole peaks on a content-word piece that ends in a consonant or marked vowel and completes a multisyllabic word — Latin/Greek endings (-ate, -ial, -ation, -id, -ished, -ano, -right, -al, -ance/-ence), Greek final eta/chunks, Japanese word-final kanji, and short final fragments just before a space, comma or period. It is a segmentation/orthographic feature (a word is being closed), not a topic; the same chunk inside a longer word fires much less, and it is weakly but genuinely active all through ordinary prose wherever a final chunk lands.
+> A retrospective detector of a rare word-final subword piece: it fires only when the current token is a no-leading-space fragment that finishes a word begun in the preceding tokens AND that fragment is one of the pole's informative pieces ('id', 'ished', 'ishing', 'anta', ' ano', 'br|ate', 'ial', 'ation(s)', 'ate', 'ar', 'do', 'iero', 'wo', or a bare 'b' closing a German compound, as in ar|id, langu|ished, plac|id, nov|anta, gioc|ano, gast|ar, Qu|iero, Hal|b|endorf, 就|任), with strength set by that piece (0.25-1.1x max). A familiar ending alone is not enough: words the tokenizer stores whole (' vanishing', ' covered', ' suonano', ' cantano', ' decorate', ' guests'), common low-information fragments ('ta' in tutta, 'ka' in człowiek|a, '.log'), and pieces such as 'ber', ' er', ' is' stay below the line, so ordinary prose is inactive apart from a sparse token-level weak band (0.25-0.55x max) on a few common whole-word tokens at phrase ends ('the idea to', 'policy with', 'cut from', 'two way X', 'tour ... with a guide', 'celebrated', 'songs', 'thoughts', 'claims').
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 10:42 | [20261208T104232Z](Qwen--Qwen2.5-0.5B-L4-N2514-positive-20261208T104232Z), revises [20261208T100840Z](Qwen--Qwen2.5-0.5B-L4-N2514-positive-20261208T100840Z) | review | NEEDS_REVISION | 0.82 | 0.11 | A retrospective detector of a rare word-final subword piece: it fires only when the... |
 | 2026-12-08 10:08 | [20261208T100840Z](Qwen--Qwen2.5-0.5B-L4-N2514-positive-20261208T100840Z) | review | NEEDS_REVISION | 0.75 | 0.11 | A broad, retrospective "word-final segment closed" detector: the pole peaks on a... |
 | 2026-12-07 19:37 | [20261207T193737Z](Qwen--Qwen2.5-0.5B-L4-N2514-positive-20261207T193737Z) | review | REJECTED (self-reviewed) | 0.49 | 0.11 | A broad, retrospective "word-final segment closed" detector: the pole peaks on a... |
 
