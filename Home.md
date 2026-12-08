@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **6358** · units: **3948** · NEEDS_REVISION: 3071 · REJECTED: 1535 · VERIFIED: 1752
+Experiments: **6360** · units: **3950** · NEEDS_REVISION: 3072 · REJECTED: 1536 · VERIFIED: 1752
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -420,6 +420,7 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L21-N2463-negative-20261207T194827Z) | [Qwen/Qwen2.5-0.5B L21/N2463−](Qwen--Qwen2.5-0.5B-L21-N2463-negative) | review | REJECTED (self-reviewed) | 0.54 | This is a lookahead-for-agreement unit on plural (third-person) clause subjects: it peaks on the... |
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L11-N4348-positive-20261207T194401Z) | [Qwen/Qwen2.5-0.5B L11/N4348+](Qwen--Qwen2.5-0.5B-L11-N4348-positive) | review | NEEDS_REVISION (self-reviewed) | 0.73 | This pole fires on a determiner/noun-phrase head that *opens* a plurals-or-collective noun... |
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L18-N444-negative-20261207T194138Z) | [Qwen/Qwen2.5-0.5B L18/N444−](Qwen--Qwen2.5-0.5B-L18-N444-negative) | review | REJECTED (self-reviewed) | 0.59 | This pole is a weak, broad detector of quantified-mass / quantified-set phrasing: it fires on... |
+| [2026-12-07](Qwen--Qwen2.5-0.5B-L4-N2514-positive-20261207T193737Z) | [Qwen/Qwen2.5-0.5B L4/N2514+](Qwen--Qwen2.5-0.5B-L4-N2514-positive) | review | REJECTED (self-reviewed) | 0.49 | A broad, retrospective "word-final segment closed" detector: the pole peaks on a content-word... |
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L22-N1019-positive-20261207T193655Z) | [Qwen/Qwen2.5-0.5B L22/N1019+](Qwen--Qwen2.5-0.5B-L22-N1019-positive) | review | VERIFIED (self-reviewed) | 0.92 | A context-gated plural/3rd-person-plural agreement detector: the pole fires where a long,... |
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L20-N3855-negative-20261207T185425Z) | [Qwen/Qwen2.5-0.5B L20/N3855−](Qwen--Qwen2.5-0.5B-L20-N3855-negative) | review | NEEDS_REVISION (self-reviewed) | 0.71 | Retrospectively, this pole marks a slot where an already-introduced third-person plural referent... |
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L15-N3954-negative-20261207T185005Z) | [Qwen/Qwen2.5-0.5B L15/N3954−](Qwen--Qwen2.5-0.5B-L15-N3954-negative) | review | NEEDS_REVISION (self-reviewed) | 0.64 | This pole fires on the finite agreement slot of a definite singular count-NP — the... |
@@ -432,6 +433,7 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L21-N387-negative-20261207T180728Z) | [Qwen/Qwen2.5-0.5B L21/N387−](Qwen--Qwen2.5-0.5B-L21-N387-negative) | review | VERIFIED | 0.83 | Broad, sparse detector of non-English clausal text: it is strongly active (0.5-1.0x max) on the... |
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L16-N3891-negative-20261207T175436Z) | [Qwen/Qwen2.5-0.5B L16/N3891−](Qwen--Qwen2.5-0.5B-L16-N3891-negative) | review | REJECTED (self-reviewed) | 0.47 | This pole fires on the copular/equative slot ('was', 'is', 'est', 'remains', 'be', 'as') that... |
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L22-N4334-positive-20261207T175359Z) | [Qwen/Qwen2.5-0.5B L22/N4334+](Qwen--Qwen2.5-0.5B-L22-N4334-positive) | review | REJECTED (self-reviewed) | 0.55 | The pole fires on short high-frequency function tokens and pronouns sitting mid-clause in... |
+| [2026-12-07](Qwen--Qwen2.5-0.5B-L0-N2711-positive-20261207T174956Z) | [Qwen/Qwen2.5-0.5B L0/N2711+](Qwen--Qwen2.5-0.5B-L0-N2711-positive) | review | NEEDS_REVISION (self-reviewed) | 0.61 | This deep pole is a low-frequency content-word detector: it fires on the token that just arrived... |
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L7-N870-positive-20261207T174524Z) | [Qwen/Qwen2.5-0.5B L7/N870+](Qwen--Qwen2.5-0.5B-L7-N870-positive) | review | NEEDS_REVISION (self-reviewed) | 0.60 | A word-final inflectional-ending / plural-suffix pole: it fires on the sub-token that closes a... |
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L18-N3864-positive-20261207T174454Z) | [Qwen/Qwen2.5-0.5B L18/N3864+](Qwen--Qwen2.5-0.5B-L18-N3864-positive) | review | VERIFIED (self-reviewed) | 0.79 | This pole marks the moment a context has settled on a two-person group and prepares a plural... |
 | [2026-12-07](Qwen--Qwen2.5-0.5B-L18-N4771-positive-20261207T174033Z) | [Qwen/Qwen2.5-0.5B L18/N4771+](Qwen--Qwen2.5-0.5B-L18-N4771-positive) | review | REJECTED (self-reviewed) | 0.50 | Retrospective and extremely sparse: this unit fires almost only on short function-word tokens... |
