@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **6349** · units: **3942** · NEEDS_REVISION: 3068 · REJECTED: 1535 · VERIFIED: 1746
+Experiments: **6352** · units: **3943** · NEEDS_REVISION: 3070 · REJECTED: 1535 · VERIFIED: 1747
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -97,7 +97,10 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-08](Qwen--Qwen2.5-0.5B-L9-N3275-positive-20261208T053304Z) | [Qwen/Qwen2.5-0.5B L9/N3275+](Qwen--Qwen2.5-0.5B-L9-N3275-positive) | review | NEEDS_REVISION | 0.68 | The pole fires on explicit plural human-group reference carried by a strong cue: a plural... |
+| [2026-12-08](Qwen--Qwen2.5-0.5B-L23-N2777-positive-20261208T052727Z) | [Qwen/Qwen2.5-0.5B L23/N2777+](Qwen--Qwen2.5-0.5B-L23-N2777-positive) | review | NEEDS_REVISION | 0.78 | This broad, retrospective pole reacts to the current token's orthographic form, not to meaning:... |
 | [2026-12-08](Qwen--Qwen2.5-0.5B-L16-N4447-negative-20261208T050529Z) | [Qwen/Qwen2.5-0.5B L16/N4447−](Qwen--Qwen2.5-0.5B-L16-N4447-negative) | review | NEEDS_REVISION | 0.72 | Retrospective and narrowly lexically tuned, not a general plural rule: the pole clears the line... |
+| [2026-12-08](Qwen--Qwen2.5-0.5B-L23-N2458-positive-20261208T050133Z) | [Qwen/Qwen2.5-0.5B L23/N2458+](Qwen--Qwen2.5-0.5B-L23-N2458-positive) | review | VERIFIED | 0.80 | The pole fires, retrospectively, on the token that opens a clause's singular third-person... |
 | [2026-12-08](Qwen--Qwen2.5-0.5B-L23-N2777-positive-20261208T043744Z) | [Qwen/Qwen2.5-0.5B L23/N2777+](Qwen--Qwen2.5-0.5B-L23-N2777-positive) | review | NEEDS_REVISION | 0.60 | This broad, retrospective pole fires on orthographic material that is not an ordinary English... |
 | [2026-12-08](Qwen--Qwen2.5-0.5B-L23-N2458-positive-20261208T043700Z) | [Qwen/Qwen2.5-0.5B L23/N2458+](Qwen--Qwen2.5-0.5B-L23-N2458-positive) | review | NEEDS_REVISION | 0.78 | The pole is a lookahead unit for a declarative clause's singular third-person subject: it fires... |
 | [2026-12-08](Qwen--Qwen2.5-0.5B-L17-N2856-negative-20261208T041007Z) | [Qwen/Qwen2.5-0.5B L17/N2856−](Qwen--Qwen2.5-0.5B-L17-N2856-negative) | review | VERIFIED | 0.82 | Retrospective: a biographical-identification detector that fires on the token linking a person's... |

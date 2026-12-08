@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-08)
+**Latest status:** VERIFIED (2026-12-08)
 
-> The pole is a lookahead unit for a declarative clause's singular third-person subject: it fires on tokens inside the clause-initial subject phrase - a sentence-initial it/that/this/she/he (at the start of a text or after a short non-nominal sentence; a pronoun can fall below the line when the preceding sentence names a concrete place or object such as a house or room), a proper name, or a common-noun subject head, including a high-affinity pre-nominal modifier such as 'busy' in 'The busy manager...' - as the model prepares the third-person-singular present predicate that follows. Its strong band is proper names and clause-initial pronouns/demonstratives (0.4-1.0 of max); common-noun subjects are a token-dependent band whose heads often cross the 0.25 line (cat, dog, cow, bird, horse, car, door, window, sun, rain, plan, report, format, weather, summary) but often stay below it (manager, doctor, student, teacher, program, ticket, book, city, river, house, fish, tree, phone, challenge), and the same tokens as objects, post-verbal subjects, or plural/first/second-person subjects stay below the line.
+> The pole fires, retrospectively, on the token that opens a clause's singular third-person subject: strongly (0.5-0.9 of max) on the singular third-person pronouns and demonstratives It, He, She, This, That and Everyone at a sentence or clause start whatever the predicate is, moderately (0.4-0.6) on a sentence-initial proper name, and in a token-dependent weak band (0.15-0.5, where roughly half of such tokens cross the 0.25 line) on a sentence-initial singular common-noun subject head. It stays below the line on plural and first-person subjects (They, We, Companies, Dogs, Our), expletive There, possessive determiners, and on nouns, names and pronouns in object or non-clause-initial position (after a fronted adverb plus comma, after a subordinator, or in a later sentence), except that a rare multi-piece name can fire on an internal fragment (Fardiano) and a resumptive It after a short first sentence can reach the weak band.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 05:01 | [20261208T050133Z](Qwen--Qwen2.5-0.5B-L23-N2458-positive-20261208T050133Z), revises [20261208T043700Z](Qwen--Qwen2.5-0.5B-L23-N2458-positive-20261208T043700Z) | review | VERIFIED | 0.80 | 0.11 | The pole fires, retrospectively, on the token that opens a clause's singular... |
 | 2026-12-08 04:37 | [20261208T043700Z](Qwen--Qwen2.5-0.5B-L23-N2458-positive-20261208T043700Z), revises [20261208T040019Z](Qwen--Qwen2.5-0.5B-L23-N2458-positive-20261208T040019Z) | review | NEEDS_REVISION | 0.78 | 0.11 | The pole is a lookahead unit for a declarative clause's singular third-person subject:... |
 | 2026-12-08 04:00 | [20261208T040019Z](Qwen--Qwen2.5-0.5B-L23-N2458-positive-20261208T040019Z) | review | NEEDS_REVISION | 0.78 | 0.11 | The pole fires on the token that opens a clause's third-person-singular subject: the... |
 
