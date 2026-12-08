@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-11-30)
+**Latest status:** REJECTED (2026-12-08)
 
-> This is a retrospective token-identity dial rather than a content detector: strength is -GELU(z) of the layer-2 pre-activation, so it is capped at GELU's global minimum (0.170) and the scan's top examples all tie exactly at that ceiling without sharing a meaning. Peak strength is set by the current token: it sits at or near the ceiling (0.14-0.17) on prenominal quantifiers/determiners (a, one, some, any, each, both, many, most, all, several, few, another) and possessive determiners (my, your, our, his), is exactly 0.000 on demonstrative/relative pro-forms (it, its, this, that, these, those, which, such, whose), standalone possessives (mine, yours, hers, ours) and third-person object pronouns (him, her, them) - where the positive pole fires instead - and is weak (<=0.09) on articles, prepositions, copulas and content words (the, to, by, on, was, is, and, file, back); personal pronouns (he, she, they, who, me, us, you) are context-dependent and land between 0.04 and 0.17, and because 'a', 'is', 'of', 'and', 'in' and 'have' still clear 0.25x scale, only text built entirely from the weak class is predicted inactive.
+> A broad, retrospective, near-floor unit: on ordinary prose it is active on most non-initial tokens, and strength is dialled by how high-entropy / uncommitted the current token is - it peaks near its 0.170 ceiling on mid-sentence content and function words that open or extend a clause (' who', ' while', ' whether', ' Based', ' resulting', ' most', ' do', ' is', ' into', ' one', ' about', ' selected', ' they', ' there', ' los', ' de'), on mid-word continuations inside long compounds and dotted identifiers ('Cons' in Consumes, '-ations' in a heading, 'Piraat'), and on numerals like '1998'; it is comparatively weaker (but still above the line) on tokens that close a phrase, on the first token, and on very short prompts. Kurtosis 3.1 and 10% lens agreement confirm it promotes no specific token; it is the mirror of its positive-pole partners (N983+ 'should/is', N1411+ possessives, N1862+ 'my/me') that commit to a specific upcoming grammatical slot.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 00:49 | [20261208T004955Z](openai-community--gpt2-L2-N1432-negative-20261208T004955Z) | review | REJECTED | 0.50 | 0.11 | A broad, retrospective, near-floor unit: on ordinary prose it is active on most... |
 | 2026-11-30 02:56 | [20261130T025604Z](openai-community--gpt2-L2-N1432-negative-20261130T025604Z) | reevaluation | REJECTED (self-reviewed) | 0.54 | 0.10 | This is a retrospective token-identity dial rather than a content detector: strength... |
 | 2026-11-11 07:48 | [20261111T074814Z](openai-community--gpt2-L2-N1432-negative-20261111T074814Z) | review | REJECTED (self-reviewed) | 0.54 | 0.8 | This is a retrospective token-identity dial rather than a content detector: strength... |
 

@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-11-10)
+**Latest status:** REJECTED (2026-12-07)
 
-> Fires retrospectively on the token that completes a multi-token lexical unit: the second subword of a BPE-split word or the second word of a conventionalized two-word collocation or proper name, when the immediately preceding token(s) supplied the first half.
+> A broad 'lexical content' detector: this negative pole sits at 0.9-1.0 of its own max on almost every content-bearing token — plain nouns, verbs, adjectives and names ('train', 'sea', 'wiped', 'feedback', 'engineer') as well as the second subword of a rare word or code identifier ('apache', 'off', 'ing', 'p', 'strap') — and falls toward the activation line only on the highest-frequency closed-class function words and on bare punctuation/whitespace (',', '.', 'of', 'the', 'to', ' the'), so strength is set by token identity (79% of variance), not by topic, position or context.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 23:31 | [20261207T233137Z](openai-community--gpt2-L1-N1385-negative-20261207T233137Z) | review | REJECTED | 0.52 | 0.11 | A broad 'lexical content' detector: this negative pole sits at 0.9-1.0 of its own max... |
 | 2026-11-10 05:22 | [20261110T052241Z](openai-community--gpt2-L1-N1385-negative-20261110T052241Z) | review | REJECTED (self-reviewed) | 0.50 | 0.8 | Fires retrospectively on the token that completes a multi-token lexical unit: the... |
 | 2026-11-06 18:34 | [20261106T183458Z](openai-community--gpt2-L1-N1385-negative-20261106T183458Z) | review | REJECTED (self-reviewed) | 0.50 | 0.8 | Fires retrospectively on the token that completes a multi-token lexical unit: the... |
 

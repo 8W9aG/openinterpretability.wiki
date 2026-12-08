@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-20)
+**Latest status:** REJECTED (2026-12-08)
 
-> Fires on a subject-position personal pronoun (I, we, you, he, they, it) that continues personal reference already established earlier in the passage; the same pronoun as a first mention, in object case, or without a personal preamble stays weak. It retrospectively detects continued personal/discourse perspective, not the pronoun token alone.
+> Fires on a personal/animate pronoun (you, I, we, she, he, they, it) or ordinary human noun in the subject slot at the start of a new clause, especially when the clause opens after a period, comma, parenthesis or quotation and the pronoun refers back to a person already introduced while the surrounding text is impersonal exposition or reported speech. Strength tracks pronoun-subjecthood in that ambient context, not a specific upcoming token.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 02:04 | [20261208T020428Z](openai-community--gpt2-L5-N1242-positive-20261208T020428Z) | review | REJECTED | 0.55 | 0.11 | Fires on a personal/animate pronoun (you, I, we, she, he, they, it) or ordinary human... |
 | 2026-11-20 03:34 | [20261120T033432Z](openai-community--gpt2-L5-N1242-positive-20261120T033432Z) | review | NEEDS_REVISION | 0.68 | 0.10 | Fires on a subject-position personal pronoun (I, we, you, he, they, it) that continues... |
 | 2026-11-11 14:01 | [20261111T140146Z](openai-community--gpt2-L5-N1242-positive-20261111T140146Z) | review | REJECTED (self-reviewed) | 0.57 | 0.8 | Fires on a subject-position personal pronoun (I, we, you, he, they, it) that continues... |
 

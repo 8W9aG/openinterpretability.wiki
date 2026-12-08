@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-12-05)
+**Latest status:** NEEDS_REVISION (2026-12-08)
 
-> Fires retrospectively on the bare-infinitive token 'be' acting as copula or passive auxiliary directly licensed by a preceding modal (will/can/could/would), negation (not/n't), or subjunctive/imperative licensor (let), i.e. the '[modal/not/let] be + predicative/passive complement' construction. It stays near baseline on finite copulas (is/are/was) in the same frames and on other bare infinitives (seem/feel/denote/have) after the same licensors, and changing the complement word after 'be' does not change its peak.
+> A broad, retrospective bare-infinitive/auxiliary detector centred on the token 'be' (and 'been'): it peaks on 'be' whenever a bare infinitive is licensed — after a modal (will/can/should/could/would), after do-support negation (don't/never), after 'to' in 'wanted to be', or sentence-initially in an imperative 'Be' — in both passive ('can be used', 'can be found') and predicative ('won't be perfect', 'can be challenging') frames, and it is also weakly active (0.25-0.4 x max) on any sentence-initial function word or punctuation at clause starts ('In', 'Water', 'After', 'Not', 'It', 'Maybe', 'Be', '-', 'if', 'on', 'for'), so its weak band is ordinary prose openings, not a topic; the token 'be' contributes 34-60% of the peak by input attribution, deleting it drops activation by 0.55-0.72 of max, and the Jacobian lens is incoherent (kurtosis 3.3, agreement 0%), so nothing specific is prepared for the next token.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 00:43 | [20261208T004300Z](openai-community--gpt2-L2-N1724-positive-20261208T004300Z) | review | NEEDS_REVISION | 0.68 | 0.11 | A broad, retrospective bare-infinitive/auxiliary detector centred on the token 'be'... |
 | 2026-12-05 04:50 | [20261205T045003Z](openai-community--gpt2-L2-N1724-positive-20261205T045003Z) | reevaluation | REJECTED (self-reviewed) | 0.55 | 0.11 | Fires retrospectively on the bare-infinitive token 'be' acting as copula or passive... |
 | 2026-11-20 15:50 | [20261120T155044Z](openai-community--gpt2-L2-N1724-positive-20261120T155044Z) | reevaluation | REJECTED (self-reviewed) | 0.55 | 0.10 | Fires retrospectively on the bare-infinitive token 'be' acting as copula or passive... |
 | 2026-11-14 11:00 | [20261114T110050Z](openai-community--gpt2-L2-N1724-positive-20261114T110050Z) | review | REJECTED (self-reviewed) | 0.55 | 0.8 | Fires retrospectively on the bare-infinitive token 'be' acting as copula or passive... |

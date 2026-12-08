@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-06)
+**Latest status:** NEEDS_REVISION (2026-12-08)
 
-> This pole fires when the just-read token is a one- or two-character word-initial fragment that still needs its tail to finish a split Romance-language or proper-name word (e.g. ' t' starting tous/tanto/tengo, ' T' starting TOWN/Tastiest, 't' inside politica, 'y' inside Diyas, 'it' inside Fioritura), or a closed-set determiner or size adjective in attributive position before its noun (' the', ' el'/' del', ' tu', ' little'/' small'/' tiny'/' enormous'/' Grand' — e.g. of the Congo, the little boy, Giro del Sestriere, Grand Hotel); the hottest pieces (' t', ' el', ' tu') also fire standalone or metalinguistically. It stays inactive on other determiners and non-size adjectives (' every', ' a', ' stray', ' pinch'), on the same gated tokens in complete, final, or predicative use (' Model T', 'found it', 'x y z', 'seems little'), and on fragments of long ordinary English words such as antidisestablishmentarianism or counterrevolutionary.
+> A broad, weak, form-driven pole with a near-zero bulk and a thin tail: at the activation line it fires on short tokenizer-boundary subwords — a lone letter or short piece that begins a word the tokenizer has not finished (' t' in tous/tanto/tengo/tren, ' T' in TOWN/Tastiest, 'y' in Diyas, 'it' in Fioritura, ' l' in lief, ' M' in Mols, 'El' in Elbe) — and, secondarily, on short split-off articles/prepositions in attributive or place-name position (' of the Congo', ' del Sestriere', ' Vale of the White Horse', ' el 9', ' little determined boy'). The trigger is the shape and incompleteness of the current subword, not the language or referent; complete words, long intact English words, and the same letter at a word-final position do not reach the line, and the whole lens is flat (kurtosis 3.1, 10% agreement), so it predicts nothing specific.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 02:42 | [20261208T024230Z](openai-community--gpt2-L7-N55-positive-20261208T024230Z) | review | NEEDS_REVISION | 0.72 | 0.11 | A broad, weak, form-driven pole with a near-zero bulk and a thin tail: at the... |
 | 2026-11-06 14:17 | [20261106T141709Z](openai-community--gpt2-L7-N55-positive-20261106T141709Z), revises [20261031T175555Z](openai-community--gpt2-L7-N55-positive-20261031T175555Z) | review | NEEDS_REVISION (self-reviewed) | 0.89 | 0.8 | This pole fires when the just-read token is a one- or two-character word-initial... |
 | 2026-10-31 17:55 | [20261031T175555Z](openai-community--gpt2-L7-N55-positive-20261031T175555Z) | review | NEEDS_REVISION (self-reviewed) | 0.64 | 0.8 | This pole fires when the just-read token leaves the current word or phrase incomplete:... |
 

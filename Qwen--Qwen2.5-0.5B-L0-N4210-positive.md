@@ -2,14 +2,16 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-07)
+**Latest status:** VERIFIED (2026-12-08)
 
-> A layer-0 token-identity detector for the letter pair 'os' (upper or lower case) anywhere in the current token's surface spelling: it fires on whole tokens and pieces like ' Los', 'los', 'ios', 'OS', 'ros'/'ROS', 'Gigg|los|ophy', 'Czech|os|lovakia', 'Gloss|optosis', 'Del|os', 'Porth|os', and is strongest when the piece is word-initial-uppercase or the 'os' is word-final / at a boundary. It reacts to the token's own spelling, not to meaning, language, plurality, word position or topic (attribution puts 81-96% of the effect on the peak token itself; token identity explains 99% of variance).
+> This pole fires when the current token is a short (about 4 or fewer letters) token whose spelling ends in 'os' (case-insensitive) — the standalone os-words (los/Los, os, mos, nos, dos, ros, vos, OS/DOS/ROS) and subword -os suffix split-pieces (ios, jos, iros, imos) produced when a longer word splits as stem + os (estud|ios, viej|os, Czech|os, Del|os, zorb|os). Whole-word content tokens stay below the line even when ending in -os (tacos, amigos, Campos, Santos, Carlos, vamos, libros) or containing os mid-token (frost, host, poster, costume, most, glossary, hostel, mostly). Named weak-bleed exceptions that can just reach the line: the short feminine-plural pieces ' las'/' unas', the -ns piece ' Johns', and the whole ' Photos'.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 00:10 | [20261208T001034Z](Qwen--Qwen2.5-0.5B-L0-N4210-positive-20261208T001034Z), revises [20261207T232701Z](Qwen--Qwen2.5-0.5B-L0-N4210-positive-20261207T232701Z) | review | VERIFIED | 0.95 | 0.11 | This pole fires when the current token is a short (about 4 or fewer letters) token... |
+| 2026-12-08 00:01 | [20261208T000113Z](Qwen--Qwen2.5-0.5B-L0-N4210-positive-20261208T000113Z), revises [20261207T232701Z](Qwen--Qwen2.5-0.5B-L0-N4210-positive-20261207T232701Z) | review | VERIFIED | 0.93 | 0.11 | A layer-0 token-identity detector for the tokenizer's '-os' piece: it fires when the... |
 | 2026-12-07 23:27 | [20261207T232701Z](Qwen--Qwen2.5-0.5B-L0-N4210-positive-20261207T232701Z) | review | NEEDS_REVISION | 0.72 | 0.11 | A layer-0 token-identity detector for the letter pair 'os' (upper or lower case)... |
 | 2026-12-07 20:04 | [20261207T200405Z](Qwen--Qwen2.5-0.5B-L0-N4210-positive-20261207T200405Z) | review | NEEDS_REVISION (self-reviewed) | 0.69 | 0.11 | A layer-0 token-identity detector for the letter pair 'os' (upper or lower case)... |
 

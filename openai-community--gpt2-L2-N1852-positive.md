@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-11-24)
+**Latest status:** NEEDS_REVISION (2026-12-08)
 
-> The pole fires on a token that is a person's name, a proper noun naming a story character, peaking on the name token itself. It does not fire on ordinary common nouns, verbs, or place names in the same sentence frames.
+> This is a broad, retrospective 'named-entity / place-and-institution token' pole: it peaks on a capitalised proper-noun or name-compound token that is part of a specific named place, institution, paper, company or person — 'Oxford' in 'Oxford Circus', 'county' in 'Surrey county', 'Head' in 'Hogs Head', 'Analytics' in 'Classic Analytics', 'Town' in 'George Town', 'Court' in 'Red Bank City Court', 'University' in 'Avadh University' — and its activation is not the token's mere nounhood but the fact that the token is the recognizable part of a specific proper name in an encyclopaedic/news-style sentence. The same pressure weakly raises any token in ordinary prose that carries a specific, nameable referent (a determiner+noun in a factual clause, e.g. 'was' after 'this Court determined'), which puts short factual sentences in the weak band. It is not about people specifically, not about WordNet 'whole' or 'region' as a concept, and not lookahead: the peak is on the name token itself, ablation confirms retrospective, and the Jacobian lens has no specific token set (kurtosis 3.1, 0% agreement, promoted 'uterte', ' Lumpur', ' Laksh' — proper-name fragments with no single target).
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 00:56 | [20261208T005614Z](openai-community--gpt2-L2-N1852-positive-20261208T005614Z) | review | NEEDS_REVISION | 0.85 | 0.11 | This is a broad, retrospective 'named-entity / place-and-institution token' pole: it... |
 | 2026-11-24 18:35 | [20261124T183550Z](openai-community--gpt2-L2-N1852-positive-20261124T183550Z) | review | REJECTED | 0.45 | 0.10 | The pole fires on a token that is a person's name, a proper noun naming a story... |
 | 2026-11-23 17:24 | [20261123T172440Z](openai-community--gpt2-L2-N1852-positive-20261123T172440Z) | review | NEEDS_REVISION (self-reviewed) | 0.67 | 0.10 | The pole fires on a token that is a person's name, a proper noun naming a story... |
 

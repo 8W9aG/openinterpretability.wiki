@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-11-09)
+**Latest status:** NEEDS_REVISION (2026-12-08)
 
-> Fires on the token that completes a strongly associated two-part chunk: the second subword of a split word (Bo+il, P+our, pa+ired), the second word of a fixed collocation or multiword term (Book of Mormon, Dietary Guidelines, Keeping up, political commitment, 95% confidence), or a comparator/equals sign completing a statistical, measurement or arithmetic comparison (P <, Q <, F =, 45 =, mean < median). The same surface token without its predicting left neighbor activates weakly or not at all.
+> A broad layer-3 abstract-nominalization detector: it fires on Latinate abstract/quantity nouns and on the symbols that stand next to numbers in a reported measure — 'significance', 'specification', 'selection', 'support', 'commitment', 'left', 'value', 'and' before a quantity — with the '<'/'=' comparator of a statistical report (after 'P'/'p', and more weakly after any letter) as its strongest carrier. It is retrospective, promotes no coherent token set (kurtosis 3.2, 0% lens agreement), and its weak band is ordinary prose whose flow is grammatically steered by such abstract heads, which is why commitment/left/value also land just over the line.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 01:27 | [20261208T012734Z](openai-community--gpt2-L3-N2730-positive-20261208T012734Z) | review | NEEDS_REVISION | 0.65 | 0.11 | A broad layer-3 abstract-nominalization detector: it fires on Latinate... |
 | 2026-11-09 17:15 | [20261109T171505Z](openai-community--gpt2-L3-N2730-positive-20261109T171505Z), revises [20261106T004624Z](openai-community--gpt2-L3-N2730-positive-20261106T004624Z) | review | REJECTED (self-reviewed) | 0.44 | 0.8 | Fires on the token that completes a strongly associated two-part chunk: the second... |
 | 2026-11-06 00:46 | [20261106T004624Z](openai-community--gpt2-L3-N2730-positive-20261106T004624Z) | review | REJECTED (self-reviewed) | 0.58 | 0.8 | Fires on the comparator token (< or =) immediately following capital P or lowercase p... |
 

@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-16)
+**Latest status:** NEEDS_REVISION (2026-12-08)
 
-> Retrospective long-sentence wrap-up detector: activation is near zero through the first ~10 tokens after a sentence boundary and grows with how much of the current sentence has already been read (96% of its strongest activations sit >=15 tokens into a sentence; mean 0.16 of max past 20 tokens vs 0.02 before 15), so its peak is the token that closes a long, multi-clause sentence - a sentence-final '.' or ').' , a markup close such as ' </' - and secondarily a clause-separating comma/semicolon plus the first function word(s) of the clause it opens (' if', ' when', ' it', ' which', ' this', ' the', ' a', ' in', ' to'). It stays near zero on the first ~10 tokens of any sentence, on ordinary content words early in a sentence, and on commas inside enumerations, parentheticals, citations and dates (the negative pole is essentially silent, max 0.17 against 1.70 here).
+> A broad, mostly-retrospective unit that summarises prose bulk rather than any lexical class: its peaks sit on late tokens of long, already-read spans (mean 0.16 of max at >=20 tokens into a sentence vs 0.02 before 15; 36% of attribution more than 16 tokens back, mean distance 44 tokens), and it is near zero on ordinary prose only marginally (<0.25 on all six ordinary-prose checks). The reliable extra push comes from a token that also opens a fresh formatting unit after a wide whitespace run or at a line start: an opening brace, a line-initial 'if'/'for', a comment marker '//', a capitalised label ('R', 'Barbara', 'Search'). Weakly active across ordinary long prose; strong only when both bulk and a fresh-start token coincide.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 02:05 | [20261208T020504Z](openai-community--gpt2-L5-N1940-positive-20261208T020504Z) | review | NEEDS_REVISION | 0.68 | 0.11 | A broad, mostly-retrospective unit that summarises prose bulk rather than any lexical... |
 | 2026-11-16 16:25 | [20261116T162504Z](openai-community--gpt2-L5-N1940-positive-20261116T162504Z) | review | NEEDS_REVISION | 0.75 | 0.9 | Retrospective long-sentence wrap-up detector: activation is near zero through the... |
 | 2026-10-28 09:41 | [20261028T094125Z](openai-community--gpt2-L5-N1940-positive-20261028T094125Z) | review | REJECTED (self-reviewed) | 0.50 | 0.7 | Retrospective long-sentence wrap-up detector: activation is near zero through the... |
 

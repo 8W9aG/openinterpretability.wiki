@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-10-28)
+**Latest status:** NEEDS_REVISION (2026-12-08)
 
-> Fires on a no-leading-space continuation token that glues onto the token just before it to complete a short code or split word: strongest (about 0.5-1.0 of max) for a digit right after a short capital-letter code (T1, MP3, K2, PKD1, C3) and for short pieces like 'id' in sk|id, 'box' in gear|box, 'up' in y|up, 'he' in cat|he|ters, 'ove' in Cl|ove|lly, plus a LaTeX closing '}}'. Ordinary prose of whole space-led words, numbers that follow a space, the same piece written as a separate word (gear box, sk id), and long or common suffixes (-ysis, -fish, -apper, -ly) stay below about 0.3 of max (the text's first token is not counted).
+> Retrospective 'single-token rarity' unit: it fires on the peak token itself when that token is a rare, unusual, or mid-word subword piece rather than a common whole word — strongest (0.6-1.0 of max) on chunks that only exist as a continuation of a split word or code ('ber' in Tim|ber, '1' in T|1, 'ail' in Ret|ail, 'ed' in Matt|ed, 'he' in cat|he|ters, 'wards' in Ed|wards, '}}' closing a formula), and it also lifts into the weak band whenever any token is a low-frequency piece, including whole words in odd or split contexts ('sk' after a space in 'sk id', 'down' in a compound, ' 1' after 'the', ' 45', digits, unusual proper nouns). Attribution concentrates on the peak token (37%) and the token just before it (25%), input-independence of the first token gives it a floor, kurtosis 3.1 and 0% lens agreement mean no specific promoted token, and ablation KL ~1e-4 with the measured retrospective mechanism mark it as reacting to what has been read, not preparing an upcoming token.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 00:37 | [20261208T003759Z](openai-community--gpt2-L2-N993-positive-20261208T003759Z) | review | NEEDS_REVISION | 0.70 | 0.11 | Retrospective 'single-token rarity' unit: it fires on the peak token itself when that... |
 | 2026-10-28 23:47 | [20261028T234742Z](openai-community--gpt2-L2-N993-positive-20261028T234742Z), revises [20261027T200747Z](openai-community--gpt2-L2-N993-positive-20261027T200747Z) | review | NEEDS_REVISION | 0.75 | 0.8 | Fires on a no-leading-space continuation token that glues onto the token just before... |
 | 2026-10-27 20:07 | [20261027T200747Z](openai-community--gpt2-L2-N993-positive-20261027T200747Z) | review | NEEDS_REVISION | 0.69 | 0.7 | Fires on a word-internal continuation fragment (no leading space) that completes a... |
 

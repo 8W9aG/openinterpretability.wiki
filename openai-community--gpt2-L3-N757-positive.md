@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-11-21)
+**Latest status:** NEEDS_REVISION (2026-12-08)
 
-> The pole fires on the current token when it names specified content or its terms - the word class of details, information/info, specifics/particulars, terms, facts, figures/statistics/parameters/variables, names, numbers, words, statements, records, documents, forms, clauses, regulations, restrictions, requirements, conditions and policies. It sits at its floor for words of play, sport and entertainment (players, gameplay, heroes, quest, team, league, season, arcade, album, episode) and for generic scene nouns (table, river, time, way), whatever the surrounding text is about.
+> A broad, retrospective mid-layer content-word unit with no prepared target (Jacobian kurtosis 3.1, lens agreement 0%): it fires whenever the current token is a semantically heavy, mostly mid-frequency word or word-fragment that carries the informative payload of its clause — the head noun of a pointer frame ('for more information/details/limitations'), a capitalised surname fragment ('Varg', 'ins', 'cock'), a URL or filename segment ('wiki', 'html', '/'), the auxiliary of a 'What does X …?' question, 'please' opening a request, and content nouns such as 'fields', 'cookies', 'double', 'form'. Plain function words, generic scene nouns and bare clause-final punctuation in ordinary narrative sit at the floor (weak band: 'under', 'page', 'ran', a sentence-final '.').
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 01:26 | [20261208T012635Z](openai-community--gpt2-L3-N757-positive-20261208T012635Z) | review | NEEDS_REVISION | 0.69 | 0.11 | A broad, retrospective mid-layer content-word unit with no prepared target (Jacobian... |
 | 2026-11-21 11:26 | [20261121T112609Z](openai-community--gpt2-L3-N757-positive-20261121T112609Z) | reevaluation | REJECTED (self-reviewed) | 0.48 | 0.10 | The pole fires on the current token when it names specified content or its terms - the... |
 | 2026-11-11 06:08 | [20261111T060841Z](openai-community--gpt2-L3-N757-positive-20261111T060841Z) | review | REJECTED (self-reviewed) | 0.48 | 0.8 | The pole fires on the current token when it names specified content or its terms - the... |
 

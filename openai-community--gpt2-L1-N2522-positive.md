@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-10-28)
+**Latest status:** REJECTED (2026-12-07)
 
-> Ignoring the first token, this pole is a token detector for a small set of subwords. They are French 'ien' completing a one-letter stem (' b'/' r'/' l'+'ien' = bien, rien, lien: 0.5-1.0 of max; ' ch'+'ien' about 0.3, English 'Parisien' about 0), 'ét' of 'été' (0.4-0.6), ' steroid' (0.6-0.7), 'ender' of 'attender' (about 0.5), and English transfer or completion verbs such as ' handed', ' made', ' bought' and ' fixed' (0.3-0.7), but the verbs fire only after about 8 or more tokens of context and are near 0 in a sentence's first few tokens. Other words stay below 0.25 of max: everyday English nouns and verbs ('sandwich', 'visitor', 'gave', 'read'), French 'bon', 'lit', 'lieu' and 'fait', code, and numbers. Long English prose can drift to 0.2-0.35 on scattered content words.
+> Ignoring the first token, this is a broad, retrospective 'long-clause content-word' unit rather than a detector of particular subwords: it sits active-weak (0.25-0.4 of max) on any ordinary mid-sentence content word in realistic running prose — light verbs ('gave', 'used', 'had', 'made', 'wrote', 'decided'), everyday nouns ('object', 'definition', 'Insurance', 'Brand', 'tous') — and gets strong (0.4-1.0) when the peak token is the final subword of a long, morphologically heavy word that the tokenizer splits off as a fragment (' b'+'ien', 'ét' of 'été', 'att'+'ender', 'pred'+'icated', 'H'+'ogs', 'Preferred'+'Type', ' objects', ' steroid', 'criteria/collect/extension/handed/involved/old'), especially deep inside a clause with many preceding words; short bare words early in a sentence stay below the line.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 23:42 | [20261207T234242Z](openai-community--gpt2-L1-N2522-positive-20261207T234242Z) | review | REJECTED | 0.23 | 0.11 | Ignoring the first token, this is a broad, retrospective 'long-clause content-word'... |
 | 2026-10-28 23:47 | [20261028T234701Z](openai-community--gpt2-L1-N2522-positive-20261028T234701Z), revises [20261027T200527Z](openai-community--gpt2-L1-N2522-positive-20261027T200527Z) | review | NEEDS_REVISION | 0.73 | 0.8 | Ignoring the first token, this pole is a token detector for a small set of subwords.... |
 | 2026-10-27 20:05 | [20261027T200527Z](openai-community--gpt2-L1-N2522-positive-20261027T200527Z) | review | NEEDS_REVISION | 1.00 | 0.7 | FLOOR: on every prompt the first token alone reaches about 0.40-0.57 of the scan max... |
 

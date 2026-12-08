@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-11-29)
+**Latest status:** REJECTED (2026-12-07)
 
-> A retrospective dial: pre-activation = a per-token bias plus a strong negative offset near the start of the text, so the pole fires on almost every token at positions 1-8 of any text (even ' road', ' night', ' market', ' the', ','), except a few strongly positive tokens such as ' Oriental' and the 'ena' of 'Jena'; the offset fades over ~30 tokens, and later in English prose the pole fires only on a fixed set of nouns (' house', ' cancer', ' energy', ' hospital', ' government', ' RAM', ' student', ' University', ' book', ' hotel', ' laptop', ' office', ' pain', ' company', ' bank', ' water') and on byte fragments of CJK, Korean, Arabic, Hebrew and Greek script. Deep in a text it is silent on ' and', ' is', ' but', ',', ' city', ' table', ' day', ' night', ' road', ' market', ' river', ' phone', ' church', ' world', so a short line counts as active almost whatever its words are, while its second token decides only in rare cases (' Oriental', 'ena', sometimes ' table').
+> A broad, near-ceiling early-context dial: its pre-activation carries a large positive offset that is maximal at the very start of a text (every ordinary-prose peak lands on tokens 1-4: 'detector'@1, 'quick'@1, 'the'@1, 'committee'@1, 'children'@1, 'cousin'@1, 'put'@1, 'etz'@1, 'to'@2, 'hundred'@4, 'checks'@4, 'porch'@4), so it sits at or above the activation line on 35% of all scan tokens and clamps near its 0.17 ceiling wherever the text is still short; a token's own identity adds only a small, ceiling-clipped increment (0.995 vs 0.805 vs 0.000 deltas when the same position is refilled) that favours longer, rarer, multi-morpheme tokens ('assistance', 'neutron', 'controversial', 'isomaltulose', 'checksum', 'entity', 'iser', 'ication', 'ten', 'hundred'). Its Jacobian lens is flat (kurtosis 3.2, 0% logit-lens agreement, joint rank 1.3/6) and its ablation KL is tiny (1e-05), so it tracks context already read and prepares no particular next token.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 23:42 | [20261207T234233Z](openai-community--gpt2-L1-N2012-negative-20261207T234233Z) | review | REJECTED | 0.50 | 0.11 | A broad, near-ceiling early-context dial: its pre-activation carries a large positive... |
 | 2026-11-29 09:18 | [20261129T091858Z](openai-community--gpt2-L1-N2012-negative-20261129T091858Z), revises [20261107T210215Z](openai-community--gpt2-L1-N2012-negative-20261107T210215Z) | review | REJECTED | 0.50 | 0.10 | A retrospective dial: pre-activation = a per-token bias plus a strong negative offset... |
 | 2026-11-07 21:02 | [20261107T210215Z](openai-community--gpt2-L1-N2012-negative-20261107T210215Z) | review | REJECTED (self-reviewed) | 0.50 | 0.8 | L1/N2012- is a retrospective token-identity dial at GELU's activation floor: it... |
 

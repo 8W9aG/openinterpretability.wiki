@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-11-05)
+**Latest status:** NEEDS_REVISION (2026-12-08)
 
-> The pole fires on a single token that names or performs a warm social or emotional expression: a positive emotion or moral-good noun such as happiness, fairness, love, excitement or surprise, a greeting such as hello, a thank-you such as thanks, or a social-repair word such as sorry. The peak is on that token itself, with nearby friendly or feeling words (friendly before hello, feel before love, give before thanks) supporting it.
+> The pole fires on the token that is the final, morphologically transparent piece of a longer content word: a productive suffix fused onto a free stem (-ity in equal-ity/possibil-ity/legality/compat-ability/invari-ability, -hood in parent-hood/child-hood, -ness in fairness, -dom in wisdom, -ion in suffici-ency, -mas in Christ-mas, -end in year-end, -icon in glyph-icon). It is a word-final-morpheme / stem+suffix-juncture detector read off the peak token itself, not a topic, sentiment, or holiday detector: the same meaning carried by a monomorphemic or bare-stem form (equal, suffice, case, parenting, annual) collapses it, while an equally suffixed word in the same slot (Easter for Christmas) leaves it unchanged. The bulk of prose is inactive; bare stems, single-morpheme words and ordinary inflections stay near zero.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 02:20 | [20261208T022032Z](openai-community--gpt2-L6-N393-positive-20261208T022032Z) | review | NEEDS_REVISION | 0.60 | 0.11 | The pole fires on the token that is the final, morphologically transparent piece of a... |
 | 2026-11-05 08:17 | [20261105T081746Z](openai-community--gpt2-L6-N393-positive-20261105T081746Z) | review | REJECTED (self-reviewed) | 0.51 | 0.8 | The pole fires on a single token that names or performs a warm social or emotional... |
 | 2026-11-04 11:24 | [20261104T112453Z](openai-community--gpt2-L6-N393-positive-20261104T112453Z) | review | NEEDS_REVISION (self-reviewed) | 0.70 | 0.8 | The pole fires on a single token that names or performs a warm social or emotional... |
 

@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-11-16)
+**Latest status:** REJECTED (2026-12-07)
 
-> L1/N321's negative pole fires on reference to someone other than the writer and to the shared situation: it saturates at its 0.170 GELU-floor ceiling on 2nd- and 3rd-person pronouns and possessives (their, they, his, he, her, you, your, them) and above all on proximal deixis (this, these, here, today - 0.15-0.17 in 98% of their 422 audit-corpus occurrences), while it reads ~0 when the current token is the writer's own first-person plural (we, our, us, ours, ourselves: mean 0.002 +/- 0.002 over 218 audit-corpus occurrences, 0% above the 0.043 activity line), an impersonal or distal anaphor (it, its, that, those, there), or a high-frequency closed-class word (the, a, of, and, is, was, be, have, will, which). Because a negative pole's strength is the GELU dip folded about its minimum at pre-activation -0.75, that same stretch of the token axis also saturates on non-Latin-script characters, mid-word letter fragments and symbols (predicted active too), whereas ordinary content words such as clerk, parcel, report, document, Monday, left and put are predicted inactive.
+> L1/N321's negative pole is a broad, essentially token-agnostic 'ordinary running text' unit: its activation sits high (at or above 0.25x max) across ordinary English prose, code, symbol strings and even repeated stopwords, with the peak landing on whichever token happens to be locally strongest (' river', 'yard', 'corner', 'Celsius', ','), and it drops only in one measurable exception class - a text led or dominated by first-person-plural reference ('We put the parcel...' drops the peak from 0.54 to 0.15, with the remaining high token now being 'We' itself). The Jacobian lens names exactly the first-person-plural forms (our, ourselves, we, us, ours) as the pole's suppressed set, lens agreement is 0% and kurtosis 3.5, so it prepares no specific upcoming token.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 23:25 | [20261207T232544Z](openai-community--gpt2-L1-N321-negative-20261207T232544Z) | review | REJECTED | 0.53 | 0.11 | L1/N321's negative pole is a broad, essentially token-agnostic 'ordinary running text'... |
 | 2026-11-16 02:11 | [20261116T021105Z](openai-community--gpt2-L1-N321-negative-20261116T021105Z), revises [20261028T233626Z](openai-community--gpt2-L1-N321-negative-20261028T233626Z) | review | REJECTED (self-reviewed) | 0.55 | 0.9 | L1/N321's negative pole fires on reference to someone other than the writer and to the... |
 | 2026-10-28 23:36 | [20261028T233626Z](openai-community--gpt2-L1-N321-negative-20261028T233626Z) | review | REJECTED | 0.55 | 0.7 | L1/N321 tracks whose voice the text is in: its negative pole is the neuron's off state... |
 | 2026-10-28 09:20 | [20261028T092046Z](openai-community--gpt2-L1-N321-negative-20261028T092046Z) | review | REJECTED (self-reviewed) | 0.40 | 0.7 | L1/N321 tracks whose voice the text is in: its negative pole is the neuron's off state... |

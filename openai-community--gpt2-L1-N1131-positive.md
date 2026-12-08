@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-11-26)
+**Latest status:** REJECTED (2026-12-07)
 
-> Fires retrospectively on the word that names the outcome or evaluation of a completed narrative event: achievement or change-of-state verbs (save, won, resigned, defeated, consecrated), their outcome nominals (loss, vow), and evaluative or collective complements (such, bravest, essential, range/Reserves), when read after an explicit subject plus event setup; strongest in encyclopedic biographical and historical prose.
+> A broad, weakly-selective lexical/register detector rather than a semantic one: it peaks on its own wordform from a Latin-French layer of English - a commitment/promise family (committed, commitment, devoted, dedicated, devote, vow(ed), resolve, conviction, promise, recognise) - plus the low-register connective 'such' and, as the live boundary probes show, a scattering of abstract, often modal or evaluative words (unlikely, doubt, increasingly, If, can, will) and even 'range'/'small'. Sense and narrative frame do not matter ('devoted' fan, 'such dull grey weather' and a wedding 'vow' all fire, while change-of-state verbs prevail, step down, save, join do not); the 38-token-mean input attribution, kurtosis 3.2 and 0% lens agreement mean the effect is retrospective and lexical, with no specific upcoming token prepared.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 23:29 | [20261207T232950Z](openai-community--gpt2-L1-N1131-positive-20261207T232950Z) | review | REJECTED | 0.57 | 0.11 | A broad, weakly-selective lexical/register detector rather than a semantic one: it... |
 | 2026-11-26 01:52 | [20261126T015220Z](openai-community--gpt2-L1-N1131-positive-20261126T015220Z) | reevaluation | REJECTED (self-reviewed) | 0.55 | 0.10 | Fires retrospectively on the word that names the outcome or evaluation of a completed... |
 | 2026-11-07 21:10 | [20261107T211021Z](openai-community--gpt2-L1-N1131-positive-20261107T211021Z) | review | REJECTED (self-reviewed) | 0.55 | 0.8 | Fires retrospectively on the word that names the outcome or evaluation of a completed... |
 

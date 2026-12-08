@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-10)
+**Latest status:** NEEDS_REVISION (2026-12-07)
 
-> This pole is a sparse surface-form detector, not a concept neuron: it fires on a fixed ~1-2% of GPT-2 token types whose forms are marked, namely uppercase chunk tokens ('AS', 'AT', 'IE', 'IS', 'IF', 'ME'), capitalized function words ('In', 'To', 'By', 'Of') and word-internal (no-leading-space) fragments ('ase', 'ages', 'ie', 'ures'), which reach 0.6-1.6, while the same strings' canonical space-prefixed lowercase tokens stay near the floor ('Ġas' 0.10, 'Ġto' 0.05, 'Ġie' 0.13, 'Ġthe' -0.16). 'AS' is not special and neither is the acronym/technical register: in matched frames 'AT' in 'MCAT' fires as hard as 'AS' in 'MCAS' (1.55 vs 1.82), '-ase' in 'helicase' fires as hard as 'AS' in 'GWAS' (1.16), yet genuine acronyms ('NBC', 'CBS', 'ASCII') and technical words split into other fragments ('ization', 'ence', 'ography') stay at the GELU floor; a residual 0.35-0.9 response to a few ordinary concrete nouns in canonical form ('Ġice', 'Ġshake', 'Ġblood', 'Ġlife') is not explained by this rule.
+> This pole is a sparse surface-form detector for *mid-word, non-space-prefixed fragments*: it fires hardest on sub-word continuation pieces — acronym interiors ('AS' in GW|AS, MC|AS, AS|F, AS|RM; 'IG' in |IGF), fused compound junctions ('ase' in cyclooxygen|ase, polymer|ase, peptid|ase; 'ases' in helic|ases; 'ie' in cut|ie; 'ears' in sw|ears; 'Of' in number|OfRowsInSection, 'By' in getQuiz|ByCampID) — and weakly on capitalized clause openers that follow a period/newline ('To', 'By', 'In', 'For'), while the same strings as space-prefixed lowercase tokens ('Ġto', 'Ġas', 'Ġof') sit at floor. It is retrospective (no promoted token set: kurtosis 3.2, 0% lens agreement; 63-73% of input attribution on the peak token itself; ablation KL 7.8e-5).
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 23:29 | [20261207T232909Z](openai-community--gpt2-L1-N452-positive-20261207T232909Z) | review | NEEDS_REVISION | 0.65 | 0.11 | This pole is a sparse surface-form detector for *mid-word, non-space-prefixed... |
 | 2026-11-10 10:19 | [20261110T101913Z](openai-community--gpt2-L1-N452-positive-20261110T101913Z) | review | NEEDS_REVISION | 0.96 | 0.8 | This pole is a sparse surface-form detector, not a concept neuron: it fires on a fixed... |
 | 2026-11-04 15:05 | [20261104T150506Z](openai-community--gpt2-L1-N452-positive-20261104T150506Z) | review | VERIFIED (self-reviewed) | 1.00 | 0.8 | This pole is a sparse surface-form detector, not a concept neuron: it fires on a fixed... |
 

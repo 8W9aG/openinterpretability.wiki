@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-14)
+**Latest status:** REJECTED (2026-12-08)
 
-> L4/N147+ fires on relational vocabulary that places one thing against a reference: comparison/identity words (different, similar, other, various, separate, same), extent-or-degree words on the 'more' side of a scale (large, big, great, wide, long, greater, larger, longer, more, most, much, many, all, additional, increase), position/order words in time or space (further, later, next, following, continue, beyond, behind, throughout, close, top, end, rest, then, still), and the relational predicates that link a cause, a part or a result to its relatum (lead/leads/led/leading, part of, followed by, as a result, related, consistent). It stays near zero on intrinsic physical properties (red, blue, wooden, cold, old, nice, simple), on the decreasing side of a scale (small, short, narrow, low, few, less, least) and on nominalisations of the same notions (difference, similarity, variety, size, degree, leader).
+> L4/N147+ is a broad, low-specificity unit with a near-zero bulk (~1% of tokens over the line) and no coherent promoted-token set (Jacobian kurtosis 3.2, lens agreement 0%, top tokens are function words), so it is best read as a "phrase-seam" detector: it peaks on the closed-class or comparative token that closes a construction the preceding content word did not already determine — a comparative/ordinal/identity adjective in front of its head noun ('a larger role', 'a different site', 'a better idea', 'further matured', 'Other disposition', 'following an altercation'), a light preposition or particle completing a fixed frame ('part of', 'on top of', 'the following up'), or an auxiliary/participial form completing a modal or perfect ('could have been', 'have ended'). It stays flat on plain noun- or adjective-final prose with an ordinary determiner-noun close ('a great ship with big white sails', 'were left in the door'). Token identity explains 34% of variance but the mechanism is constructional, not lexical: the same word stays near floor when it is not the closing/junct slot.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 01:46 | [20261208T014605Z](openai-community--gpt2-L4-N147-positive-20261208T014605Z) | review | REJECTED | 0.40 | 0.11 | L4/N147+ is a broad, low-specificity unit with a near-zero bulk (~1% of tokens over... |
 | 2026-11-14 20:56 | [20261114T205613Z](openai-community--gpt2-L4-N147-positive-20261114T205613Z) | review | NEEDS_REVISION | 0.75 | 0.9 | L4/N147+ fires on relational vocabulary that places one thing against a reference:... |
 | 2026-11-01 21:00 | [20261101T210035Z](openai-community--gpt2-L4-N147-positive-20261101T210035Z) | review | NEEDS_REVISION (self-reviewed) | 0.64 | 0.8 | L4/N147+ fires on relational vocabulary that places one thing against a reference:... |
 

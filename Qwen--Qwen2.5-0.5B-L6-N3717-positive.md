@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-12-07)
+**Latest status:** NEEDS_REVISION (2026-12-08)
 
-> A broad, sparse detector for the functional "hinge" tokens of a clause — the pronouns and determiners/numerals that stand for an entity already in play ('it', 'It', 'suo', 'son', 'their', 'the', 'das', 'es', 'one', 'a') — firing at that token itself and, per the Jacobian lens ('they', 'their', 'They', 'themselves', '他们'), a retrospective marker that the referent, not a new naming, is what the continuation will use.
+> Fires retrospectively on the linking element that completes a two-part specifying frame whose first half is already present: a coordinated or enumerated member (pipes and a header row, nine articles and one review, or-doubled names), a question hinge (why is, How does the, How many ... has), a determiner or possessive plus noun that names or resumes an entity (dans le Haut Atlas, in das Kloster, Il suo, son commerce), or a quantifier or copula plus agreeing form (con much-a, es una, it is their ...). The same pronoun, article, copula or ending stays below the line when the frame's first half is missing — a bare object pronoun, a lone numeral, or a cross-sentence resumption of a single simple-clause antecedent.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 00:56 | [20261208T005624Z](Qwen--Qwen2.5-0.5B-L6-N3717-positive-20261208T005624Z), revises [20261207T234003Z](Qwen--Qwen2.5-0.5B-L6-N3717-positive-20261207T234003Z) | review | NEEDS_REVISION | 0.60 | 0.11 | Fires retrospectively on the linking element that completes a two-part specifying... |
 | 2026-12-07 23:40 | [20261207T234003Z](Qwen--Qwen2.5-0.5B-L6-N3717-positive-20261207T234003Z) | review | REJECTED | 0.47 | 0.11 | A broad, sparse detector for the functional "hinge" tokens of a clause — the pronouns... |
 | 2026-12-07 20:07 | [20261207T200726Z](Qwen--Qwen2.5-0.5B-L6-N3717-positive-20261207T200726Z) | review | REJECTED (self-reviewed) | 0.39 | 0.11 | A broad, sparse detector for the functional "hinge" tokens of a clause — the pronouns... |
 

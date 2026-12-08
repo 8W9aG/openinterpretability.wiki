@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-11-16)
+**Latest status:** REJECTED (2026-12-08)
 
-> This pole fires retrospectively on the head noun of a noun phrase that names a concrete story object, character, or place, when that noun phrase follows a determiner (a or the) in object position after a verb or preposition, such as a new telephone, a small voice, the baseball, or the king. It does not fire on the determiner or adjective before the noun, on verbs, or on non-noun words in the same slot.
+> This pole fires retrospectively on the subword fragment that begins a rare, Latinate or technical content word - typically a first subword of a noun/adjective in encyclopedic, patent, or scientific register (' telephone', ' media', ' cassette', 'Tax'onomy, 'Newsp'apers, ' conduct'ive, 'F'lam'ing', 'C'yn'thia, 'G'rem'lins, ' Borg's, ' Farn'ham, ' Lincoln') - driven 50-78% by that token itself plus 10-20% by the preceding content word ('liquid media', 'mineral media'). It is a rare-form detector only loosely tied to narrative position: an ordinary sentence stays near the line (0.15-0.30 * max) unless it contains such a marked content word, which lifts it to 0.3-1.0 * max.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 00:40 | [20261208T004041Z](openai-community--gpt2-L2-N179-positive-20261208T004041Z) | review | REJECTED | 0.55 | 0.11 | This pole fires retrospectively on the subword fragment that begins a rare, Latinate... |
 | 2026-11-16 05:10 | [20261116T051002Z](openai-community--gpt2-L2-N179-positive-20261116T051002Z) | review | REJECTED | 0.45 | 0.9 | This pole fires retrospectively on the head noun of a noun phrase that names a... |
 | 2026-10-31 21:45 | [20261031T214512Z](openai-community--gpt2-L2-N179-positive-20261031T214512Z) | review | REJECTED (self-reviewed) | 0.38 | 0.8 | This pole fires retrospectively on the head noun of a noun phrase that names a... |
 

@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-10-28)
+**Latest status:** REJECTED (2026-12-08)
 
-> Token-identity detector (first token ignored) that fires (>=0.25 of max) on a short lexicon of specific tokens, mostly in code/markup/SQL: 'FR' right after uppercase 'I' in IFRAME/IFRAM (~0.85), ' FROM' after SELECT (~0.5-0.95), 'View' as a class-name piece (ListView, UserView, View) (~0.5-0.8), '[' opening an index right after an identifier (values[3], names[i]) (~0.3-0.8), 'Select' in .SelectCommand (~0.35-0.8), the word-ending pieces 'ms' (helms), 'ath' (Blackheath), 't' (size_t) and 's' in strlen(s), ' case' after 'this'/'on', and the words ' passing', ' return', ' WHERE' and ' there'; ordinary prose and code lacking these tokens stays below 0.25 of max, as do near-misses like lowercase 'iframe', 'IGRAME'/'IPRAME', 'from'/'INTO', 'matter', 'Form', 'giving', 'Insert', '(' or '.' in place of '['.
+> A broad, retrospective mid-layer 'salient chunk' unit: it peaks on the most information-dense lowercase-to-uppercase or identifier-like word-piece in the local context — the fused rare subword or proper-noun-like chunk ('FR' in IFRAME, 'View' in a class name, 'WHERE'/'FROM' in SQL, 'motion', 'corner', 'outside', 'current', 'take', 'Select'), typically a capital-initial or all-caps content word sitting in a technical, formal or list-like register. Plain running prose of ordinary common nouns/verbs stays below the line (0.15-0.21), while even a casual sentence fires as soon as one such salient content token ('corner', 'outside') appears.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 00:41 | [20261208T004128Z](openai-community--gpt2-L2-N1712-positive-20261208T004128Z) | review | REJECTED | 0.47 | 0.11 | A broad, retrospective mid-layer 'salient chunk' unit: it peaks on the most... |
 | 2026-10-28 23:47 | [20261028T234729Z](openai-community--gpt2-L2-N1712-positive-20261028T234729Z), revises [20261027T200701Z](openai-community--gpt2-L2-N1712-positive-20261027T200701Z) | review | NEEDS_REVISION | 0.75 | 0.8 | Token-identity detector (first token ignored) that fires (>=0.25 of max) on a short... |
 | 2026-10-27 20:07 | [20261027T200701Z](openai-community--gpt2-L2-N1712-positive-20261027T200701Z) | review | NEEDS_REVISION | 1.00 | 0.7 | Token-level detector, mostly in code/web/SQL text, for a small set of tokens that... |
 

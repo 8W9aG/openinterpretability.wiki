@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-11-24)
+**Latest status:** NEEDS_REVISION (2026-12-08)
 
-> Retrospective: the pole fires on a sub-word piece that opens a word, compound or phrase which that piece cannot finish - the first token of a multi-token word (' pr' in pr|un|ings, ' was' in was|abi, ' Sevent' in Sevent|een, ' er' in er|stes, ' cre' in cre|cimiento), the piece just after a hyphen or apostrophe junction inside a compound or name ('back' in cups-backends, 'bug' in pianiste-bugliste, 'of' in internet-of-things, " '" in Kaua'i, '-' in 2971-2975), a non-ASCII byte, or a line break that cuts a phrase in two. It sits at its floor on the continuation pieces that finish those words, on the same letters when the word fits in a single token (' cream', ' honey', ' proteins'), and on line breaks at completed sentence, list or table boundaries; every vocabulary item alone yields the same ~0.18, so the drive is contextual, and it promotes no coherent token set (Jacobian kurtosis 3.0), so it computes a word-boundary condition rather than predicting a token.
+> Retrospective: this pole is weakly active on ordinary running prose and rises on tokens that are themselves a formatting/orthographic break or a stranded fragment of one — a non-linguistic or punctuation token (a line break, an apostrophe, a brace, a non-ASCII byte) or a piece that cannot stand as a word on its own at that spot in context (a word-initial subword like 'din', 'bras', 'infect', 'inn', 'Bar', ' let', a particle stranded after a junction like ' approved' or ' next' after a comma, or a numeral fragment like ' 8000', '2000'). The drive is contextual rather than lexical: every vocabulary item alone sits near the floor (~0.18), the Jacobian lens promotes no coherent token set (kurtosis 3.0, agreement 10%), and the ablation effect is small (KL ~6e-5), so the pole computes a low-level 'this token is not a self-contained word/continuation' condition rather than predicting a token. Line breaks and apostrophes give the largest peaks; numerals give mid peaks (0.33-0.76); plain single-token words stay inactive.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 02:04 | [20261208T020400Z](openai-community--gpt2-L5-N981-positive-20261208T020400Z) | review | NEEDS_REVISION | 0.60 | 0.11 | Retrospective: this pole is weakly active on ordinary running prose and rises on... |
 | 2026-11-24 04:18 | [20261124T041834Z](openai-community--gpt2-L5-N981-positive-20261124T041834Z) | review | REJECTED | 0.53 | 0.10 | Retrospective: the pole fires on a sub-word piece that opens a word, compound or... |
 | 2026-11-13 05:06 | [20261113T050608Z](openai-community--gpt2-L5-N981-positive-20261113T050608Z) | review | VERIFIED (self-reviewed) | 0.92 | 0.8 | Retrospective: the pole fires on a sub-word piece that opens a word, compound or... |
 

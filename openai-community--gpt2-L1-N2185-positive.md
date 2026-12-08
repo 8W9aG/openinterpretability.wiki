@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-17)
+**Latest status:** NEEDS_REVISION (2026-12-07)
 
-> This pole fires on the current token when it belongs to one lexical family: the 'span and stage' nouns by which a career, history, place or organisation is indexed. In descending strength that family is year/years, season, league, winter, summer, spring, fall, autumn, career, life, decade, month, childhood, youth, adult, age, generation, junior/senior/sophomore/freshman, rookie, semester, grade, college, collegiate, majors, offseason/preseason, NCAA and the league acronyms (NHL, NBA, NFL, CFL, MLB, MLS), sport(s) and the sport names, and then more weakly (0.6-1.5 of peak) the place and sector tiers state, city, county, province, community, nation, country, world, industry, agriculture, labor. It is a retrospective, sense-blind token detector: 80% of the input attribution sits on the peak token itself, following tokens cannot affect it, and zero-ablating the pole moves next-token logits only diffusely (KL ~ 4e-3, no concentrated promoted token), so verb 'state', the verb 'season' in 'Please season the soup' and 'industry' meaning diligence fire as strongly as the noun senses; and its boundary is lexical rather than semantic, so day, week, hour, minute, time, moment, period, era, quarter, term, tenure, stint, spell, division, conference, tier, level, class and school do not fire, nor do the agents, objects or containers of the same domains (team, player, coach, game, match, tournament, championship, club), while season, league and year are the three highest-activating tokens of the entire 50,257-token vocabulary in a plain 'The X' frame.
+> Retrospective, sense-blind layer-1 word-form detector for a graded lexical family of 'period / stage / tier' nouns — year(s)/Year, league(s)/League, season, career, summer, winter, life, month(s) — with a weak tail on adjacent nouns naming a comparable span, stage or tier (age, school, grade, spring, weeks, World, nation). It is keyed to the lexeme, not to syntax, frame or semantics: 79% of input attribution sits on the peak token itself, the same numeral + measure frame with a non-family head ('four-mile deal', '30-point term', 'four days') drops to near zero, and the duration units owned by its partner N1758+ (day, week, hour, time) stay below the line.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 23:42 | [20261207T234222Z](openai-community--gpt2-L1-N2185-positive-20261207T234222Z) | review | NEEDS_REVISION | 0.82 | 0.11 | Retrospective, sense-blind layer-1 word-form detector for a graded lexical family of... |
 | 2026-11-17 00:05 | [20261117T000535Z](openai-community--gpt2-L1-N2185-positive-20261117T000535Z) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.95 | 0.9 | This pole fires on the current token when it belongs to one lexical family: the 'span... |
 | 2026-10-28 19:51 | [20261028T195150Z](openai-community--gpt2-L1-N2185-positive-20261028T195150Z) | review | NEEDS_REVISION (self-reviewed) | 0.95 | 0.7 | This pole fires on the current token when it belongs to one lexical family: the 'span... |
 

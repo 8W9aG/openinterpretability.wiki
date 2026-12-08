@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-16)
+**Latest status:** VERIFIED (2026-12-08)
 
-> Fires retrospectively on the token that completes a conventional verb/preposition + complement collocation stating the outcome, manner-of-success, or resultant state of an action (e.g. works fine/well, tested positive, in contact, into focus/effect, came to fruition, be displayed) — i.e. when the current token is the predictable second half of a frequent outcome/state bigram, requiring both halves, so replacing either half with a non-collocate collapses activation.
+> A broad, weak retrospective detector of the point where a predicate lands: it fires on the token that completes a verb's complement or a comparison/measure slot — an outcome/manner adverb or adjective (works/working fine|well, tested positive, ran dry), a resultant-state noun of a light verb (make contact, into focus/effect, came to fruition, has a greater impact, was highest), or a preposition/particle that closes a motion, change or stance predicate (through, during, over, at, against) — and it is active-weak on nearly any ordinary declarative clause whose predicate is completed, so bare directional or intransitive verb+particle peaks (jumps over, boils at, passed through, persists) clear the line on their own. What raises it from the weak band toward max is the canonical outcome/state collocation (works fine, works well, tested positive, into effect); there is no positional, toxicity or noun-class component (WordNet categories fit only by accident), and the Jacobian lens promotes no coherent token set (kurtosis 3.2, agreement 0%).
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 02:04 | [20261208T020442Z](openai-community--gpt2-L5-N1019-positive-20261208T020442Z) | review | VERIFIED | 0.90 | 0.11 | A broad, weak retrospective detector of the point where a predicate lands: it fires on... |
 | 2026-11-16 09:30 | [20261116T093030Z](openai-community--gpt2-L5-N1019-positive-20261116T093030Z) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.73 | 0.9 | Fires retrospectively on the token that completes a conventional verb/preposition +... |
 | 2026-11-06 19:05 | [20261106T190528Z](openai-community--gpt2-L5-N1019-positive-20261106T190528Z) | review | NEEDS_REVISION (self-reviewed) | 0.73 | 0.8 | Fires retrospectively on the token that completes a conventional verb/preposition +... |
 

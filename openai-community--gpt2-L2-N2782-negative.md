@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-12-01)
+**Latest status:** REJECTED (2026-12-08)
 
-> The negative pole is a default-on ubiquity baseline, not a content detector: with the neuron's input hovering in its dip, the pole sits near its ~0.17 ceiling on a broad lexically diffuse swath of ordinary whole-word tokens across parts of speech, and drops toward zero on tokens that fail its essentially lexical key (first-position tokens, a subset of ultra-common short words such as big/cold/dog/better, and rare or nonce fragments). Same-frame, same-class token swaps swing it from ceiling to floor (water/dog, old/big, green/cold, more/better), so no semantic or part-of-speech feature predicts it better than token identity itself.
+> The negative pole is a broad, near-default-on "ordinary text token" baseline sitting at the GELU dip of its net input, not a detector of any topic, part of speech or semantic class: it reaches its ~0.17 ceiling on almost every plain running-text token — content words (nouns, adjectives, numerals, names: ' news', ' level', ' brown', ' salt', ' early', ' disease', ' March', ' book'), function words, and adjectives/verbs in ordinary sentences — and on filler whitespace/indentation runs. The token itself decides it (58% of input attribution on the peak token, token identity 80% of variance, position 1%, POS 10%, no personal-data or toxicity signal) and the lens promotes no coherent token set (kurtosis 3.3, 0% agreement), so nothing specific is read toward. What weakens it is context where the neuron's input is driven positive or strongly suppressed: rare or nonce subword fragments, unusual symbol strings, and thinner or more ambiguous positions, which is where the 0.25–0.5 band lives.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 00:55 | [20261208T005553Z](openai-community--gpt2-L2-N2782-negative-20261208T005553Z) | review | REJECTED | 0.53 | 0.11 | The negative pole is a broad, near-default-on "ordinary text token" baseline sitting... |
 | 2026-12-01 15:20 | [20261201T152032Z](openai-community--gpt2-L2-N2782-negative-20261201T152032Z), revises [20261106T085820Z](openai-community--gpt2-L2-N2782-negative-20261106T085820Z) | review | REJECTED (self-reviewed) | 0.50 | 0.10 | The negative pole is a default-on ubiquity baseline, not a content detector: with the... |
 | 2026-11-06 08:58 | [20261106T085820Z](openai-community--gpt2-L2-N2782-negative-20261106T085820Z) | review | REJECTED (self-reviewed) | 0.50 | 0.8 | The negative pole is a retrospective band-detector sitting near the GELU minimum: it... |
 
