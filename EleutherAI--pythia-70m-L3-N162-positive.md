@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-03)
+**Latest status:** VERIFIED (2026-12-03)
 
-> Fires when the current token introduces discourse-novel content relative to the preceding ~40 tokens — a not-recently-seen entity, name, date/number, or foreign-script word — and stays quiet when the token merely repeats the immediately preceding token, is a high-frequency structural function word such as a determiner, or is final punctuation or whitespace.
+> This pole is a broad running-text dial rather than a detector: it is on at roughly 0.35-0.7 of its maximum on almost any real text (English prose, code, lists, numerals, formulaic paragraphs), and peaks at 0.7-0.95 on token streams the tokenizer breaks apart - byte-fallback replacement characters, isolated CJK/Thai/Indic/Arabic characters, space-initial Cyrillic syllables (' сп', ' об'), digits inside dates, split word pieces, and letter or symbol soup. It falls to 0.10-0.25 of maximum only for degenerate self-repetition, a text that is one short English word repeated with spaces and nothing else ('the the ...', 'cat cat ...', 'to to ...'); a single clause-final period token sits near zero, and a lone non-Latin character inside otherwise plain English prose gives only a modest bump (~0.35), not a peak.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-03 11:31 | [20261203T113148Z](EleutherAI--pythia-70m-L3-N162-positive-20261203T113148Z), revises [20261203T105801Z](EleutherAI--pythia-70m-L3-N162-positive-20261203T105801Z) | review | VERIFIED | 0.85 | 0.10 | This pole is a broad running-text dial rather than a detector: it is on at roughly... |
 | 2026-12-03 10:58 | [20261203T105801Z](EleutherAI--pythia-70m-L3-N162-positive-20261203T105801Z), revises [20261203T103828Z](EleutherAI--pythia-70m-L3-N162-positive-20261203T103828Z) | review | NEEDS_REVISION | 0.64 | 0.10 | Fires when the current token introduces discourse-novel content relative to the... |
 | 2026-12-03 10:38 | [20261203T103828Z](EleutherAI--pythia-70m-L3-N162-positive-20261203T103828Z), revises [20261203T103523Z](EleutherAI--pythia-70m-L3-N162-positive-20261203T103523Z) | review | REJECTED | 0.54 | 0.10 | This pole is on by default at roughly one-third to one-half of its maximum (~1.0-1.7... |
 | 2026-12-03 10:35 | [20261203T103523Z](EleutherAI--pythia-70m-L3-N162-positive-20261203T103523Z), revises [20261203T103037Z](EleutherAI--pythia-70m-L3-N162-positive-20261203T103037Z) | review | REJECTED | 0.55 | 0.10 | Retrospective graded dial reporting the current token's lexical-content load within... |

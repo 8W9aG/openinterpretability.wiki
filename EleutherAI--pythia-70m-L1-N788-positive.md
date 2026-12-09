@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-02)
+**Latest status:** NEEDS_REVISION (2026-12-09)
 
 > Not a suffix or token-name detector but a completion unit for the head of a fixed technical/academic nominal — typically 'X function / X energy / X-end' — firing on the subword that closes that head when the preceding modifier has already fixed the compound ('lung function', 'cognitive function', 'high energy', 'year-end', 'diabetic ... directed at'); the head's own content contributes most attribution (0.75-0.98 by replacement), the modifier one token before contributes a smaller share, and single-word or non-technical uses of the same strings stay below threshold.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-09 12:01 | [20261209T120149Z](EleutherAI--pythia-70m-L1-N788-positive-20261209T120149Z), revises [20261202T143550Z](EleutherAI--pythia-70m-L1-N788-positive-20261202T143550Z) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.60 | 0.11 | Not a suffix or token-name detector but a completion unit for the head of a fixed... |
 | 2026-12-02 16:17 | [20261202T161711Z](EleutherAI--pythia-70m-L1-N788-positive-20261202T161711Z), revises [20261202T143550Z](EleutherAI--pythia-70m-L1-N788-positive-20261202T143550Z) | review | NEEDS_REVISION (self-reviewed) | 0.60 | 0.10 | Not a suffix or token-name detector but a completion unit for the head of a fixed... |
 | 2026-12-02 14:35 | [20261202T143550Z](EleutherAI--pythia-70m-L1-N788-positive-20261202T143550Z) | review | REJECTED (self-reviewed) | 0.51 | 0.10 | Retrospective word-completion unit: it fires on the subword that finishes a content... |
 

@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-20)
+**Latest status:** NEEDS_REVISION (2026-12-09)
 
 > Qwen2.5-0.5B L7/N4085+ fires, peaking on the slot noun or on the index/name token completing it, for a lexically bounded set of countable slots: document/table divisions chapter, page, paragraph, stanza, section (manual sense, 1.16), line (text/code sense, 0.94), column (table sense, 0.88), spreadsheet row (row nine 1.70, peak on of), series/staged installments season, episode (1.52), act (1.31), contest round (1.32), building levels floor (3.08), storey (2.64), tier (1.22), named streets street (Paseo 1.48), avenue (1.39), and contract clauses clause (1.73). It stays at or below baseline for near-synonym divisions volume (0.74), canto (0.52), folio (0.63), psalm (0.52), installment (0.59), entry (0.36), appendix (0.66), scene (0.52), music movement (0.43-0.74), administrative territories district (0.58), province (0.43), historic quarter (0.58), calendar quarter/Friday/weekdays (0.52-0.74) and month (0.68) in isolation, garden row (0.48), dust/clay layer (0.14-0.20), branch/charity chapter, surgical section, and verb homographs (season/act/line/floor/page); verse (0.43-1.31), article (1.00) and cortical-stack layer are graded context-dependent members, and the two above-line time-word peaks (quarter-two-Friday 0.98 peaking on Friday, book-club-month 1.27-1.36 peaking on month, charity-Tuesday 1.48) are long-context carryover onto the trailing time word, not slot-noun firings.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-09 11:42 | [20261209T114205Z](Qwen--Qwen2.5-0.5B-L7-N4085-positive-20261209T114205Z), revises [20261120T182347Z](Qwen--Qwen2.5-0.5B-L7-N4085-positive-20261120T182347Z) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.72 | 0.11 | Qwen2.5-0.5B L7/N4085+ fires, peaking on the slot noun or on the index/name token... |
 | 2026-11-20 18:31 | [20261120T183155Z](Qwen--Qwen2.5-0.5B-L7-N4085-positive-20261120T183155Z), revises [20261120T182347Z](Qwen--Qwen2.5-0.5B-L7-N4085-positive-20261120T182347Z) | review | NEEDS_REVISION (self-reviewed) | 0.72 | 0.10 | Qwen2.5-0.5B L7/N4085+ fires, peaking on the slot noun or on the index/name token... |
 | 2026-11-20 18:23 | [20261120T182347Z](Qwen--Qwen2.5-0.5B-L7-N4085-positive-20261120T182347Z), revises [20261120T181232Z](Qwen--Qwen2.5-0.5B-L7-N4085-positive-20261120T181232Z) | review | NEEDS_REVISION (self-reviewed) | 0.64 | 0.10 | Qwen2.5-0.5B L7/N4085+ fires on the noun, or on the number/name token completing it,... |
 | 2026-11-20 18:12 | [20261120T181232Z](Qwen--Qwen2.5-0.5B-L7-N4085-positive-20261120T181232Z) | review | NEEDS_REVISION | 0.68 | 0.10 | Qwen2.5-0.5B L7/N4085+ responds to the noun that names a counted or named division of... |

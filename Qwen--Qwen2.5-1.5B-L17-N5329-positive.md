@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-11-28)
+**Latest status:** VERIFIED (2026-12-09)
 
 > Fires retrospectively on the token at which a noun phrase becomes a recognised stock name for an institutional occasion, honour, release or official document, such as a recurring event, award category, compilation, plan, strategy, report or summit (e.g. 'greatest' in 'released a greatest hits', 'year' in 'won the game of the year', 'achievement' in 'lifetime achievement award', 'annual' or 'Strategy' or 'Summit'). Capitalisation does not matter, and it is strongest when the phrase is the object of a verb of winning, releasing, publishing or speaking at. The same words in free descriptive phrases ('the greatest player', 'a brand new album', 'ate the best cake', 'the meeting started late') stay near zero.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-09 12:15 | [20261209T121534Z](Qwen--Qwen2.5-1.5B-L17-N5329-positive-20261209T121534Z), revises [20261111T183642Z](Qwen--Qwen2.5-1.5B-L17-N5329-positive-20261111T183642Z) | reevaluation | VERIFIED | 0.80 | 0.11 | Fires retrospectively on the token at which a noun phrase becomes a recognised stock... |
 | 2026-11-28 04:50 | [20261128T045004Z](Qwen--Qwen2.5-1.5B-L17-N5329-positive-20261128T045004Z), revises [20261111T183642Z](Qwen--Qwen2.5-1.5B-L17-N5329-positive-20261111T183642Z) | review | VERIFIED | 0.80 | 0.10 | Fires retrospectively on the token at which a noun phrase becomes a recognised stock... |
 | 2026-11-11 18:36 | [20261111T183642Z](Qwen--Qwen2.5-1.5B-L17-N5329-positive-20261111T183642Z) | review | NEEDS_REVISION (self-reviewed) | 0.68 | 0.8 | Fires retrospectively when the just-read token completes the distinctive head of a... |
 

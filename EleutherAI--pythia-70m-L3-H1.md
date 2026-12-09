@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-24)
+**Latest status:** NEEDS_REVISION (2026-12-09)
 
-> Induction successor-copy head: it fires above its resting write when the current token continues a verbatim multi-token stretch (about eight or more tokens: a repeated clause or sentence, a recurring code or markup line, or a repeated identifier/number run) seen earlier in the context, attending to the token that immediately followed the earlier occurrence of the current token (induction weight 0.55 vs 0.04 duplicate and 0.03 previous-token); first occurrences, ordinary non-repeating prose, isolated single-word duplicates, and short 3-4 token repeats stay near the resting write.
+> An induction (successor-copy) head: it fires where a text repeats and continues a code-like, numeric or naming token run seen earlier - a repeated identifier, number/ID string, path, markup tag, symbol or formula fragment (for example the same identifier, the same '(x plus y)' parenthetical, or a repeated proper name or title), or repeated word pieces inside a multi-piece or non-English word, counting case and leading-space variants; a repeated whole code or comment line also counts when it is about six or more tokens and contains a non-word token, while a short repeated comment phrase does not. It stays near rest on repeated ordinary English phrases of common words (even three to seven tokens long), first occurrences, non-verbatim paraphrases, lone repeated words, and plain prose.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-09 15:25 | [20261209T152500Z](EleutherAI--pythia-70m-L3-H1-20261209T152500Z) | review | NEEDS_REVISION | 0.80 | 0.11 | An induction (successor-copy) head: it fires where a text repeats and continues a... |
 | 2026-11-24 01:09 | [20261124T010910Z](EleutherAI--pythia-70m-L3-H1-20261124T010910Z) | review | NEEDS_REVISION (self-reviewed) | 0.88 | 0.10 | Induction successor-copy head: it fires above its resting write when the current token... |
 | 2026-11-23 06:29 | [20261123T062931Z](EleutherAI--pythia-70m-L3-H1-20261123T062931Z) | review | NEEDS_REVISION (self-reviewed) | 0.95 | 0.10 | An induction (successor-copy) head: it fires above its resting write when the current... |
 | 2026-11-23 03:10 | [20261123T031025Z](EleutherAI--pythia-70m-L3-H1-20261123T031025Z) | review | VERIFIED (self-reviewed) | 1.00 | 0.10 | An induction (successor-copy) head: at a position t it attends to the token that... |

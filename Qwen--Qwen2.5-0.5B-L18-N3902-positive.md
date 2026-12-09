@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-10-27)
+**Latest status:** NEEDS_REVISION (2026-12-09)
 
 > Fires on the word that opens an argument slot (a preposition such as to/on/for/of/at, the conjunction 'or', or a transitive operation verb such as maps/lists/click/attach) in technical, computing or scientific text when that slot is about to be filled by an inanimate technical entity (a file, directory, UI element, key, cable, query, feature or stimulus), e.g. 'No such file [or] directory', 'right click [on]', 'skipping queries [for]', 'Visual attention [to] features', 'The config file [maps]'. It stays near zero when the same frame expects a person as filler (explain/hand/introduce X to, talked to, popular with, 'No such person or') or on content nouns themselves; consistent with this, its output suppresses person nouns (' people', ' users', ' developers', ' students').
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-09 11:47 | [20261209T114743Z](Qwen--Qwen2.5-0.5B-L18-N3902-positive-20261209T114743Z) | reevaluation | NEEDS_REVISION | 0.60 | 0.11 | Fires on the word that opens an argument slot (a preposition such as to/on/for/of/at,... |
 | 2026-10-27 22:55 | [20261027T225515Z](Qwen--Qwen2.5-0.5B-L18-N3902-positive-20261027T225515Z) | review | NEEDS_REVISION | 0.60 | 0.7 | Fires on the word that opens an argument slot (a preposition such as to/on/for/of/at,... |
 | 2026-10-22 11:00 | [20261022T110039Z](Qwen--Qwen2.5-0.5B-L18-N3902-positive-20261022T110039Z) | review | VERIFIED | 0.90 | 0.7 | Fires on the word that opens an argument slot (a preposition such as to/on/for/of/at,... |
 

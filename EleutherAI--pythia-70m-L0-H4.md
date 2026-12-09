@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-29)
+**Latest status:** VERIFIED (2026-12-09)
 
-> Broad previous-token head: predict ordinary prose, code and number lists active-weak (peak about 0.25-0.55 of max, usually on the first few words), but inactive on a two-token text of one lowercase single-token common word plus '.', '!' or '?' (e.g. 'cat.', 'road!'). It is strong (above about 0.7 of max) when the current token is the continuation piece of a word split into sub-word tokens right after a short word-start fragment it attends to, in any script (πα|ρά, πα|ρέ, Р|осс, ش|ر, RAD|IO, PL|URAL, GRE|ATER, PR|OT, Kal|aj D), and on fixed capitalised pairs such as Highway + route number, Royal Ontario, UPDATE ... SET, <?xml version and 'Story highlights'; the same words written as one whole token stay weak.
+> Broad previous-token head (attends about 0.95 to the immediately preceding token; retrospective, no promoted token set). Weakly to moderately active (about 0.25-0.55 of max, so counted active) on most running prose, code, lists and short phrases of two or more words, at tokens after the first. Strongest (about 0.75-1.0) when the current token completes a highly predictable pair with a short or fragmentary previous token: the continuation piece of a word split into sub-word tokens in any script (πα|ρα, ws|zy|st, OB|JE, HK|LM, Р|аз, RADIO), a comma right after a sentence-opening connective (Furthermore, However, Moreover), a year right after a month name, and fixed pairs such as <?xml version, UPDATE users SET, Royal Ontario, Story highlights. It is quiet (<0.25) only on very short two-token texts made of one common lowercase whole-word token plus final . ! ? (cat., dog., road!, yes., run!, stone.) and on tiny clauses like 'it works.'; words that split into two pieces (milk?, lamp!, dogs) or capitalised 'Okay.' are active.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-09 10:56 | [20261209T105604Z](EleutherAI--pythia-70m-L0-H4-20261209T105604Z) | review | VERIFIED | 0.85 | 0.11 | Broad previous-token head (attends about 0.95 to the immediately preceding token;... |
 | 2026-11-29 09:41 | [20261129T094116Z](EleutherAI--pythia-70m-L0-H4-20261129T094116Z) | review | NEEDS_REVISION | 0.72 | 0.10 | Broad previous-token head: predict ordinary prose, code and number lists active-weak... |
 | 2026-11-17 19:46 | [20261117T194640Z](EleutherAI--pythia-70m-L0-H4-20261117T194640Z) | review | VERIFIED | 0.95 | 0.10 | Broad previous-token head: predict ordinary prose, code and number lists active-weak... |
 
