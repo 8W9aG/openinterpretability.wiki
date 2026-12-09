@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-12-08)
+**Latest status:** NEEDS_REVISION (2026-12-08)
 
-> Broad running-line unit: activation is set by how much continuous space-separated text the model has accumulated on the current line, not by the topic or any single word, so natural prose in English or another spaced language is active — about 0.4-0.7 on unbroken lines of roughly seventeen or more words, and the weak band 0.25-0.4 on shorter lines of about eight to sixteen words, where ordinary short sentences, chat greetings and one-line word lists of fifteen or more items clear the line on their individual words; the peak is a mid-clause word in the second half of such a line. It stays below the line on text that is not a running line: fragments under about eight words, multi-line source code, HTML/markup lines, licence headers, citation and bibliography blocks, chat-template and numbered-step lists, repeated-word or repetitive coordinate strings, a bare comma list of about a dozen nouns, and lorem-ipsum; breaking the same prose into short lines drops it from about 0.57 to 0.10.
+> Broad, lexically weighted English prose unit. It is active on ordinary English text that carries weighty content words - a word of seven or more letters or three or more syllables, such as administration, consequences, necessarily, themselves, throughout, opportunity or director, including when that word appears inside a code identifier - and strength grows with how many such words the clause holds and with the length of the prose around them, so a heading or code line of long words reaches 0.55-0.62, a six- to fifteen-word declarative sentence with one such word sits at or just above the line (0.25-0.43), and seven- to twelve-word declarative sentences of only short words are weakly active too. It stays below the line on short direct-address or imperative sentences of short common words ('Would you kindly pass the salt and the pepper.'), on bare short-noun or function-word lists, on chains of short identifiers, on placeholder Latin, on all-short-word runs between thirteen and nineteen words, and on a lone weighty word inside a four-word clause.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 22:22 | [20261208T222241Z](EleutherAI--pythia-70m-L2-N1171-positive-20261208T222241Z), revises [20261208T211914Z](EleutherAI--pythia-70m-L2-N1171-positive-20261208T211914Z) | review | NEEDS_REVISION | 0.80 | 0.11 | Broad, lexically weighted English prose unit. It is active on ordinary English text... |
 | 2026-12-08 21:44 | [20261208T214447Z](EleutherAI--pythia-70m-L2-N1171-positive-20261208T214447Z), revises [20261208T211914Z](EleutherAI--pythia-70m-L2-N1171-positive-20261208T211914Z) | review | VERIFIED | 0.95 | 0.11 | Broad running-line unit: activation is set by how much continuous space-separated text... |
 | 2026-12-08 21:19 | [20261208T211914Z](EleutherAI--pythia-70m-L2-N1171-positive-20261208T211914Z) | review | NEEDS_REVISION | 0.82 | 0.11 | Broad running-prose unit. It peaks on the word that closes a multi-word grammatical... |
 

@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-12-02)
+**Latest status:** REJECTED (2026-12-09)
 
 > The pole fires on the token where a multi-token English word or term begins in written prose: strongly (2.5-3.5) on word-initial single letters and short letter fragments whose word is still to be spelled out (' b' in boulders, ' B' in Bias/BHW/BAC, 'Tra' in Traversable/Traverse/Transguard, ' O' in OPPORTUNITIES, 'ra' in entraîné), and moderately (0.5-2.8) on the generic words that open a nominal or clausal construction in expository prose ('the', 'of', 'any', 'such', 'each', 'other', 'However', 'principal', 'treatment'). It is retrospective: it is indifferent to what actually follows (truncating the word or swapping the completion leaves activation unchanged) but is raised by about half again after a preceding stretch of technical/patent-style prose, and complete common words in narrative or conversational text stay near zero.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-09 01:20 | [20261209T012013Z](EleutherAI--pythia-70m-L5-N1392-positive-20261209T012013Z) | reevaluation | REJECTED | 0.54 | 0.11 | The pole fires on the token where a multi-token English word or term begins in written... |
 | 2026-12-02 14:59 | [20261202T145937Z](EleutherAI--pythia-70m-L5-N1392-positive-20261202T145937Z) | review | REJECTED | 0.54 | 0.10 | The pole fires on the token where a multi-token English word or term begins in written... |
 | 2026-11-22 03:46 | [20261122T034615Z](EleutherAI--pythia-70m-L5-N1392-positive-20261122T034615Z) | review | REJECTED (self-reviewed) | 0.45 | 0.10 | The pole fires on the token where a multi-token English word or term begins in written... |
 

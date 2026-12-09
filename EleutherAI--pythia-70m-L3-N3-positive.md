@@ -4,12 +4,13 @@
 
 **Latest status:** NEEDS_REVISION (2026-12-04)
 
-> Fires retrospectively on a specifying word that narrows an already-read anchor to a restricted alternative: alternative-exclusion words (else, otherwise, or) after a preceding clause, who after a verb of knowing/seeing/choosing or a definite antecedent, restrictive adjectives (single, ideal, explicit, simple) modifying or predicated of a noun, bound of/and inside hyphenated or slashed compounds, and non-initial subword pieces continuing a longer word. The same words stay quiet with no anchor to bind to (isolated else/who, free of/and in short plain frames), as do plain episodic nouns, color or scalar adjectives, and manner adverbs (table, red, mild, quickly); identical tokens flip with the anchor, which is what beats a token-identity baseline.
+> A broad, retrospective bound-continuation pole: it peaks when the current token continues a unit that the previous token began instead of starting a phrase of its own - a non-initial subword piece or a piece inside a hyphenated compound ('is' in mul|tis|piral, 'less' in art|less, 'of' in day-of, 'and' in tried-and-true, 'to' in up-to-date), a function word selected by the word before it ('who' after know/see/choose/ask, 'else' after nowhere/or/if, 'otherwise' after a copula), or a prenominal modifier ('ideal', 'single', 'trailing'). Its strength is that token role plus a saturating position term: the same word is near zero when it opens a short prompt ('else' alone, 'day of', 'art less', 'people who work late', 'the man who did it', 'The ideal solution is to wait and see') and reaches 0.5-0.7 of max once roughly 30 tokens precede it, so long neutral paragraphs cross the 0.25 line on ordinary function words; the promoted closing-punctuation set does not match what follows the peaks (lens agreement 0%), so the mechanism is retrospective, not lookahead.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-04 19:12 | [20261204T191259Z](EleutherAI--pythia-70m-L3-N3-positive-20261204T191259Z), revises [20261204T184358Z](EleutherAI--pythia-70m-L3-N3-positive-20261204T184358Z) | review | NEEDS_REVISION | 0.70 | 0.11 | A broad, retrospective bound-continuation pole: it peaks when the current token... |
 | 2026-12-04 18:43 | [20261204T184358Z](EleutherAI--pythia-70m-L3-N3-positive-20261204T184358Z), revises [20261204T181538Z](EleutherAI--pythia-70m-L3-N3-positive-20261204T181538Z) | review | NEEDS_REVISION | 0.78 | 0.11 | Fires retrospectively on a specifying word that narrows an already-read anchor to a... |
 | 2026-12-04 18:15 | [20261204T181538Z](EleutherAI--pythia-70m-L3-N3-positive-20261204T181538Z) | review | NEEDS_REVISION | 0.72 | 0.11 | Fires retrospectively on a non-initial specifying element within a noun phrase or... |
 
