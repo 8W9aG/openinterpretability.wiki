@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **6862** · units: **4181** · NEEDS_REVISION: 3387 · REJECTED: 1591 · VERIFIED: 1884
+Experiments: **6870** · units: **4183** · NEEDS_REVISION: 3393 · REJECTED: 1592 · VERIFIED: 1885
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -142,6 +142,14 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-10](Qwen--Qwen2.5-0.5B-L14-N3180-positive-20261210T021246Z) | [Qwen/Qwen2.5-0.5B L14/N3180+](Qwen--Qwen2.5-0.5B-L14-N3180-positive) | review | NEEDS_REVISION | 0.62 | Retrospective detector of a formulaic, well-attested specific reference in the running text: it... |
+| [2026-12-10](Qwen--Qwen2.5-0.5B-L17-N4047-positive-20261210T020159Z) | [Qwen/Qwen2.5-0.5B L17/N4047+](Qwen--Qwen2.5-0.5B-L17-N4047-positive) | review | VERIFIED | 0.72 | Retrospective plural-set salience dial: it fires on plural count nouns and on plural pronouns... |
+| [2026-12-10](EleutherAI--pythia-70m-L0-N1932-positive-20261210T020103Z) | [EleutherAI/pythia-70m L0/N1932+](EleutherAI--pythia-70m-L0-N1932-positive) | review | NEEDS_REVISION | 0.65 | Layer-0 per-piece lookup: strength is a fixed constant of the current tokenizer piece,... |
+| [2026-12-10](EleutherAI--pythia-70m-L5-N1021-positive-20261210T015853Z) | [EleutherAI/pythia-70m L5/N1021+](EleutherAI--pythia-70m-L5-N1021-positive) | review | REJECTED | 0.47 | Broad retrospective quantitative/procedural specification detector: it integrates the... |
+| [2026-12-10](EleutherAI--pythia-70m-L0-N834-positive-20261210T015752Z) | [EleutherAI/pythia-70m L0/N834+](EleutherAI--pythia-70m-L0-N834-positive) | review | NEEDS_REVISION | 0.87 | Retrospective layer-0 token-identity detector: the current BPE token alone sets the strength... |
+| [2026-12-10](EleutherAI--pythia-70m-L1-N1290-positive-20261210T015623Z) | [EleutherAI/pythia-70m L1/N1290+](EleutherAI--pythia-70m-L1-N1290-positive) | review | NEEDS_REVISION | 0.68 | N1290+ is a broad, retrospective indefinite-quantity/open-extent detector: it fires above the... |
+| [2026-12-10](EleutherAI--pythia-70m-L1-N1565-positive-20261210T015429Z) | [EleutherAI/pythia-70m L1/N1565+](EleutherAI--pythia-70m-L1-N1565-positive) | review | NEEDS_REVISION | 0.65 | N1565+ is a retrospective lexical-completion detector: it peaks strongly (0.5-1.0 of max) on the... |
+| [2026-12-10](EleutherAI--pythia-70m-L2-N605-positive-20261210T012700Z) | [EleutherAI/pythia-70m L2/N605+](EleutherAI--pythia-70m-L2-N605-positive) | review | NEEDS_REVISION | 0.72 | N605+ is a broad, retrospective token detector whose label follows the text's strongest token:... |
 | [2026-12-10](EleutherAI--pythia-70m-L0-N36-positive-20261210T011202Z) | [EleutherAI/pythia-70m L0/N36+](EleutherAI--pythia-70m-L0-N36-positive) | review | NEEDS_REVISION | 0.78 | A retrospective, token-level lexical detector for the model's axis-word family: it fires when... |
 | [2026-12-10](EleutherAI--pythia-70m-L0-N36-positive-20261210T005006Z) | [EleutherAI/pythia-70m L0/N36+](EleutherAI--pythia-70m-L0-N36-positive) | review | VERIFIED | 0.85 | Retrospective, self-only lexical detector: it fires on the current token when that token is an... |
 | [2026-12-10](EleutherAI--pythia-70m-L3-N1032-negative-20261210T004209Z) | [EleutherAI/pythia-70m L3/N1032−](EleutherAI--pythia-70m-L3-N1032-negative) | review | REJECTED | 0.53 | This is a broad retrospective phrase-boundary/content-word unit: it fires on a noun, verb,... |

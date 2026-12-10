@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-09)
+**Latest status:** NEEDS_REVISION (2026-12-10)
 
-> N834+ is a broad, retrospective layer-0 token-identity detector: the current BPE token alone sets activation, independent of position or context, with a fixed embedding-neighborhood lexicon of short grammatical/morphological pieces — non-initial Cyrillic/Greek/Arabic fragments and single letters ('ал','ап','ар','ют','ят','а','т','ж','і','є','К','φ','ث',' με'), the superlative piece 'est', ' or', and the conditional/modal tokens 'If'/'Could' — plus a small set of degree/quantity and qualifying tokens (percentage, hour/hours/minute/minutes, fastest, difficult, excuse) and code tokens such as no-space 'javascript' and ' np'. It stays near zero on whole concrete English content words, common calendar nouns (Sunday, morning), frequency adverbs (twice), ordinary abstract words not in that fixed set (total, hardness, satisfied), and ordinary code keywords/identifiers (import, total, ratio, width, fisher, hut, trellis, candle, seam); the weak band just above the line is the same fragment/short-token class (φ, ют, ар, excuse, difficult).
+> Retrospective layer-0 token-identity detector: the current BPE token alone sets the strength (token identity explains 100% of the variance; integrated gradients put all of the peak on the peak token). It fires on a fixed, semantically uneven lexicon of relational/alternative/uncertainty tokens — space-prefixed ' if', modals ' can/could/might/would/should', ' or', ' whether', ' ask/asked', ' possible/impossible/possibility', ' chance', ' opportunity', ' try', ' choice', ' alternate/alternative', ' unless', ' neither/nor' — on quantity/time units (' percent', ' percentage', ' cent' as in per cent, ' hour', ' minute(s)', ' cup'), on the word-internal superlative piece '-est' when tokenized separately (tallest, pytest), on non-Latin fragments and characters ('ал', 'ап', 'ят', ' με', ' Т', CJK '発', U+FFFD), and on a weak band of short pieces such as ' step', ' sand', ' rival'; it stays below the line on ordinary space-initial English content words and their inflections (ideas, usual, felt, tomorrow, beach, weather, year, dog, cat, water, house, school, book, table, food, music, game, number, questions, best), on core function words (the, of, and, not, all, more, some, many, when, which, while, because, however, thus), on ' will', ' perhaps', ' later', on bare code 'if' with no leading space, and on ordinary non-Russian prose.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 01:57 | [20261210T015752Z](EleutherAI--pythia-70m-L0-N834-positive-20261210T015752Z), revises [20261209T115211Z](EleutherAI--pythia-70m-L0-N834-positive-20261209T115211Z) | review | NEEDS_REVISION | 0.87 | 0.11 | Retrospective layer-0 token-identity detector: the current BPE token alone sets the... |
 | 2026-12-09 11:52 | [20261209T115211Z](EleutherAI--pythia-70m-L0-N834-positive-20261209T115211Z), revises [20261209T105236Z](EleutherAI--pythia-70m-L0-N834-positive-20261209T105236Z) | review | NEEDS_REVISION | 0.90 | 0.11 | N834+ is a broad, retrospective layer-0 token-identity detector: the current BPE token... |
 | 2026-12-09 10:52 | [20261209T105236Z](EleutherAI--pythia-70m-L0-N834-positive-20261209T105236Z) | review | NEEDS_REVISION | 0.74 | 0.11 | It is a layer-0 token-identity detector: the current token alone sets the activation... |
 

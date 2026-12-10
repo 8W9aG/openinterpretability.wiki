@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-09)
+**Latest status:** NEEDS_REVISION (2026-12-10)
 
-> N1565+ marks the closing morpheme of a lexical word: it fires on the last subword piece of a word the tokenizer split (‑less in 'jobless', ‑tion in 'eviction', ‑back in 'rollback', the closing syllables of Spanish, Korean, Japanese and Ukrainian words) and on the single token that carries a word's derivational suffix or a compound head ('outstanding', 'destructive', 'uniquely', 'fall short', 'Court case'). It stays near zero on the word's opening piece, on those same letters standing as a separate word (open compounds such as 'roll back' or 'time line'), and on function words, determiners and punctuation.
+> N1565+ is a retrospective lexical-completion detector: it peaks strongly (0.5-1.0 of max) on the non-initial tokenizer piece of a rare, morphologically complex or multilingual word that the preceding piece has already begun (honor|ary, ev|iction, disc|redited, Bess|ar, bust|le, minus|cule, Organ|izers, bus|iest), and in a weaker 0.25-0.45 band on the second token of a narrow set of lexicalised, title-like or technical units: verb-particle/complement idioms (come true, step back, roll back, gave up, felt sick), institutional/UI compounds and titles (search box, fiscal year, York Station, Station model, Part Two), formal collocations (coming decade), nominalised 'the sick', the temporal opener 'Back in...', attributive participles after a possessive (town's shrinking budget), numerals used as a verb complement or title element (lists three, Part Two), and a few foreign function+short/split-token pairs where the content token is an English-listed piece (le sol, del gobierno). It stays below the line on ordinary common content words, free descriptive compounds and temporal pairs (church tower, garden gate, square table, next month, last night), compositional phrasal verbs (sat down, call off, roll forward, gave out), single-token suffixed English words (destructive, prediction), ordinary long foreign words and foreign prose (construcción, Japanese, Korean), 'was true' vs 'came true', 'felt ill' vs 'felt sick', bare sentence-initial locatives (Up the hill), locative 'back' in 'back garden', and numerals in comma/enumeration or after conjunctions (tea, three pears; and two cousins).
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 01:54 | [20261210T015429Z](EleutherAI--pythia-70m-L1-N1565-positive-20261210T015429Z), revises [20261209T002559Z](EleutherAI--pythia-70m-L1-N1565-positive-20261209T002559Z) | review | NEEDS_REVISION | 0.65 | 0.11 | N1565+ is a retrospective lexical-completion detector: it peaks strongly (0.5-1.0 of... |
 | 2026-12-09 00:25 | [20261209T002559Z](EleutherAI--pythia-70m-L1-N1565-positive-20261209T002559Z) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.70 | 0.11 | N1565+ marks the closing morpheme of a lexical word: it fires on the last subword... |
 | 2026-11-29 06:51 | [20261129T065137Z](EleutherAI--pythia-70m-L1-N1565-positive-20261129T065137Z) | review | NEEDS_REVISION (self-reviewed) | 0.70 | 0.10 | N1565+ marks the closing morpheme of a lexical word: it fires on the last subword... |
 

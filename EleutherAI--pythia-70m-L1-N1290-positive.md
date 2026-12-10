@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-09)
+**Latest status:** NEEDS_REVISION (2026-12-10)
 
-> N1290+ is a retrospective English 'open continuation' detector: it fires (0.25-1.9x max) on the pivot that signals a non-exhaustive set, an added predicate, or a further specification, not on the nouns themselves. Active cues are an indefinite or partitive quantity/amount (many, several, numerous, multiple, myriad, various, a few of, a handful of, little as an amount, numerals in counts or labels such as seven gates, season nine, every six months); an explicit list or additive continuation (a comma in a three-or-more-item list, as well as, including/among inside a post-nominal list, an em dash, or a transitive object followed by a coordinated predicate or a time/place PP); a post-nominal relational PP (attitude towards, stones beside, report on Tuesday, career spanning, problems including, stacked with); or an explicit degree comparative (longer than). The weak band is one such cue in an otherwise definite clause. It stays below on simple definite clauses with only a two-item concrete noun coordination and verb-level locatives (bread and cheese at the shop, walked across the yard, flew over the lake), on sentence-initial when/since, on 'when' as opposed to mid-clause 'whenever', on bare 'twice' and temporal 'later than', on short sentence-initial 'Countless' + plural subject + activity verb, on non-English text, and on code.
+> N1290+ is a broad, retrospective indefinite-quantity/open-extent detector: it fires above the 0.25 line on a token that names a non-singular or inexact amount (several, numerous, multiple, myriad, various, vast, a number of, countless, numerals such as six/nine/seven), a relational extent or continuation (between/under, including/includes, spanning, ever after a superlative, towards after a relational noun), or the punctuation of a continuing list/appositive (a mid-sentence em dash, a comma in a three-item list). It stays quiet on closed definite clauses with no such lexeme, on sentence-initial bare 'Many' + plural subject, on sentence-initial 'Whenever', on ordinary clause commas and sentence-initial dashes, and on non-English text; the German spatial 'über' is the one measured exception, behaving like English 'under/between' as a relational extent.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 01:56 | [20261210T015623Z](EleutherAI--pythia-70m-L1-N1290-positive-20261210T015623Z), revises [20261209T172146Z](EleutherAI--pythia-70m-L1-N1290-positive-20261209T172146Z) | review | NEEDS_REVISION | 0.68 | 0.11 | N1290+ is a broad, retrospective indefinite-quantity/open-extent detector: it fires... |
 | 2026-12-09 17:21 | [20261209T172146Z](EleutherAI--pythia-70m-L1-N1290-positive-20261209T172146Z), revises [20261209T033427Z](EleutherAI--pythia-70m-L1-N1290-positive-20261209T033427Z) | review | NEEDS_REVISION | 0.71 | 0.11 | N1290+ is a retrospective English 'open continuation' detector: it fires (0.25-1.9x... |
 | 2026-12-09 03:34 | [20261209T033427Z](EleutherAI--pythia-70m-L1-N1290-positive-20261209T033427Z) | review | NEEDS_REVISION | 0.62 | 0.11 | N1290+ is a broad, retrospective indefinite-quantity/degree neuron. A text is... |
 
