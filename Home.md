@@ -4,13 +4,14 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **7184** · units: **4266** · NEEDS_REVISION: 3601 · REJECTED: 1634 · VERIFIED: 1949
+Experiments: **7191** · units: **4269** · NEEDS_REVISION: 3606 · REJECTED: 1634 · VERIFIED: 1951
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
 
 | Date | Unit | Outcome | Active share | Page |
 | --- | --- | --- | --- | --- |
+| 2026-12-10 14:27 | EleutherAI/pythia-70m L5/N1981− | default-on | 74% | [20261210T142741Z](Stop-EleutherAI--pythia-70m-L5-N1981-negative-20261210T142741Z) |
 | 2026-12-10 14:23 | EleutherAI/pythia-70m L0/N1565− | default-on | 67% | [20261210T142347Z](Stop-EleutherAI--pythia-70m-L0-N1565-negative-20261210T142347Z) |
 | 2026-12-10 14:20 | EleutherAI/pythia-70m L0/N1131− | default-on | 63% | [20261210T142031Z](Stop-EleutherAI--pythia-70m-L0-N1131-negative-20261210T142031Z) |
 | 2026-12-10 14:19 | EleutherAI/pythia-70m L0/N431− | default-on | 60% | [20261210T141946Z](Stop-EleutherAI--pythia-70m-L0-N431-negative-20261210T141946Z) |
@@ -166,11 +167,18 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-10](EleutherAI--pythia-70m-L2-N682-positive-20261210T150227Z) | [EleutherAI/pythia-70m L2/N682+](EleutherAI--pythia-70m-L2-N682-positive) | review | VERIFIED | 0.81 | A broad, graded retrospective detector of lexically specific token forms: the more the current... |
+| [2026-12-10](EleutherAI--pythia-70m-L4-N154-positive-20261210T145911Z) | [EleutherAI/pythia-70m L4/N154+](EleutherAI--pythia-70m-L4-N154-positive) | review | NEEDS_REVISION | 0.83 | Broad retrospective accumulator over the preceding span: its strength is roughly the amount of... |
+| [2026-12-10](EleutherAI--pythia-70m-L2-N531-positive-20261210T145513Z) | [EleutherAI/pythia-70m L2/N531+](EleutherAI--pythia-70m-L2-N531-positive) | review | VERIFIED | 0.80 | General rule: this is a broad retrospective word-edge unit — it fires on whichever token sits at... |
 | [2026-12-10](Qwen--Qwen2.5-1.5B-L4-N6697-negative-20261210T145012Z) | [Qwen/Qwen2.5-1.5B L4/N6697−](Qwen--Qwen2.5-1.5B-L4-N6697-negative) | review | VERIFIED | 0.85 | This pole fires retrospectively on the token that closes a machine-formatted parameter/value... |
+| [2026-12-10](EleutherAI--pythia-70m-L2-N682-positive-20261210T144435Z) | [EleutherAI/pythia-70m L2/N682+](EleutherAI--pythia-70m-L2-N682-positive) | review | NEEDS_REVISION | 0.77 | A broad, graded retrospective detector of lexically specific content tokens: it is strongest... |
+| [2026-12-10](EleutherAI--pythia-70m-L4-N154-positive-20261210T144339Z) | [EleutherAI/pythia-70m L4/N154+](EleutherAI--pythia-70m-L4-N154-positive) | review | NEEDS_REVISION | 0.82 | Broad retrospective common-word / line-boundary unit: it peaks strongly when the current token... |
 | [2026-12-10](EleutherAI--pythia-70m-L5-N1540-positive-20261210T142810Z) | [EleutherAI/pythia-70m L5/N1540+](EleutherAI--pythia-70m-L5-N1540-positive) | review | VERIFIED | 0.80 | Retrospective density/register detector for third-person past-tense historical narrative: it... |
 | [2026-12-10](openai-community--gpt2-L0-N1896-positive-20261210T142601Z) | [openai-community/gpt2 L0/N1896+](openai-community--gpt2-L0-N1896-positive) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.88 | The pole reads the token at the current position and is nearly blind to its context (91% of its... |
 | [2026-12-10](EleutherAI--pythia-70m-L3-N1492-positive-20261210T142207Z) | [EleutherAI/pythia-70m L3/N1492+](EleutherAI--pythia-70m-L3-N1492-positive) | review | NEEDS_REVISION | 0.60 | This is a broad, retrospective morphological-boundary/predicate detector: it peaks hardest on... |
 | [2026-12-10](EleutherAI--pythia-70m-L0-N2014-positive-20261210T142203Z) | [EleutherAI/pythia-70m L0/N2014+](EleutherAI--pythia-70m-L0-N2014-positive) | review | NEEDS_REVISION | 0.90 | A retrospective, purely token-identity (layer-0 embedding) feature whose strength tracks how... |
+| [2026-12-10](EleutherAI--pythia-70m-L3-N704-positive-20261210T142155Z) | [EleutherAI/pythia-70m L3/N704+](EleutherAI--pythia-70m-L3-N704-positive) | review | NEEDS_REVISION | 0.78 | It fires at or above the line (0.25 of max) on a time or quantity expression in a dated, priced,... |
+| [2026-12-10](EleutherAI--pythia-70m-L4-N154-positive-20261210T142132Z) | [EleutherAI/pythia-70m L4/N154+](EleutherAI--pythia-70m-L4-N154-positive) | review | NEEDS_REVISION | 0.75 | This is a broad retrospective English bounded-entity/common-noun unit: it peaks on the head of a... |
 | [2026-12-10](EleutherAI--pythia-70m-L0-N207-positive-20261210T141843Z) | [EleutherAI/pythia-70m L0/N207+](EleutherAI--pythia-70m-L0-N207-positive) | review | NEEDS_REVISION | 0.68 | A layer-0, context-free token-identity read-out: every peak sits on the single current BPE token... |
 | [2026-12-10](EleutherAI--pythia-70m-L1-N1507-positive-20261210T141744Z) | [EleutherAI/pythia-70m L1/N1507+](EleutherAI--pythia-70m-L1-N1507-positive) | review | VERIFIED | 0.82 | Token-boundary unit: it fires (0.3–0.9 of max) when the current token is only a tokenizer... |
 | [2026-12-10](EleutherAI--pythia-70m-L5-N302-negative-20261210T141610Z) | [EleutherAI/pythia-70m L5/N302−](EleutherAI--pythia-70m-L5-N302-negative) | review | VERIFIED | 0.88 | Broad, retrospective lexical-rarity/word-boundary unit: it fires at a word-final token (or... |
