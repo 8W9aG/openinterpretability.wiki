@@ -2,14 +2,17 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-12-10)
+**Latest status:** NEEDS_REVISION (2026-12-10)
 
-> A broad layer-0 exact-BPE-piece identity pole, retrospective and context-blind: it fires hardest on the numeral piece ' 1'/'1' (full strength in prose, dates, units, code or math) and weakly on a fixed learned tail of other pieces — ' infty' (in \infty), '01' inside digit groups, ' part'/'Part', ' twice', ' last', ' empty'/'Empty', ' prev', ' been', ' first', ' then', ' final', ' tr', ' merc', ' hosp', ' filled', ' int', Spanish ' una', French ' dans', Chinese '一个', Greek 'ι', and the replacement glyph '�'. Other whole numerals ('2','3','7','10','20','45','512','1999'), spelled-out English numbers (with ' one'/'One' just under the line), ordinary function and content words, punctuation, and plain prose without one of these pieces stay quiet; the weak tail is lexical, not semantic, so a Spanish, Greek or Chinese sentence fires only if it contains one of those exact pieces.
+> The pole is a broad layer-0 exact-token identity detector: 100% of the input attribution sits on the current BPE piece, so activation is decided by whether that piece belongs to a large, arbitrary learned token lexicon, not by meaning or context. Its near-maximal core is numeral/math/markup pieces (' 1', '1', '½', '一', 'frac', ' prev'), and its above-line tail is an arbitrary set of exact pieces — measured members include ' empty', ' last', ' times', ' antes', ' nur', '�', ' been', ' part', ' twice', 'int', ' once', ' Each', ' Half', ' una', ' uma' — while measured nonmembers such as ' before', ' tsp', ' 0', ' floor', ' opioid', ' shook', ' one', ' 10', ' needed', ' rele', ' improves', ' same', 'Several' stay below the line; there is no semantic or frequency rule, and ordinary prose is active at 0.25–0.4 only when it happens to contain one of these member pieces.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 08:35 | [20261210T083544Z](EleutherAI--pythia-70m-L0-N215-positive-20261210T083544Z), revises [20261210T075717Z](EleutherAI--pythia-70m-L0-N215-positive-20261210T075717Z) | review | NEEDS_REVISION | 0.90 | 0.11 | The pole is a broad layer-0 exact-token identity detector: 100% of the input... |
+| 2026-12-10 07:57 | [20261210T075717Z](EleutherAI--pythia-70m-L0-N215-positive-20261210T075717Z), revises [20261210T073312Z](EleutherAI--pythia-70m-L0-N215-positive-20261210T073312Z) | review | NEEDS_REVISION | 0.78 | 0.11 | Layer-0 exact-token identity pole: 100% of the attribution sits on the current BPE... |
+| 2026-12-10 07:33 | [20261210T073312Z](EleutherAI--pythia-70m-L0-N215-positive-20261210T073312Z) | review | NEEDS_REVISION | 0.88 | 0.11 | It is a broad layer-0 exact-token identity pole: 100% of input attribution sits on the... |
 | 2026-12-10 04:58 | [20261210T045845Z](EleutherAI--pythia-70m-L0-N215-positive-20261210T045845Z), revises [20261210T044039Z](EleutherAI--pythia-70m-L0-N215-positive-20261210T044039Z) | review | VERIFIED | 0.93 | 0.11 | A broad layer-0 exact-BPE-piece identity pole, retrospective and context-blind: it... |
 | 2026-12-10 04:40 | [20261210T044039Z](EleutherAI--pythia-70m-L0-N215-positive-20261210T044039Z), revises [20261210T041708Z](EleutherAI--pythia-70m-L0-N215-positive-20261210T041708Z) | review | NEEDS_REVISION | 0.95 | 0.11 | This is a broad retrospective layer-0 exact-BPE-piece identity pole: it fires when the... |
 | 2026-12-10 04:17 | [20261210T041708Z](EleutherAI--pythia-70m-L0-N215-positive-20261210T041708Z) | review | NEEDS_REVISION | 0.88 | 0.11 | This is a broad layer-0 exact-BPE-token identity pole: it fires whenever the current... |
