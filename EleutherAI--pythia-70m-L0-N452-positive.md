@@ -12,6 +12,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-03 12:26 | [20261203T122651Z](EleutherAI--pythia-70m-L0-N452-positive-20261203T122651Z), revises [20261203T122215Z](EleutherAI--pythia-70m-L0-N452-positive-20261203T122215Z) | review | NEEDS_REVISION (self-reviewed) | 0.85 | 0.10 | A context-free retrospective current-token detector for a fixed token set: it fires on... |
 | 2026-12-03 12:22 | [20261203T122215Z](EleutherAI--pythia-70m-L0-N452-positive-20261203T122215Z), revises [20261203T121626Z](EleutherAI--pythia-70m-L0-N452-positive-20261203T121626Z) | review | NEEDS_REVISION (self-reviewed) | 0.65 | 0.10 | This pole is a context-free retrospective detector for the current token being a... |
+| 2026-12-03 12:22 | [20261203T122213Z](EleutherAI--pythia-70m-L0-N452-positive-20261203T122213Z), revises [20261203T120459Z](EleutherAI--pythia-70m-L0-N452-positive-20261203T120459Z) | review | VERIFIED | 1.00 | 0.10 | A layer-0, context-free graded dial on the current token's verb form: its strength is... |
 | 2026-12-03 12:16 | [20261203T121626Z](EleutherAI--pythia-70m-L0-N452-positive-20261203T121626Z), revises [20261203T120459Z](EleutherAI--pythia-70m-L0-N452-positive-20261203T120459Z) | review | NEEDS_REVISION (self-reviewed) | 0.72 | 0.10 | A context-free retrospective detector for lowercase finite auxiliary-modal forms:... |
 | 2026-12-03 12:04 | [20261203T120459Z](EleutherAI--pythia-70m-L0-N452-positive-20261203T120459Z) | review | NEEDS_REVISION | 0.80 | 0.10 | This pole is a context-free lexical dial on the current token at layer 0: it fires... |
 

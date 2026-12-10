@@ -4,12 +4,13 @@
 
 **Latest status:** NEEDS_REVISION (2026-12-10)
 
-> A broad, mostly weak word-final unit: the token that closes a content word in running text reaches the weak band (0.25-0.45 of max) so most expository prose with polysyllabic or inflected words grazes or crosses the activation line (early, met, day, man, person, lower, weekend) and must be judged by the line rather than by topic; what makes it strong (0.5-0.8) is the closing piece of a word the tokenizer split at a morphological seam (const|able, multin|ational, subs|istence, harsh|er, dioc|esan, Понедельник's ель, 中期の期) and less-frequent polysyllabic proper nouns, abbreviations and inflected forms (General, Americans, MS, married, recalled, followed). It stays clearly under the line on clauses of high-frequency monosyllables and light verbs (bit, looked, went, bought, filed, returned), on mid-word pieces, on long single-token Latinate nominalisations (documentation, institutionalization, photosynthesis), on German, and on code, identifier/ASCII streams and short list lines; the mechanism is retrospective, reading the token it sits on plus the piece before it rather than preparing an upcoming token.
+> It is a broad, retrospective low-surprisal detector: it fires on a token that is strongly predicted by the immediately preceding text — most often the second element of a frequent bigram/collocation (Residents → reported, public → life, chief → constable, most → important, held → out) or a subword piece that continues a rare split word (const → able, multin → ational, hars → her). Unlike the rejected 'final content word' rule, it does not require formal register or a particular POS, so fluent narrative and child/family text fire when they contain strong local predictions, while rare words in unpredictable list contexts, sentence-initial words and non-lexical text stay below the line; the Jacobian lens promotes only whitespace/newline variants, so there is no coherent next-token target.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 01:25 | [20261210T012512Z](EleutherAI--pythia-70m-L1-N193-positive-20261210T012512Z), revises [20261210T001202Z](EleutherAI--pythia-70m-L1-N193-positive-20261210T001202Z) | review | NEEDS_REVISION | 0.62 | 0.11 | It is a broad, retrospective low-surprisal detector: it fires on a token that is... |
 | 2026-12-10 00:36 | [20261210T003637Z](EleutherAI--pythia-70m-L1-N193-positive-20261210T003637Z), revises [20261210T001202Z](EleutherAI--pythia-70m-L1-N193-positive-20261210T001202Z) | review | NEEDS_REVISION | 0.65 | 0.11 | A broad, mostly weak word-final unit: the token that closes a content word in running... |
 | 2026-12-10 00:12 | [20261210T001202Z](EleutherAI--pythia-70m-L1-N193-positive-20261210T001202Z) | review | REJECTED | 0.59 | 0.11 | General rule: in formal/expository or institutional prose this pole marks the final... |
 
