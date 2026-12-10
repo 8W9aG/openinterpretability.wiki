@@ -4,13 +4,14 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **7042** · units: **4233** · NEEDS_REVISION: 3505 · REJECTED: 1623 · VERIFIED: 1914
+Experiments: **7043** · units: **4233** · NEEDS_REVISION: 3505 · REJECTED: 1623 · VERIFIED: 1915
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
 
 | Date | Unit | Outcome | Active share | Page |
 | --- | --- | --- | --- | --- |
+| 2026-12-10 07:17 | EleutherAI/pythia-70m L0/N590− | default-on | 73% | [20261210T071700Z](Stop-EleutherAI--pythia-70m-L0-N590-negative-20261210T071700Z) |
 | 2026-12-10 07:12 | EleutherAI/pythia-70m L1/N723− | default-on | 67% | [20261210T071237Z](Stop-EleutherAI--pythia-70m-L1-N723-negative-20261210T071237Z) |
 | 2026-12-10 06:18 | EleutherAI/pythia-70m L1/N723− | default-on | 67% | [20261210T061805Z](Stop-EleutherAI--pythia-70m-L1-N723-negative-20261210T061805Z) |
 | 2026-12-10 05:28 | openai-community/gpt2 L4/N471− | default-on | 85% | [20261210T052831Z](Stop-openai-community--gpt2-L4-N471-negative-20261210T052831Z) |
@@ -158,6 +159,7 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-10](EleutherAI--pythia-70m-L4-N865-positive-20261210T071753Z) | [EleutherAI/pythia-70m L4/N865+](EleutherAI--pythia-70m-L4-N865-positive) | review | VERIFIED | 0.87 | General rule (retrospective, broad): the pole measures how lexically marked the preceding window... |
 | [2026-12-10](EleutherAI--pythia-70m-L3-N1089-positive-20261210T070326Z) | [EleutherAI/pythia-70m L3/N1089+](EleutherAI--pythia-70m-L3-N1089-positive) | review | REJECTED | 0.58 | Broad, retrospective connected-discourse / non-canonical-piece pole. In its weak band it fires... |
 | [2026-12-10](EleutherAI--pythia-70m-L0-N726-positive-20261210T065551Z) | [EleutherAI/pythia-70m L0/N726+](EleutherAI--pythia-70m-L0-N726-positive) | review | NEEDS_REVISION | 1.00 | General rule: at layer 0 this pole reads only the identity of the current token (or of a... |
 | [2026-12-10](EleutherAI--pythia-70m-L5-N1411-negative-20261210T065458Z) | [EleutherAI/pythia-70m L5/N1411−](EleutherAI--pythia-70m-L5-N1411-negative) | review | NEEDS_REVISION | 0.71 | Broad retrospective continuation dial rather than a topic detector: once a text has more than... |
