@@ -2,14 +2,16 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-12-10)
+**Latest status:** NEEDS_REVISION (2026-12-10)
 
-> Broad retrospective local-completion pole: it fires weakly whenever a token is the predictable closing piece of a tightly bound local phrase—conventional compounds and short collocations (central station, sea level, health organization, quick brown fox, my brother, Rain fell, twenty minutes early), measure/time adverbs and quantifier nouns (later, ago, centuries), proper-name heads (Organization, City, Times, Republic, Kingdom, Post, Coast), hyphenated compounds (African-American, four-year-old), code tags/directives (</section>, #include, #pragma … disable, cellspacing), and cross-lingual linkers/partitives (de, del, von, 以下). It stays quiet on freely substitutable content heads with no bound continuation (the organization was large, the war ended, the museum, the report, the treaty, Model View Controller), on plain verbs and locatives, and on code with no directive or tag; just-below-line near misses ('terms and conditions', 'unsigned long', French 'plus tard', 'before bed') mark its boundary. Ablation confirms the mechanism is retrospective.
+> Retrospective local-frame closure pole: it fires on the single token whose identity is made near-certain by the one or two tokens immediately before it, graded by how tightly the left context fixes that token — top band (about 0.7–1.05, and above in longer context) on the closer of the most frequent memorised units and formulas ('World Health Organization', 'World War II/Two', 'two days later'/'three weeks later', 'forty years old', 'mayoría de los', '</div>'), with the same fires on nonsense carriers ('quux later'), so left-predictability rather than meaning or register is the trigger; a weaker band just above the line (0.27–0.51) covers well-worn stock collocations and fixed binomials whose second element is predictable ('central station', 'sea level', 'quick brown fox', 'ran outside'), because 16% of the activation comes from more than 16 tokens back and stock pairs still count as frames. It stays far below the line when the same surface items are free compositional choices whose left slot is a determiner or plain modifier ('that organization' 0.17 vs 'World Health Organization' 1.03, 'during the war' 0.03, 'the old man', 'the children', 'no warranty', 'without any warning'), in lists, and in plain code with no tag or licence formula.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 16:57 | [20261210T165736Z](EleutherAI--pythia-70m-L1-N644-positive-20261210T165736Z), revises [20261210T164116Z](EleutherAI--pythia-70m-L1-N644-positive-20261210T164116Z) | review | NEEDS_REVISION | 0.82 | 0.11 | Retrospective local-frame closure pole: it fires on the single token whose identity is... |
+| 2026-12-10 16:41 | [20261210T164116Z](EleutherAI--pythia-70m-L1-N644-positive-20261210T164116Z), revises [20261210T140309Z](EleutherAI--pythia-70m-L1-N644-positive-20261210T140309Z) | review | REJECTED | 0.43 | 0.11 | Broad graded retrospective prediction/closure pole: it peaks on the token that the one... |
 | 2026-12-10 16:24 | [20261210T162402Z](EleutherAI--pythia-70m-L1-N644-positive-20261210T162402Z), revises [20261210T140309Z](EleutherAI--pythia-70m-L1-N644-positive-20261210T140309Z) | review | VERIFIED | 0.80 | 0.11 | Broad retrospective local-completion pole: it fires weakly whenever a token is the... |
 | 2026-12-10 14:03 | [20261210T140309Z](EleutherAI--pythia-70m-L1-N644-positive-20261210T140309Z) | review | NEEDS_REVISION | 0.62 | 0.11 | This is a broad retrospective local-closure pole: it peaks on the token that closes a... |
 
