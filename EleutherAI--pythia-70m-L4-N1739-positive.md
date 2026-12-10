@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-12-02)
+**Latest status:** REJECTED (2026-12-10)
 
 > A broad, always-on-ish retrospective 'word-closing fragment' pole: it peaks on the final subword piece of a tokenised word or number — especially a short, mostly-vowel or onset+-vowel fragment that completes a multi-syllable word (Kalining'rad', Clarissinnenkl'oster', 'rate' in Accélérateur, 'iors', 'en' in Reklamen, 'AT' in BEAT, ' tard', '100', ' 1909', ' England') — regardless of language or script. It is best read as a dial for 'a lexical unit is finishing, and its closing piece is a short/irregular remnant': the bulk is a weak continuous band near 0.3–0.8 on ordinary prose (whose last tokens are function words and closing punctuation), and it rises to ~2–3.5 only when a long, information-dense word or number ends in a leftover fragment. It is not specific: it is active in the 0.25–0.9 band on almost all running text, so only the upper band (>= ~1.5) is diagnostic.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 13:30 | [20261210T133039Z](EleutherAI--pythia-70m-L4-N1739-positive-20261210T133039Z), revises [20261202T143424Z](EleutherAI--pythia-70m-L4-N1739-positive-20261202T143424Z) | reevaluation | REJECTED (self-reviewed) | 0.50 | 0.11 | A broad, always-on-ish retrospective 'word-closing fragment' pole: it peaks on the... |
 | 2026-12-02 16:11 | [20261202T161153Z](EleutherAI--pythia-70m-L4-N1739-positive-20261202T161153Z), revises [20261202T143424Z](EleutherAI--pythia-70m-L4-N1739-positive-20261202T143424Z) | review | REJECTED (self-reviewed) | 0.50 | 0.10 | A broad, always-on-ish retrospective 'word-closing fragment' pole: it peaks on the... |
 | 2026-12-02 14:34 | [20261202T143424Z](EleutherAI--pythia-70m-L4-N1739-positive-20261202T143424Z) | review | REJECTED (self-reviewed) | 0.50 | 0.10 | A broad, active-most-of-the-time detector of multi-piece words: this pole fires... |
 

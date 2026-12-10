@@ -4,13 +4,14 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **7143** · units: **4251** · NEEDS_REVISION: 3575 · REJECTED: 1630 · VERIFIED: 1938
+Experiments: **7161** · units: **4255** · NEEDS_REVISION: 3586 · REJECTED: 1632 · VERIFIED: 1943
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
 
 | Date | Unit | Outcome | Active share | Page |
 | --- | --- | --- | --- | --- |
+| 2026-12-10 13:26 | EleutherAI/pythia-70m L0/N326− | default-on | 56% | [20261210T132608Z](Stop-EleutherAI--pythia-70m-L0-N326-negative-20261210T132608Z) |
 | 2026-12-10 09:11 | EleutherAI/pythia-70m L2/N1436− | default-on | 63% | [20261210T091128Z](Stop-EleutherAI--pythia-70m-L2-N1436-negative-20261210T091128Z) |
 | 2026-12-10 07:30 | EleutherAI/pythia-70m L0/N1653− | default-on | 61% | [20261210T073056Z](Stop-EleutherAI--pythia-70m-L0-N1653-negative-20261210T073056Z) |
 | 2026-12-10 07:17 | EleutherAI/pythia-70m L0/N590− | default-on | 73% | [20261210T071700Z](Stop-EleutherAI--pythia-70m-L0-N590-negative-20261210T071700Z) |
@@ -161,12 +162,30 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-10](EleutherAI--pythia-70m-L5-N1287-negative-20261210T134334Z) | [EleutherAI/pythia-70m L5/N1287−](EleutherAI--pythia-70m-L5-N1287-negative) | review | VERIFIED | 0.99 | Broad retrospective 'open continuation' pole: it fires (0.5–1.0) at almost any position where... |
+| [2026-12-10](EleutherAI--pythia-70m-L4-N1226-positive-20261210T134300Z) | [EleutherAI/pythia-70m L4/N1226+](EleutherAI--pythia-70m-L4-N1226-positive) | review | NEEDS_REVISION | 0.68 | N1226+ is a broad specific-information dial: it is weakly active on content-bearing English and... |
+| [2026-12-10](Qwen--Qwen2.5-0.5B-L14-S672f367e3b7e-20261210T134014Z) | [Qwen/Qwen2.5-0.5B L14/S672f367e3b7e](Qwen--Qwen2.5-0.5B-L14-S672f367e3b7e) | review | VERIFIED | 0.74 | Retrospective, with a graded two-regime boundary. In short prompts the direction fires only on a... |
+| [2026-12-10](EleutherAI--pythia-70m-L5-N1690-positive-20261210T133949Z) | [EleutherAI/pythia-70m L5/N1690+](EleutherAI--pythia-70m-L5-N1690-positive) | review | NEEDS_REVISION | 0.72 | Broad, graded retrospective detector of an explicit amount, portion or degree in English prose:... |
+| [2026-12-10](EleutherAI--pythia-70m-L1-N1342-positive-20261210T133654Z) | [EleutherAI/pythia-70m L1/N1342+](EleutherAI--pythia-70m-L1-N1342-positive) | review | VERIFIED | 0.91 | Retrospective word-piece/token-shape detector with a broad weak band: it fires strongly... |
+| [2026-12-10](EleutherAI--pythia-70m-L0-N178-positive-20261210T133553Z) | [EleutherAI/pythia-70m L0/N178+](EleutherAI--pythia-70m-L0-N178-positive) | review | NEEDS_REVISION | 0.93 | Retrospective, context-free layer-0 surface-piece detector: 100% of attribution and variance is... |
+| [2026-12-10](EleutherAI--pythia-70m-L4-N1739-positive-20261210T133039Z) | [EleutherAI/pythia-70m L4/N1739+](EleutherAI--pythia-70m-L4-N1739-positive) | reevaluation | REJECTED (self-reviewed) | 0.50 | A broad, always-on-ish retrospective 'word-closing fragment' pole: it peaks on the final subword... |
+| [2026-12-10](EleutherAI--pythia-70m-L5-N1091-positive-20261210T132930Z) | [EleutherAI/pythia-70m L5/N1091+](EleutherAI--pythia-70m-L5-N1091-positive) | review | VERIFIED | 0.82 | General rule: this broad pole fires retrospectively on a token that binds or opens a dependent... |
+| [2026-12-10](EleutherAI--pythia-70m-L5-N1287-negative-20261210T132805Z) | [EleutherAI/pythia-70m L5/N1287−](EleutherAI--pythia-70m-L5-N1287-negative) | review | NEEDS_REVISION | 0.78 | Broad retrospective 'natural-text/formatting' pole: it is weakly active on ordinary prose... |
+| [2026-12-10](EleutherAI--pythia-70m-L1-N2029-positive-20261210T132623Z) | [EleutherAI/pythia-70m L1/N2029+](EleutherAI--pythia-70m-L1-N2029-positive) | review | VERIFIED | 0.90 | General rule: the peak is the token that closes a local left-bond to its immediately preceding... |
+| [2026-12-10](EleutherAI--pythia-70m-L3-N290-positive-20261210T132432Z) | [EleutherAI/pythia-70m L3/N290+](EleutherAI--pythia-70m-L3-N290-positive) | review | NEEDS_REVISION | 0.65 | Broad retrospective low-predictability / open-slot dial: it fires on the current token when the... |
+| [2026-12-10](EleutherAI--pythia-70m-L4-N1226-positive-20261210T132238Z) | [EleutherAI/pythia-70m L4/N1226+](EleutherAI--pythia-70m-L4-N1226-positive) | review | NEEDS_REVISION | 0.76 | N1226+ is a broad detector of content that is quantified, specified or particular rather than... |
+| [2026-12-10](EleutherAI--pythia-70m-L0-N178-positive-20261210T132221Z) | [EleutherAI/pythia-70m L0/N178+](EleutherAI--pythia-70m-L0-N178-positive) | review | NEEDS_REVISION | 0.85 | Layer-0 surface-piece unit: all attribution is on the current BPE token (0% earlier), so it is... |
+| [2026-12-10](EleutherAI--pythia-70m-L5-N1690-positive-20261210T132102Z) | [EleutherAI/pythia-70m L5/N1690+](EleutherAI--pythia-70m-L5-N1690-positive) | review | REJECTED | 0.57 | Broad, graded retrospective detector of an explicit extent/part/degree specification: strongest... |
+| [2026-12-10](EleutherAI--pythia-70m-L1-N1342-positive-20261210T131236Z) | [EleutherAI/pythia-70m L1/N1342+](EleutherAI--pythia-70m-L1-N1342-positive) | review | NEEDS_REVISION | 0.71 | Retrospective rare-token/word-piece pole: the current token drives it when it is a low-frequency... |
+| [2026-12-10](EleutherAI--pythia-70m-L1-N2029-positive-20261210T130459Z) | [EleutherAI/pythia-70m L1/N2029+](EleutherAI--pythia-70m-L1-N2029-positive) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.70 | This pole fires when the current token completes a locally predictable two-part unit begun by... |
 | [2026-12-10](EleutherAI--pythia-70m-L2-N1082-positive-20261210T130201Z) | [EleutherAI/pythia-70m L2/N1082+](EleutherAI--pythia-70m-L2-N1082-positive) | review | VERIFIED | 0.90 | Retrospective detector for the concrete, inhabited human-life scene of ordinary narrative: it... |
 | [2026-12-10](EleutherAI--pythia-70m-L0-N178-positive-20261210T125836Z) | [EleutherAI/pythia-70m L0/N178+](EleutherAI--pythia-70m-L0-N178-positive) | review | VERIFIED | 0.93 | General rule: this is a context-free layer-0 BPE-piece detector — 100% of its input attribution... |
+| [2026-12-10](EleutherAI--pythia-70m-L3-N290-positive-20261210T125814Z) | [EleutherAI/pythia-70m L3/N290+](EleutherAI--pythia-70m-L3-N290-positive) | review | NEEDS_REVISION | 0.75 | Broad retrospective low-predictability / rare-token dial: it fires on the token whose identity... |
 | [2026-12-10](EleutherAI--pythia-70m-L1-N612-positive-20261210T125341Z) | [EleutherAI/pythia-70m L1/N612+](EleutherAI--pythia-70m-L1-N612-positive) | review | NEEDS_REVISION | 0.84 | Retrospective, broad token-level detector. It fires hardest (0.3–0.9 of max) on a... |
 | [2026-12-10](EleutherAI--pythia-70m-L1-N1342-positive-20261210T124859Z) | [EleutherAI/pythia-70m L1/N1342+](EleutherAI--pythia-70m-L1-N1342-positive) | review | NEEDS_REVISION | 0.70 | Retrospective non-final word-piece detector: it fires when the current token is a subword piece... |
 | [2026-12-10](EleutherAI--pythia-70m-L2-N1082-positive-20261210T124801Z) | [EleutherAI/pythia-70m L2/N1082+](EleutherAI--pythia-70m-L2-N1082-positive) | review | NEEDS_REVISION | 0.75 | Retrospective detector for household/family narrative: it fires hardest (0.33-0.8) on a lexical... |
 | [2026-12-10](EleutherAI--pythia-70m-L1-N1469-positive-20261210T124750Z) | [EleutherAI/pythia-70m L1/N1469+](EleutherAI--pythia-70m-L1-N1469-positive) | review | NEEDS_REVISION | 0.79 | Retrospective local-unit completion detector: it peaks on the token that closes a unit opened by... |
+| [2026-12-10](EleutherAI--pythia-70m-L3-N290-positive-20261210T124345Z) | [EleutherAI/pythia-70m L3/N290+](EleutherAI--pythia-70m-L3-N290-positive) | review | NEEDS_REVISION | 0.80 | A broad lexical-variety dial rather than a word or language detector: it fires on the token that... |
 | [2026-12-10](EleutherAI--pythia-70m-L0-N178-positive-20261210T124230Z) | [EleutherAI/pythia-70m L0/N178+](EleutherAI--pythia-70m-L0-N178-positive) | review | NEEDS_REVISION | 0.85 | Broad, context-free layer-0 piece detector for formal/administrative action and penalty lexemes:... |
 | [2026-12-10](EleutherAI--pythia-70m-L2-N1082-positive-20261210T123633Z) | [EleutherAI/pythia-70m L2/N1082+](EleutherAI--pythia-70m-L2-N1082-positive) | review | NEEDS_REVISION | 0.73 | General rule: this pole is a retrospective detector for definite, individually-anchored... |
 | [2026-12-10](EleutherAI--pythia-70m-L3-N1445-positive-20261210T123622Z) | [EleutherAI/pythia-70m L3/N1445+](EleutherAI--pythia-70m-L3-N1445-positive) | review | NEEDS_REVISION | 0.89 | This pole fires on low-frequency word pieces that the tokenizer split out of a rare or foreign... |
