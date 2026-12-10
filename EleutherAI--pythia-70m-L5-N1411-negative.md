@@ -4,13 +4,14 @@
 
 **Latest status:** NEEDS_REVISION (2026-12-10)
 
-> Broad retrospective continuation dial rather than a topic detector: once a text has more than one token, the pole reads active at the max over its later positions, peaking (0.5-1.0 of max) on whichever token is a real content or segment token — a space-prefixed word or number (' cat', ' world', ' the', ' a', ' to', ' 1998'), a word-final or mid-string fragment ('berry', 'irds', 'df', 'ETS', ' qui', ' no'), or a delimiter (',' ';' '?' '
-' '#' '<' '://' ')') — in any language, script, topic or part of speech, so ordinary prose, lists, tables, code and math all fire near max. It stays at zero on texts whose only token is a single unsplit word, number or symbol at position 0 ('Hello', 'cat', '42', 'unbrea', 'ssssssssss'), and on the function-word-only bigram 'is it'; a lone '?' at position 0 is the one weak case at 0.35.
+> Broad retrospective multi-token continuation / segment-junction dial rather than a topic, POS or lookahead detector: it is active-weak on ordinary running prose function words and code identifiers at a token boundary (' And' 0.39, ' by' 0.40, ' the' 0.39, 'os' 0.40, '# if' 0.39 of max) and peaks on a later token of any text that has at least three word/punctuation tokens—separator or content, in any language, script, topic or format, so comma- and newline-separated lists, prose, code, URLs, numbers and Lorem ipsum all reach the line. It stays at the floor on isolated single tokens (one unbroken word/number/string) and on most two-token fragments, with the measured exception of the question fragment 'is it' (active), while 'red blue', 'to be', 'bon jour' and 'fn main' remain at the floor; this corrects the earlier list-exception and lookahead readings, which wrongly made lists quiet and the lens's whitespace-promoting output a lookahead.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 09:41 | [20261210T094154Z](EleutherAI--pythia-70m-L5-N1411-negative-20261210T094154Z), revises [20261210T065458Z](EleutherAI--pythia-70m-L5-N1411-negative-20261210T065458Z) | review | NEEDS_REVISION | 0.81 | 0.11 | Broad retrospective multi-token continuation / segment-junction dial rather than a... |
+| 2026-12-10 09:18 | [20261210T091836Z](EleutherAI--pythia-70m-L5-N1411-negative-20261210T091836Z), revises [20261210T065458Z](EleutherAI--pythia-70m-L5-N1411-negative-20261210T065458Z) | review | VERIFIED | 0.80 | 0.11 | This is a broad retrospective continuation/span-start dial: weakly active at ordinary... |
 | 2026-12-10 06:54 | [20261210T065458Z](EleutherAI--pythia-70m-L5-N1411-negative-20261210T065458Z), revises [20261210T063355Z](EleutherAI--pythia-70m-L5-N1411-negative-20261210T063355Z) | review | NEEDS_REVISION | 0.71 | 0.11 | Broad retrospective continuation dial rather than a topic detector: once a text has... |
 | 2026-12-10 06:33 | [20261210T063355Z](EleutherAI--pythia-70m-L5-N1411-negative-20261210T063355Z) | review | REJECTED | 0.50 | 0.11 | Lookahead whitespace/boundary dial: at a word- or morpheme-final token where the... |
 

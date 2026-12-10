@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-09)
+**Latest status:** NEEDS_REVISION (2026-12-10)
 
-> Broad, retrospective lexical unit with a graded scale. It is strongest (about 0.45-1.0 of max) on a time-unit noun that closes a frequency or evaluative phrase ('every day/morning/hour', 'each day', 'a week', 'a wonderful/lovely day'), on 'known' in 'is known for/as', on 'ob' in geobiology and similar word-middle fragments, and on some place names (Kyoto). The weak band (about 0.25-0.45 of max) is wide. It holds time words in almost any role, including 'The year 1848', 'daycare', 'week-long', an hour mentioned mid-sentence, and code variables such as 'day' and 'year = 2021'. It also holds 'known to', mid-word pieces of long technical or foreign words (electroencephalography, biogeochemistry 'lands'), many tokens in Spanish and Greek running text, and scattered phrase-final or function tokens in plain prose ('the', 'of', 'revealed', 'long'). Inactive cases: 'called', perfect-tense 'had known', 'well-known', 'The week before ...' with the time word as a subject, and short concrete everyday prose with no time word or long word.
+> Broad retrospective frequency/typicality dial: it peaks on the locally most common, contextually ordinary token—usually a time/frequency noun in an everyday phrase ('every/each/once/a/long day, week, night, morning, year, month, afternoon, summer'), the fixed participial 'known' in 'is known as/for', or a high-frequency subword piece inside a longer word in English, foreign or technical text ('ob' in geobiology/tracheobronchoscopy, 'τα' in Greek, 'un' in Swahili, 'N' in GaN, 'C' in °C, 'ce' in Spanish establece, 'rico' in Portuguese teórico, 'ολ' in Greek μεθοδολογία). It is a graded dial, not topic- or concreteness-bound: it is weak in ordinary running prose when such a common token sits in a frame ('day and', '100 days', 'soots', 'supercomputers') and strong in dense concrete/instructional spans or foreign/technical words where that piece is the local peak; it falls just below the line on ordinary words that are not the local common element (set, seven, the), on abstract English derivational tokens (period in periodicity), and on abstract nominal/budget lists whose tokens are not the local common piece.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 07:30 | [20261210T073010Z](EleutherAI--pythia-70m-L2-N1909-positive-20261210T073010Z), revises [20261209T174852Z](EleutherAI--pythia-70m-L2-N1909-positive-20261209T174852Z) | review | NEEDS_REVISION | 0.62 | 0.11 | Broad retrospective frequency/typicality dial: it peaks on the locally most common,... |
 | 2026-12-09 17:48 | [20261209T174852Z](EleutherAI--pythia-70m-L2-N1909-positive-20261209T174852Z), revises [20261209T050403Z](EleutherAI--pythia-70m-L2-N1909-positive-20261209T050403Z) | review | NEEDS_REVISION | 0.62 | 0.11 | Broad, retrospective lexical unit with a graded scale. It is strongest (about 0.45-1.0... |
 | 2026-12-09 05:04 | [20261209T050403Z](EleutherAI--pythia-70m-L2-N1909-positive-20261209T050403Z) | review | NEEDS_REVISION | 0.85 | 0.11 | This is a broad retrospective common-token/plainness pole: it fires on the current... |
 

@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-30)
+**Latest status:** NEEDS_REVISION (2026-12-10)
 
 > This negative pole is the GELU dip of a 'content word' neuron: it saturates (~0.17) on high-frequency grammatical glue tokens - determiners (the, a), coordinators (and, or, plus), core prepositions (of, on, in, to, than), auxiliaries/copulas and intensifiers (was, will, very), commas and sentence-final periods after a running clause - and on mid-word fragments in non-Latin scripts, while it is silent (pre-activation positive) on content words: nouns, proper names, colour/fruit adjectives, -ing verbs, numbers and code identifiers. A text is predicted inactive only if it consists purely of content words with no function word or comma (e.g. a bare list of city names, fruits or numbers-and-identifiers code), and active as soon as one such glue token appears.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 09:18 | [20261210T091815Z](EleutherAI--pythia-70m-L4-N1632-negative-20261210T091815Z) | reevaluation | NEEDS_REVISION | 0.65 | 0.11 | This negative pole is the GELU dip of a 'content word' neuron: it saturates (~0.17) on... |
 | 2026-11-30 09:20 | [20261130T092056Z](EleutherAI--pythia-70m-L4-N1632-negative-20261130T092056Z) | review | NEEDS_REVISION | 0.65 | 0.10 | This negative pole is the GELU dip of a 'content word' neuron: it saturates (~0.17) on... |
 | 2026-11-24 14:46 | [20261124T144610Z](EleutherAI--pythia-70m-L4-N1632-negative-20261124T144610Z) | review | REJECTED (self-reviewed) | 0.50 | 0.10 | This pole fires on discourse-linking function tokens that integrate a long preceding... |
 

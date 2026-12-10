@@ -2,14 +2,16 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-09)
+**Latest status:** NEEDS_REVISION (2026-12-10)
 
-> Broad, roughly retrospective detector for an unexpected word-onset: the pole fires on whichever token starts a new word — after a space, or capitalised at the start of a sentence or text — and its strength scales with how surprising that onset's surface form is in its frame, peaking hardest (0.7-1.1 of max) on the genitive ' whose'/'whose'/'Whose' directly after a nominal, on non-Latin-script letters ('ет','ЕТ','т','Т','ю','а','ές','これ','的'), on accented 'é', on long uninterrupted digit/hex runs ('0000000'), and on odd word-internal pieces ('arian','orem','gin','unn',' watching',"'s",'x'); it is only weakly active (0.25-0.69) on ordinary English, at any case or clause-initial position of the closed-class openers 'The','the','She','We','we','They','Whose','Whose','Wh','WH','wh','After' and on isolated content-word onsets after a space (' degrees',' variable',' values',' garden',' nobody',' wait',' went'), and it stays below the line when the loudest token is a lowercase mid-clause function word ('he','she','the' at 0.12-0.19), when a stray capitalised 'Wait' opens a text (0.09), and on Latin-script foreign prose with plain lowercase function words ('Le' 0.14, 'Der' 0.00).
+> Broad, retrospective detector of definite/possessive determiners and nominal openers: it is strongly active on 'whose' anywhere in a clause (strongest after a nominal, but also weak-to-moderate after a verb or pronoun: 0.40-0.92 of max) and on long uninterrupted hex/digit runs in code. It is weakly active on sentence-initial definite 'The'/'the' and title-style bare nominal or code-identifier openers ('The file', 'The model 220', 'block the salmon', 'Engine 800', 'result = ...'), on possessive 's only inside a definite NP ('the dog's collar'), and on code arrows or a few foreign word pieces/accented letters ('=>', 'uis', 'Se' in Seit, 'é'); it stays below the line on clause-initial subordinators/pronouns ('When the rain stopped', 'He never learned'), proper-name possessives ('Marie's book'), short digit runs without a nominal opener, German/French function words ('der', 'dass', 'huit'), and code comments/keywords ('# TODO', 'def compute_total').
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 08:26 | [20261210T082618Z](EleutherAI--pythia-70m-L1-N1168-positive-20261210T082618Z), revises [20261209T214411Z](EleutherAI--pythia-70m-L1-N1168-positive-20261209T214411Z) | review | NEEDS_REVISION | 0.70 | 0.11 | Broad, retrospective detector of definite/possessive determiners and nominal openers:... |
+| 2026-12-10 07:56 | [20261210T075621Z](EleutherAI--pythia-70m-L1-N1168-positive-20261210T075621Z), revises [20261209T214411Z](EleutherAI--pythia-70m-L1-N1168-positive-20261209T214411Z) | review | NEEDS_REVISION | 0.75 | 0.11 | Broad, retrospective 'open-slot / low-predictability' dial rather than a semantic... |
 | 2026-12-09 21:44 | [20261209T214411Z](EleutherAI--pythia-70m-L1-N1168-positive-20261209T214411Z), revises [20261209T210522Z](EleutherAI--pythia-70m-L1-N1168-positive-20261209T210522Z) | review | NEEDS_REVISION | 0.94 | 0.11 | Broad, roughly retrospective detector for an unexpected word-onset: the pole fires on... |
 | 2026-12-09 21:05 | [20261209T210522Z](EleutherAI--pythia-70m-L1-N1168-positive-20261209T210522Z) | review | NEEDS_REVISION | 0.65 | 0.11 | Broad, retrospective possessive/genitive-and-unfixed-word-boundary pole: it is weakly... |
 

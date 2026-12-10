@@ -2,14 +2,16 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-08)
+**Latest status:** NEEDS_REVISION (2026-12-10)
 
-> Retrospective numeral-quantity unit: this pole's bulk activity follows a token that is the leading part of a written numeric quantity or a written multi-part word — a numeral/multi-digit number token ('1.2', '150.', ' 438', ' 3'), the hyphen or underscore that glues a compound ('one-', 'zero-', 'hash_', 'full_'), or the head word of a number-plus-unit phrase (' mi', ' m'). Its lens output promotes runs of whitespace and newlines and suppresses nominalising/abstract nouns (concepts, features, differences), consistent with it marking 'a written figure or glued piece is in progress; the rest of the sentence is a label, heading or list', not with preparing one particular next token. The trigger is retrospective (ablation KL is small and the measured mechanism is retrospective).
+> Broad, retrospective English attributive-specification unit: it integrates a long context and fires when the current token is part of a phrase that specifies a property, part, material, measurement, date, field or topic of a referent—predicate or manner adjectives/adverbs, numeral+unit measurements, material 'with/from' phrases, negative quantifiers over absent things, coordinated evaluations, attribute/document/form lists, notation-like enumerations, and dense code/LaTeX spans—with a person subject still firing on a formal predicate complement or lexical state adjective ('felt invalid', 'thought it beneath him') but not on person-name lists or ordinary narrative. It is weak on ordinary English prose with a single such modifier, and inactive on bare event/vote tallies, procedural recipes whose quantities are not framed as a described entity's properties, temporal/progressive states, and non-English text; numerals and concrete detail are neither necessary nor sufficient, so this is not the rejected numeral-quantity or generic-specificity reading.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 08:10 | [20261210T081007Z](EleutherAI--pythia-70m-L4-N1837-positive-20261210T081007Z), revises [20261208T213416Z](EleutherAI--pythia-70m-L4-N1837-positive-20261208T213416Z) | review | NEEDS_REVISION | 0.69 | 0.11 | Broad, retrospective English attributive-specification unit: it integrates a long... |
+| 2026-12-10 07:34 | [20261210T073447Z](EleutherAI--pythia-70m-L4-N1837-positive-20261210T073447Z), revises [20261208T213416Z](EleutherAI--pythia-70m-L4-N1837-positive-20261208T213416Z) | review | REJECTED | 0.50 | 0.11 | Broad, retrospective, predominantly English passage-level specificity/attachment... |
 | 2026-12-08 21:34 | [20261208T213416Z](EleutherAI--pythia-70m-L4-N1837-positive-20261208T213416Z) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.70 | 0.11 | Retrospective numeral-quantity unit: this pole's bulk activity follows a token that is... |
 | 2026-12-02 16:22 | [20261202T162255Z](EleutherAI--pythia-70m-L4-N1837-positive-20261202T162255Z) | review | NEEDS_REVISION (self-reviewed) | 0.70 | 0.10 | Retrospective numeral-quantity unit: this pole's bulk activity follows a token that is... |
 
