@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **7024** · units: **4228** · NEEDS_REVISION: 3495 · REJECTED: 1621 · VERIFIED: 1908
+Experiments: **7025** · units: **4228** · NEEDS_REVISION: 3496 · REJECTED: 1621 · VERIFIED: 1908
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -315,6 +315,7 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 | [2026-12-10](EleutherAI--pythia-70m-L4-N775-positive-20261210T002441Z) | [EleutherAI/pythia-70m L4/N775+](EleutherAI--pythia-70m-L4-N775-positive) | review | VERIFIED | 0.85 | This is a broad subword/token-boundary pole: it is weak (0.25–0.4) on clause-final... |
 | [2026-12-10](EleutherAI--pythia-70m-L0-N36-positive-20261210T002418Z) | [EleutherAI/pythia-70m L0/N36+](EleutherAI--pythia-70m-L0-N36-positive) | review | NEEDS_REVISION | 0.85 | Retrospective lexical detector for a word that names a relative scalar position, amount,... |
 | [2026-12-10](EleutherAI--pythia-70m-L1-N193-positive-20261210T001202Z) | [EleutherAI/pythia-70m L1/N193+](EleutherAI--pythia-70m-L1-N193-positive) | review | REJECTED | 0.59 | General rule: in formal/expository or institutional prose this pole marks the final token of a... |
+| [2026-12-10](EleutherAI--pythia-70m-L0-N314-positive-20261210T001013Z) | [EleutherAI/pythia-70m L0/N314+](EleutherAI--pythia-70m-L0-N314-positive) | review | NEEDS_REVISION | 0.93 | Retrospective, context-free layer-0 token-identity band-pass detector: 100% of its drive is on... |
 | [2026-12-10](EleutherAI--pythia-70m-L0-N1456-positive-20261210T000952Z) | [EleutherAI/pythia-70m L0/N1456+](EleutherAI--pythia-70m-L0-N1456-positive) | review | VERIFIED | 0.85 | A broad, context-free detector of the current token's unfamiliarity: the line is crossed by... |
 | [2026-12-10](openai-community--gpt2-L4-H8-20261210T000918Z) | [openai-community/gpt2 L4/H8](openai-community--gpt2-L4-H8) | review | VERIFIED (self-reviewed) | 1.00 | The head is a broad dialogue-scene head. It is strongly active on the token that completes a... |
 | [2026-12-10](EleutherAI--pythia-70m-L4-N865-positive-20261210T000349Z) | [EleutherAI/pythia-70m L4/N865+](EleutherAI--pythia-70m-L4-N865-positive) | review | NEEDS_REVISION | 0.71 | Broad retrospective low-redundancy completion/focus detector: it peaks on the token that... |
