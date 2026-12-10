@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-11-17)
+**Latest status:** REJECTED (2026-12-10)
 
 > This pole retrospectively detects clinical/medical discourse: passages about patient care, disease, diagnosis, or treatment. It fires most strongly on the word clinical itself when read and stays elevated on the following function words, and fires more weakly but reliably on disease/diagnosis/treatment passages without that word; statistical reporting and matched non-medical prose stay near inactive.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 11:22 | [20261210T112218Z](Qwen--Qwen2.5-1.5B-L22-N7455-negative-20261210T112218Z) | reevaluation | REJECTED (self-reviewed) | 0.53 | 0.11 | This pole retrospectively detects clinical/medical discourse: passages about patient... |
 | 2026-11-17 10:11 | [20261117T101152Z](Qwen--Qwen2.5-1.5B-L22-N7455-negative-20261117T101152Z) | reevaluation | REJECTED (self-reviewed) | 0.53 | 0.9 | This pole retrospectively detects clinical/medical discourse: passages about patient... |
 | 2026-11-08 19:32 | [20261108T193221Z](Qwen--Qwen2.5-1.5B-L22-N7455-negative-20261108T193221Z) | review | REJECTED (self-reviewed) | 0.53 | 0.8 | This pole retrospectively detects clinical/medical discourse: passages about patient... |
 

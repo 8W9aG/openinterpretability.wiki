@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-11-21)
+**Latest status:** VERIFIED (2026-12-10)
 
-> Delimited-span head: a token is predicted active while it sits inside a span opened by a delimiter the head reads back to — a quotation mark (" ' “ ‘ « „, including the bracket-quote compound token that opens a code string), a markdown _ or * emphasis marker, or an opening ( or [ — attending to that opening delimiter with weight 0.3-0.95 (the innermost opener when spans nest) and writing at a nearly depth-independent strength set mostly by which delimiter it reads (about 1.9-2.4 for a double-quoted span, 2.2-3.4 for _ or [, up to 4.9 in the scan). Predicted inactive: prose with no open delimiter before the token (20 of 20 varied sentences peaked at 0.49 against the 1.23 line), apostrophes in contractions and possessives, commas, colons and dashes, the opener itself, the closing mark and most text after it (a token or two just after a close can sit near the line, and after ] up to 1.7), and a quotation mark at the very first position of the prompt.
+> Retrospective delimiter-span head: it fires on the first one to three content tokens that sit inside a span just opened by a space-separated opening delimiter — a quotation mark of any script (" ' “ ‘ « „ 「 „), a markdown _ or * emphasis marker standing as its own token, or an opening ( [ { ` < — attending back to that opener (weight ~0.85-0.98 in the top examples) and writing at a strength set mostly by which opener it read (parenthesis / round bracket ~1.7, double quote ~2.2, guillemet or ‘ ’ ~3, square bracket, brace, backtick and angle bracket ~2.5-3.3 of the 4.9 max, weakening within a few tokens, with the closing mark quiet). It is quiet on prose with no such opener, on apostrophes in contractions, possessives and decades ('90s), on arithmetic * and on underscores glued inside identifiers or LaTeX (user_id, x_1, $x^2$, --dry_run, login_bug), on dashes, commas, colons, semicolons, bare URLs, and on non-Latin scripts that carry no delimiter — plus the surprising exception that an opener which is the very first token of the text ("Stop…, **Warning**) does not fire, because the head needs preceding text to read it from.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 12:13 | [20261210T121341Z](EleutherAI--pythia-70m-L3-H2-20261210T121341Z) | review | VERIFIED | 0.97 | 0.11 | Retrospective delimiter-span head: it fires on the first one to three content tokens... |
 | 2026-11-21 16:09 | [20261121T160919Z](EleutherAI--pythia-70m-L3-H2-20261121T160919Z) | review | VERIFIED (self-reviewed) | 0.97 | 0.10 | Delimited-span head: a token is predicted active while it sits inside a span opened by... |
 | 2026-11-18 02:43 | [20261118T024317Z](EleutherAI--pythia-70m-L3-H2-20261118T024317Z) | review | VERIFIED | 1.00 | 0.10 | Delimited-span head: it is active on the content tokens inside a span opened by a... |
 
