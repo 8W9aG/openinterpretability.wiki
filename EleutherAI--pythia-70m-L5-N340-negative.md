@@ -2,14 +2,16 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-10)
+**Latest status:** VERIFIED (2026-12-10)
 
-> Broad retrospective unit (active on ~40% of tokens): weakly active on ordinary running English, it becomes strong on tokens in text that is lexically or typographically marked — any non-English script, code identifiers/markup/URLs with a scheme, lists/headings/queries or other non-sentence formatting, and English prose containing clustered low-frequency, domain-specific, or compound/subword-split content words (harbour, tide, crews, dull, dry, canal, pre-processing, fallback, reset_index, half-finished). It stays quiet on short plain English sentences made only of high-frequency generic nouns/verbs (teacher/class/test, cup/table/room, plan/rule, farmer/cows/gate), on abstract institutional boilerplate (committee/schedule/provisional), on medical terms or contents words when they are embedded in a plain prose sentence rather than a list, on a bare domain without a scheme, and on a short markdown note appended to a plain sentence; its promoted direction is whitespace/padding, so it marks points where the model is about to break the line or stall rather than name a content word.
+> Broad, retrospective 'specific/marked content' unit: it is active-weak on ordinary prose that contains at least one concrete, specific, or marked token—a concrete object/action/colour, a name, a number, a symbol or layout mark (underscore, tab, bullet, brace, citation parenthesis, URL), a code identifier, or non-Latin script—and it peaks on that least-generic token. It stays below the line when the whole span is plain, generic, or degenerate: closed-class tautologies and repeated function words, purely abstract template sentences (set/rules/form/committee/plan), static clinical diagnostic summaries made only of Latinate terms, and long agglutinated German nominal compounds.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 16:17 | [20261210T161745Z](EleutherAI--pythia-70m-L5-N340-negative-20261210T161745Z), revises [20261210T155025Z](EleutherAI--pythia-70m-L5-N340-negative-20261210T155025Z) | review | VERIFIED | 0.91 | 0.11 | Broad, retrospective 'specific/marked content' unit: it is active-weak on ordinary... |
+| 2026-12-10 15:50 | [20261210T155025Z](EleutherAI--pythia-70m-L5-N340-negative-20261210T155025Z) | review | NEEDS_REVISION | 0.62 | 0.11 | Broad, retrospective unit: it is active-weak across ordinary running text (about 40%... |
 | 2026-12-10 14:56 | [20261210T145640Z](EleutherAI--pythia-70m-L5-N340-negative-20261210T145640Z), revises [20261210T142804Z](EleutherAI--pythia-70m-L5-N340-negative-20261210T142804Z) | review | NEEDS_REVISION | 0.71 | 0.11 | Broad retrospective unit (active on ~40% of tokens): weakly active on ordinary running... |
 | 2026-12-10 14:28 | [20261210T142804Z](EleutherAI--pythia-70m-L5-N340-negative-20261210T142804Z), revises [20261210T140958Z](EleutherAI--pythia-70m-L5-N340-negative-20261210T140958Z) | review | NEEDS_REVISION | 0.66 | 0.11 | Broad retrospective open-choice/formatting unit: it is weak-to-moderate on almost any... |
 | 2026-12-10 14:09 | [20261210T140958Z](EleutherAI--pythia-70m-L5-N340-negative-20261210T140958Z) | review | REJECTED | 0.59 | 0.11 | Broad retrospective boundary/salience unit: it is weakly active on ordinary... |
