@@ -2,14 +2,16 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-09)
+**Latest status:** VERIFIED (2026-12-10)
 
-> This pole fires on the word that completes a state, result or configuration predicate set up earlier in the sentence — the predicative adjective or participle after 'become/to be/are/urge ...' ('stuck', 'moving', 'grouped', 'thermal', 'inline', 'against') and the analogous completed value in code (' 0', '+', ')', 'size', 's' closing a form). The trigger is the landing of the predicate's result, not the following token: the Jacobian lens is incoherent with the logit lens, it suppresses only runs of indentation whitespace, and ablation shows a purely retrospective effect.
+> Retrospective span detector for dense physical, technical or numerical description: the pole accumulates over a clause or code line that states concrete mechanical, configurational or measured conditions — state/property words (stiff, rigid, tight, level, flush, high, wet, soft, smooth, non-negative), motion and geometry predicates (rotate, moving, drives, rolled, fell, runs, into, around) and literal values or operators in expressions and markup (0, +, =, <, 0x12, margin: 0 auto) — and it usually peaks on the linking function word or punctuation inside that span, or on a figurative use of the same physical words ('the economy keeps moving', 'traction on the wet lanes'). Its specificity is graded: a single-clause physical sentence (the beam is stiff, the joint is tight, and the surface is level; the pressure in the tank stays high and the gauge reads zero; the pointer moves to the next node) lands only in the weak band just under the line (0.19–0.24 of max), while it stays plainly quiet on evaluative or epistemic adjectives about a proposition or a person (weak, vague, generous, thin, sad, kind, restrictive, impractical), on social and narrative verbs and dialogue (walked, told, laughed, discussed, debate about an agenda), on bare noun or number lists, on value-free code and on German and French prose.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 03:30 | [20261210T033040Z](EleutherAI--pythia-70m-L4-N424-positive-20261210T033040Z), revises [20261209T085249Z](EleutherAI--pythia-70m-L4-N424-positive-20261209T085249Z) | review | VERIFIED | 0.95 | 0.11 | Retrospective span detector for dense physical, technical or numerical description:... |
+| 2026-12-10 03:04 | [20261210T030426Z](EleutherAI--pythia-70m-L4-N424-positive-20261210T030426Z), revises [20261209T085249Z](EleutherAI--pythia-70m-L4-N424-positive-20261209T085249Z) | review | NEEDS_REVISION | 0.80 | 0.11 | General rule: this pole fires on the token that fixes a concrete thing's spatial,... |
 | 2026-12-09 08:52 | [20261209T085249Z](EleutherAI--pythia-70m-L4-N424-positive-20261209T085249Z) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.61 | 0.11 | This pole fires on the word that completes a state, result or configuration predicate... |
 | 2026-12-02 14:48 | [20261202T144858Z](EleutherAI--pythia-70m-L4-N424-positive-20261202T144858Z) | review | NEEDS_REVISION (self-reviewed) | 0.61 | 0.10 | This pole fires on the word that completes a state, result or configuration predicate... |
 

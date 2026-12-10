@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-12-09)
+**Latest status:** NEEDS_REVISION (2026-12-10)
 
-> This is a broad, graded lexical-item onset detector: it peaks at the first token of a new word, symbol run, list entry, or clause/phrase opening when that item is not a strongly predicted local continuation, with strength rising for rare, technical, foreign, label/format, and boundary-marking items and falling for stock collocations and expected function words. Ordinary word onsets in running prose and many foreign-language tokens sit in the weak band (0.25–0.4), while word-internal continuations, pure punctuation/braces with no item, and short formulaic or strongly collocated lists sit below the line; the Jacobian direction promotes whitespace/newline runs and suppresses word-internal suffixes, so the unit marks the opening of a discrete item rather than a topic.
+> This is a broad, graded lexical-onset / information dial at word and subword boundaries: it is weak-to-moderate (0.25-0.6) on ordinary English content-word onsets that open or head a phrase after a determiner, preposition, auxiliary, conjunction, or punctuation boundary (the weekend, some notes, the table, spoke again, the traffic, on Friday, to dinner, the front, drink plenty, row your boat, confirm that, checksum had), and strong (0.6-1.0) on rare, technical, clinical, quantitative, format/code, or non-Latin tokens at such boundaries (pleural, differentiated, 6, =, schedule, no/any/less/low/little, respiratory). It stays below the line on pure punctuation/whitespace dividers, newline-separated bare lists of common nouns, word-internal continuations, short simple narrative/expository sentences whose peak is a common verb in a cliché or a compound-noun head after another noun (rented a house, troubleshooting section), and many non-English Latin-script/Greek sentences with no matching onset token; its promoted direction is whitespace/newline runs and its suppressed direction is word-internal suffixes, so it marks the opening of a discrete lexical item rather than a topic.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 03:54 | [20261210T035405Z](EleutherAI--pythia-70m-L4-N1866-positive-20261210T035405Z), revises [20261209T210851Z](EleutherAI--pythia-70m-L4-N1866-positive-20261209T210851Z) | review | NEEDS_REVISION | 0.73 | 0.11 | This is a broad, graded lexical-onset / information dial at word and subword... |
 | 2026-12-09 21:08 | [20261209T210851Z](EleutherAI--pythia-70m-L4-N1866-positive-20261209T210851Z), revises [20261209T203516Z](EleutherAI--pythia-70m-L4-N1866-positive-20261209T203516Z) | review | REJECTED | 0.52 | 0.11 | This is a broad, graded lexical-item onset detector: it peaks at the first token of a... |
 | 2026-12-09 20:35 | [20261209T203516Z](EleutherAI--pythia-70m-L4-N1866-positive-20261209T203516Z) | review | REJECTED | 0.58 | 0.11 | This is a broad, graded informational-content dial: it is weakly active (0.25–0.4) on... |
 

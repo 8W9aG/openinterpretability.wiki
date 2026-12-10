@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-08)
+**Latest status:** NEEDS_REVISION (2026-12-10)
 
-> Retrospective detector for being inside a non-English text span: it fires on the current token when that token is a mid-word subword fragment, combining/diacritic mark, or short function/content word characteristic of non-English (especially non-Latin-script) vocabulary, with strength boosted by preceding non-English context. It stays low on ordinary English whole words, English word onsets, and punctuation or digits in English context; the English numbered-list digit peak is an acknowledged leftover.
+> Retrospective span-level detector of non-English running text: it peaks on whatever token it is reading once the previous clause or so (55% of the input attribution sits more than 16 tokens back, mean distance 34) is in another language, most often on a mid-word fragment, diacritic or high-frequency function word of that language ('zy' in przyznaje, 'ень' in очень, ' ै', ' ่', ' ج', 'ık', ' π', ' dat', ' od', ' pr'), and sustained foreign text carries it to 0.4–1.0 of max (German 0.43, Polish/Italian/Greek/Dutch/Russian/Indonesian peaks 0.7–1.0). English text stays at 0.05–0.24 whatever its length, rarity, digits, code, URLs, dates, lists, quotation or Greek-letter vocabulary, and a single embedded foreign word, name or diacritic does not lift it (사랑 0.14, น้ำ 0.11, Featherstonehaugh 0.19, café in a comment 0.24, Szczepański in a long paragraph 0.16, forint 0.11, zloty 0.15); it crosses the 0.25 line only when two or more un-English grapheme shapes cluster in one clause (fete + bazaar 0.28, quesadillas + kimchi 0.28, Fitzpatrick + McConnachie + Featherstonehaugh 0.37, a run of double-z words 0.38, several typographic apostrophes 0.46) or a lone diacritic-bearing name stands after a full stop (Dvořák 0.29).
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 03:23 | [20261210T032340Z](EleutherAI--pythia-70m-L1-N481-positive-20261210T032340Z), revises [20261208T174436Z](EleutherAI--pythia-70m-L1-N481-positive-20261208T174436Z) | review | NEEDS_REVISION | 0.78 | 0.11 | Retrospective span-level detector of non-English running text: it peaks on whatever... |
 | 2026-12-08 17:44 | [20261208T174436Z](EleutherAI--pythia-70m-L1-N481-positive-20261208T174436Z) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.81 | 0.11 | Retrospective detector for being inside a non-English text span: it fires on the... |
 | 2026-12-03 12:04 | [20261203T120426Z](EleutherAI--pythia-70m-L1-N481-positive-20261203T120426Z) | review | NEEDS_REVISION (self-reviewed) | 0.81 | 0.10 | Retrospective detector for being inside a non-English text span: it fires on the... |
 

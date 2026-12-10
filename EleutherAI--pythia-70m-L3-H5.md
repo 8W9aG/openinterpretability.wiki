@@ -2,14 +2,16 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-08)
+**Latest status:** REJECTED (2026-12-10)
 
-> L3/H5 is an induction (repeat-continuation) head: it fires while the current tokens extend a multi-token span that already occurred earlier in context (two or more matching tokens, including subword pieces of a repeated word, phrase, or list item), attending back to the token that followed the earlier occurrence and routing that continuation forward. Its output grows as the match extends and collapses when the repeat breaks, and it stays near baseline on unrepeated text and on single-token repeats of common words.
+> L3/H5 is a broad, retrospective induction/copy head: at each token it matches an earlier occurrence of the current token or a shared subword/byte piece and writes the token that followed that earlier occurrence forward. Because such partial matches are ubiquitous in ordinary prose, code and dialogue, it is active at the weak band (0.25-0.5x max) on about 30% of tokens, including common-word repeats, single-occurrence content sentences and long repeated inventories; it is strong when the copied successor is a distinctive name, number, identifier, tag, list item or non-Latin content word, and stays below the line only on short spans with no reusable prior piece, such as a plain all-unique-character Chinese sentence, the first token of any text, or short low-repetition Dutch/Polish sentences.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 03:26 | [20261210T032625Z](EleutherAI--pythia-70m-L3-H5-20261210T032625Z), revises [20261208T213545Z](EleutherAI--pythia-70m-L3-H5-20261208T213545Z) | review | REJECTED | 0.50 | 0.11 | L3/H5 is a broad, retrospective induction/copy head: at each token it matches an... |
+| 2026-12-10 02:47 | [20261210T024751Z](EleutherAI--pythia-70m-L3-H5-20261210T024751Z), revises [20261208T213545Z](EleutherAI--pythia-70m-L3-H5-20261208T213545Z) | review | NEEDS_REVISION | 0.72 | 0.11 | L3/H5 is a broad retrospective induction/copy head: it writes when the current token,... |
 | 2026-12-08 21:35 | [20261208T213545Z](EleutherAI--pythia-70m-L3-H5-20261208T213545Z) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.97 | 0.11 | L3/H5 is an induction (repeat-continuation) head: it fires while the current tokens... |
 | 2026-11-27 11:14 | [20261127T111454Z](EleutherAI--pythia-70m-L3-H5-20261127T111454Z) | review | NEEDS_REVISION (self-reviewed) | 0.97 | 0.10 | L3/H5 is an induction (repeat-continuation) head: it fires while the current tokens... |
 

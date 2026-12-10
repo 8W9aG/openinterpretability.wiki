@@ -2,14 +2,17 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-12-08)
+**Latest status:** REJECTED (2026-12-10)
 
-> This last-layer head attends one-hot to a single already-read delimiter token - the most recent line-break token, or, before any line break, the text's first token or an earlier ';'/',' - and copies that token's value into the residual, so at the end of a line it raises the next-token logits of carriage-return line breaks ('\r', '\r\n') and strongly lowers bare '\n', i.e. it sustains the document's own CR/indentation line-ending convention. Strength is the copied value's distance from the head's mean write, so it reaches 2.4-2.9 where the copied token carries a carriage return or two or more tabs (e.g. '\r\n\t\t', '\n\t\t'), 1.0-2.0 for a plain '\n', '\n\t' or a copied ';'/',' ~0.25-0.35 when only the text's first token is available (single-line prose), and the one other large target is a rare word-initial capital token (proper-noun start, 1.6-2.4).
+> Broad, retrospective single-anchor copy head: at each position almost all of its attention lands on one already-read token - usually the current or a recent multi-character whitespace/indentation/CRLF run, a BOM, or a run of closing brackets/quotes/parens, and in prose with no such run some mid-frequency content or function word inside the running clause (peaks observed on ' at', ' were', ' read', ' postponed') - and the write magnitude is just how far that one copied token sits from the head's mean write. Strength therefore tracks whether the text supplies one distinctive anchor: line-broken or tab-indented code/markup, pretty-printed JSON, bracket/quote runs, and prose whose clause carries a sufficiently distinctive content word (weak band 0.25-0.50, e.g. 0.286 on ' at' in 'Water boils at one hundred degrees Celsius at sea level'), while it stays near the floor when every candidate anchor is close to the mean: function-word-only sentences, single letters or digits, flat name/number lists, verbatim repeats, single-line common-token code, bare URLs/emails, isolated rare-word lists, and non-Latin script. Short, very plain prose can fall just under the line (0.22-0.24), so the prose class is a threshold effect, not an absolute. Indentation depth is not the driver: deleting indents but keeping newlines leaves the class-definition text just as active (0.383->0.408), whereas removing the newline runs from a plain line list collapses it (0.359->0.000).
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 06:33 | [20261210T063354Z](EleutherAI--pythia-70m-L5-H6-20261210T063354Z), revises [20261208T230227Z](EleutherAI--pythia-70m-L5-H6-20261208T230227Z) | review | REJECTED | 0.53 | 0.11 | Broad, retrospective single-anchor copy head: at each position almost all of its... |
+| 2026-12-10 06:07 | [20261210T060741Z](EleutherAI--pythia-70m-L5-H6-20261210T060741Z), revises [20261208T230227Z](EleutherAI--pythia-70m-L5-H6-20261208T230227Z) | review | NEEDS_REVISION | 0.63 | 0.11 | Broad retrospective value-copy head in the last layer: attention lands almost entirely... |
+| 2026-12-10 05:26 | [20261210T052602Z](EleutherAI--pythia-70m-L5-H6-20261210T052602Z), revises [20261208T230227Z](EleutherAI--pythia-70m-L5-H6-20261208T230227Z) | review | NEEDS_REVISION | 0.70 | 0.11 | Broad one-hot copying head: at each position it puts nearly all attention on a single... |
 | 2026-12-08 23:02 | [20261208T230227Z](EleutherAI--pythia-70m-L5-H6-20261208T230227Z) | reevaluation | REJECTED (self-reviewed) | 0.54 | 0.11 | This last-layer head attends one-hot to a single already-read delimiter token - the... |
 | 2026-11-16 09:38 | [20261116T093808Z](EleutherAI--pythia-70m-L5-H6-20261116T093808Z) | review | REJECTED (self-reviewed) | 0.54 | 0.9 | This last-layer head attends one-hot to a single already-read delimiter token - the... |
 

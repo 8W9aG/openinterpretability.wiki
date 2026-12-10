@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-08)
+**Latest status:** NEEDS_REVISION (2026-12-10)
 
-> This broad, retrospective pole reacts to the current token's orthographic form, not to meaning: it reaches 0.5-1.0 of max on non-Latin-script characters and morphemes (Hangul particles 을/를, Thai, Tamil, Devanagari, Bengali) and on IPA/symbolic marks, and 0.25-0.45 on digit fragments inside multi-digit numerals (years, prices, scores, DOIs), on code/markup fragments such as the ' ng' of 'ng-disabled' or a bracketed call piece '(i', and on a scattered tail of individual common English words (' sun', ' doors', ' windows', ' clouds', ' pitch', ' back', ' came', ' low', 'Please'); whole English words, whole identifiers ('entry_id', 'name = entry_id') and plain English prose stay below 0.25 of max.
+> Broad, retrospective detector of non-English grammatical/orthographic fragments and code/notation fragments: it peaks on standalone particles/connectives or combining marks in aggressively tokenized scripts (Korean 을/를/지만, Thai จะ/การ, Tamil/Hindi/Bengali matras), on digits/letters inside numerals, hashes, versions and attribute names, and on IPA stress marks. In English it reaches only the weak band on a short list of very common open-class words (sun, doors, windows, clouds, pitch, back, came, low, please); ordinary English content words (parcel, banner, vanish), English function words (she, it, nine, home), word-final letters/suffixes (ed, н, س), closing brackets, misspellings, and short Russian/Arabic/Persian/Polish sentences stay below the line.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 02:13 | [20261210T021315Z](Qwen--Qwen2.5-0.5B-L23-N2777-positive-20261210T021315Z), revises [20261208T052727Z](Qwen--Qwen2.5-0.5B-L23-N2777-positive-20261208T052727Z) | review | NEEDS_REVISION | 0.67 | 0.11 | Broad, retrospective detector of non-English grammatical/orthographic fragments and... |
 | 2026-12-08 05:27 | [20261208T052727Z](Qwen--Qwen2.5-0.5B-L23-N2777-positive-20261208T052727Z), revises [20261208T043744Z](Qwen--Qwen2.5-0.5B-L23-N2777-positive-20261208T043744Z) | review | NEEDS_REVISION | 0.78 | 0.11 | This broad, retrospective pole reacts to the current token's orthographic form, not to... |
 | 2026-12-08 04:37 | [20261208T043744Z](Qwen--Qwen2.5-0.5B-L23-N2777-positive-20261208T043744Z) | review | NEEDS_REVISION | 0.60 | 0.11 | This broad, retrospective pole fires on orthographic material that is not an ordinary... |
 

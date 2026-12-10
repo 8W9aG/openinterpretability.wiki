@@ -2,14 +2,16 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-09)
+**Latest status:** VERIFIED (2026-12-10)
 
-> Retrospective detector for the current token belonging to a V-centered embedding neighborhood: it fires maximally on the bare uppercase-'V' subword whether word-initial (VASCO, VACATED, VES, VIDEO, Voir, Vine) or word-medial (SEVERE, NanoVic, ITV, GAINESVILLE, XXVIII, VUV), strongly on the spaced variant ' V' and V/X Roman numerals (XV, XII, VIII, III, IX), and moderately on travel/tourism and French place/name words (travel(ers), luggage, voyage, guide, France, Paris, Vu, Madame, Monsieur); it stays near zero on function words, digits, other single capitals (B/C/D/K/M/Q) and unrelated nouns (hotel, train, car, Smith, victory, very). Firing is context-independent, determined by the current token alone.
+> A layer-0 retrospective current-token unit (100% of attribution on the peak token, 0% on context; ablation confirms retrospective): it fires on tokens that carry heavy, non-everyday information and stays quiet on the high-frequency frame. The strong band is numerals and labels in any notation (VIII, II, IV, I, Seven, two, four), single capital letters and heading/back-matter words (V, L, Y, Notes, References, letters), and foreign names plus the travel lexicon of an itinerary or guidebook (Monsieur, Madame, Vu, Voir, France, Rome, Louis, Vienna, travel, tourism, tour, journey, ferry, luggage, suitcase, arrival); a weaker band straddles the 0.25 line and includes capitalised sentence openers and mid-frequency content words — past-tense verbs, concrete nouns and adjectives that are the sentence's new information (arrived, bought, Celsius, wooden, glass, gentle, letter, volume, vivid, lower, rented) — so any single mid-frequency noun or verb inside plain prose can be the peak at 0.28–0.45 and this is my acknowledged noisy exception class. Its reliable quiet class is closed-class and top-frequency everyday vocabulary: the function words, pronouns and determiners of a sentence and the most commonplace concrete words (dog, road, food, boy, home, museum, station, hallway, budget, valley, victory, vampire, answer, coins, reviewed, voted, smiled), where it stays at 0.03–0.22.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 03:06 | [20261210T030601Z](EleutherAI--pythia-70m-L0-N1911-positive-20261210T030601Z), revises [20261209T062449Z](EleutherAI--pythia-70m-L0-N1911-positive-20261209T062449Z) | review | VERIFIED | 0.94 | 0.11 | A layer-0 retrospective current-token unit (100% of attribution on the peak token, 0%... |
+| 2026-12-10 02:31 | [20261210T023102Z](EleutherAI--pythia-70m-L0-N1911-positive-20261210T023102Z), revises [20261209T062449Z](EleutherAI--pythia-70m-L0-N1911-positive-20261209T062449Z) | review | NEEDS_REVISION | 0.80 | 0.11 | A broad, context-free layer-0 token-identity unit: it fires when the current token's... |
 | 2026-12-09 06:24 | [20261209T062449Z](EleutherAI--pythia-70m-L0-N1911-positive-20261209T062449Z) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.68 | 0.11 | Retrospective detector for the current token belonging to a V-centered embedding... |
 | 2026-11-15 04:13 | [20261115T041306Z](EleutherAI--pythia-70m-L0-N1911-positive-20261115T041306Z) | review | NEEDS_REVISION (self-reviewed) | 0.68 | 0.9 | Retrospective detector for the current token belonging to a V-centered embedding... |
 

@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-09)
+**Latest status:** NEEDS_REVISION (2026-12-10)
 
-> Retrospective, context-free layer-0 token-identity detector: the exact current tokenizer token fixes strength, and the active half-space is a scattered set of word-onset content tokens rather than a semantic class. Strong or weak firing includes the fragments/tokens 'ropri', ' Pre'/' pre'/'Pre', 'substitute', '直', 'chemok', 'seamless', 'indirectly', 'replace'/'Replace', 'swap', 'flood', 'carp', 'tra', 'Mid', 'rewards', 'building', 'flat', 'normalize', 'toda', 'logo', 'configure', 'individually' and 'mor', while function words, punctuation, whitespace and many ordinary content words stay below, including 'trim', 'modify', 'lighting', 'cooking', 'emblem', 'auction', 'firms', 'dollars', 'weekend', 'tiles', 'pipes', 'empty', 'It', 'previous', 'precise' and 'prevent'; it is not a prefix-family, change-verb, rarity or capitalisation detector.
+> Retrospective, context-free layer-0 token-identity detector for the low-frequency/unusual tail of the token vocabulary: activation is fixed by the current tokenizer token alone, and it crosses the line on split-off rare subword fragments ('ropri', ' Pre', ' pre', ' chemok', ' strat', 'Hook', ' Spr', ' pr', ' spo', ' rooft', ' amb', ' limp'), non-Latin script tokens ('直', '有', ' х', ' π', ' الأ'), uppercase/acronym fragments ('HEAD'), and relatively infrequent whole words (' substitute', ' seamless', ' brief', ' roof', ' p'), while high-frequency function words and common whole words (' store', ' sweet', ' side', ' floor', ' effective', ' unchanged', ' smooth', ' accepted', ' jury', ' highway', ' restaurant', ' formal', ' appropriate') stay below. The earlier hard-negative failures are explained by rare tokens inside those passages (' brief', ' pro', ' rooft', etc.), and the 'appropriate' holdout is the common whole token rather than the rare split fragment 'ropri'.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 05:06 | [20261210T050615Z](EleutherAI--pythia-70m-L0-N135-positive-20261210T050615Z), revises [20261209T221116Z](EleutherAI--pythia-70m-L0-N135-positive-20261209T221116Z) | review | NEEDS_REVISION | 0.74 | 0.11 | Retrospective, context-free layer-0 token-identity detector for the... |
 | 2026-12-09 22:11 | [20261209T221116Z](EleutherAI--pythia-70m-L0-N135-positive-20261209T221116Z), revises [20261209T084055Z](EleutherAI--pythia-70m-L0-N135-positive-20261209T084055Z) | review | NEEDS_REVISION | 1.00 | 0.11 | Retrospective, context-free layer-0 token-identity detector: the exact current... |
 | 2026-12-09 08:40 | [20261209T084055Z](EleutherAI--pythia-70m-L0-N135-positive-20261209T084055Z) | review | NEEDS_REVISION | 0.82 | 0.11 | Retrospective, context-free layer-0 token-identity detector: the current tokenizer... |
 

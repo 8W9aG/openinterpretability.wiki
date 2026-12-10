@@ -2,14 +2,16 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-09)
+**Latest status:** NEEDS_REVISION (2026-12-10)
 
-> Broad, retrospective 'technical/abstract register' dial: it idles at 0.15–0.25×max on any ordinary English clause and crosses the line when the text carries the vocabulary of technical documentation and abstract institutional discourse — test, format, type, event, database, target, threshold, generator, logger, methods, schedule, committee, lesson — either as bare nouns, as compound or event nominals (test paper, start line, drawing lesson), as CamelCase/underscore identifier chunks inside code punctuation (RunWith→'With', I10nLogger→'Logger', template<typename ReaderType>→'Type', /* OmegaDelta */, standardcontainerdrawmanager→'standard'), or cumulatively across a long multi-sentence passage (0.31 by token 120 of plain narration). It stays below the line on short single-clause sentences whose content words are all concrete everyday objects (box, key, coin, door, camera, folder, monitor, jar, cart, road, flower, shop, compass point), on repetitive 'the X of the Y' chains, on isolated capitalised names in quotes, comment headers or a lone identifier (# GammaDelta, "OmegaDelta", // Delta), and on everyday non-English prose, whereas technical non-English prose still fires (Spanish crypto/audit sentence 0.37 vs Spanish box/coin sentence 0.17).
+> This is a broad, retrospective marked-token/name dial rather than a topic classifier: it peaks on the most distinctive open-class token in the span, usually a later CamelCase/underscore/dotted chunk of an identifier or a code keyword next to punctuation (With, Test, Type, Logger, Start, Template, header, sensor, cart), but it crosses the same weak band on ordinary prose when the strongest token is a specific, morphologically marked, or scene-narrowing concrete/technical word (front door, temp sensor reading, warm straw, door open, Water boils, long road, signed contract, pequeño). It stays below the line on short spans whose strongest tokens are generic category nouns in bare determiner phrases (bread, table, room, word, dinner, noon), on abstract institutional/technical prose without a name-like token (clinical review, magistrate testimony, data file, base de datos), and on simple C/array lines with no identifier chunk.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 05:31 | [20261210T053129Z](EleutherAI--pythia-70m-L4-N1268-positive-20261210T053129Z), revises [20261209T051150Z](EleutherAI--pythia-70m-L4-N1268-positive-20261209T051150Z) | review | NEEDS_REVISION | 0.73 | 0.11 | This is a broad, retrospective marked-token/name dial rather than a topic classifier:... |
+| 2026-12-09 05:40 | [20261209T054013Z](EleutherAI--pythia-70m-L4-N1268-positive-20261209T054013Z), revises [20261209T051150Z](EleutherAI--pythia-70m-L4-N1268-positive-20261209T051150Z) | review | REJECTED | 0.55 | 0.11 | Broad, retrospective contextual-surprisal dial: it tracks how weakly the current token... |
 | 2026-12-09 05:11 | [20261209T051150Z](EleutherAI--pythia-70m-L4-N1268-positive-20261209T051150Z), revises [20261209T044701Z](EleutherAI--pythia-70m-L4-N1268-positive-20261209T044701Z) | review | NEEDS_REVISION | 0.62 | 0.11 | Broad, retrospective 'technical/abstract register' dial: it idles at 0.15–0.25×max on... |
 | 2026-12-09 04:47 | [20261209T044701Z](EleutherAI--pythia-70m-L4-N1268-positive-20261209T044701Z) | review | NEEDS_REVISION | 0.87 | 0.11 | Broad, retrospective 'unusual word-form' dial: it fires hardest on the later,... |
 
