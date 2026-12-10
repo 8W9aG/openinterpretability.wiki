@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **7181** · units: **4264** · NEEDS_REVISION: 3600 · REJECTED: 1634 · VERIFIED: 1947
+Experiments: **7184** · units: **4266** · NEEDS_REVISION: 3601 · REJECTED: 1634 · VERIFIED: 1949
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -166,6 +166,9 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-10](Qwen--Qwen2.5-1.5B-L4-N6697-negative-20261210T145012Z) | [Qwen/Qwen2.5-1.5B L4/N6697−](Qwen--Qwen2.5-1.5B-L4-N6697-negative) | review | VERIFIED | 0.85 | This pole fires retrospectively on the token that closes a machine-formatted parameter/value... |
+| [2026-12-10](EleutherAI--pythia-70m-L5-N1540-positive-20261210T142810Z) | [EleutherAI/pythia-70m L5/N1540+](EleutherAI--pythia-70m-L5-N1540-positive) | review | VERIFIED | 0.80 | Retrospective density/register detector for third-person past-tense historical narrative: it... |
+| [2026-12-10](openai-community--gpt2-L0-N1896-positive-20261210T142601Z) | [openai-community/gpt2 L0/N1896+](openai-community--gpt2-L0-N1896-positive) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.88 | The pole reads the token at the current position and is nearly blind to its context (91% of its... |
 | [2026-12-10](EleutherAI--pythia-70m-L3-N1492-positive-20261210T142207Z) | [EleutherAI/pythia-70m L3/N1492+](EleutherAI--pythia-70m-L3-N1492-positive) | review | NEEDS_REVISION | 0.60 | This is a broad, retrospective morphological-boundary/predicate detector: it peaks hardest on... |
 | [2026-12-10](EleutherAI--pythia-70m-L0-N2014-positive-20261210T142203Z) | [EleutherAI/pythia-70m L0/N2014+](EleutherAI--pythia-70m-L0-N2014-positive) | review | NEEDS_REVISION | 0.90 | A retrospective, purely token-identity (layer-0 embedding) feature whose strength tracks how... |
 | [2026-12-10](EleutherAI--pythia-70m-L0-N207-positive-20261210T141843Z) | [EleutherAI/pythia-70m L0/N207+](EleutherAI--pythia-70m-L0-N207-positive) | review | NEEDS_REVISION | 0.68 | A layer-0, context-free token-identity read-out: every peak sits on the single current BPE token... |
