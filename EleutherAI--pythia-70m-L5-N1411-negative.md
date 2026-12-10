@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-10)
+**Latest status:** VERIFIED (2026-12-10)
 
-> Broad retrospective multi-token continuation / segment-junction dial rather than a topic, POS or lookahead detector: it is active-weak on ordinary running prose function words and code identifiers at a token boundary (' And' 0.39, ' by' 0.40, ' the' 0.39, 'os' 0.40, '# if' 0.39 of max) and peaks on a later token of any text that has at least three word/punctuation tokens—separator or content, in any language, script, topic or format, so comma- and newline-separated lists, prose, code, URLs, numbers and Lorem ipsum all reach the line. It stays at the floor on isolated single tokens (one unbroken word/number/string) and on most two-token fragments, with the measured exception of the question fragment 'is it' (active), while 'red blue', 'to be', 'bon jour' and 'fn main' remain at the floor; this corrects the earlier list-exception and lookahead readings, which wrongly made lists quiet and the lens's whitespace-promoting output a lookahead.
+> A broad retrospective text/subword boundary dial: it fires on nearly all running text — full sentences in any script, line-broken lists, source code, math, URLs, hashtag streams, number strings, punctuation runs — peaking on an arbitrary internal token (a space-prefixed word, suffix or fragment, digit, or punctuation mark). It also fires on a single string that splits into several word-pieces or non-alphabetic symbols ('unbreakable' 0.93, 'singing' 0.81, '3.14' 1.00, '???' 0.90, '---' 0.97, 'ZZZ' 0.30, 'SELECT' 0.58); it stays quiet only on a lone unsplit common word, name, number or symbol ('Hello', 'cat', '42', 'Tokyo', '0', 'ok', 'http') and on short pairs of very common lowercase words ('of to', 'run fast'), with sparse operator fragments near the line ('x =' 0.24).
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 09:59 | [20261210T095925Z](EleutherAI--pythia-70m-L5-N1411-negative-20261210T095925Z), revises [20261210T065458Z](EleutherAI--pythia-70m-L5-N1411-negative-20261210T065458Z) | review | VERIFIED | 0.84 | 0.11 | A broad retrospective text/subword boundary dial: it fires on nearly all running text... |
 | 2026-12-10 09:41 | [20261210T094154Z](EleutherAI--pythia-70m-L5-N1411-negative-20261210T094154Z), revises [20261210T065458Z](EleutherAI--pythia-70m-L5-N1411-negative-20261210T065458Z) | review | NEEDS_REVISION | 0.81 | 0.11 | Broad retrospective multi-token continuation / segment-junction dial rather than a... |
 | 2026-12-10 09:18 | [20261210T091836Z](EleutherAI--pythia-70m-L5-N1411-negative-20261210T091836Z), revises [20261210T065458Z](EleutherAI--pythia-70m-L5-N1411-negative-20261210T065458Z) | review | VERIFIED | 0.80 | 0.11 | This is a broad retrospective continuation/span-start dial: weakly active at ordinary... |
 | 2026-12-10 06:54 | [20261210T065458Z](EleutherAI--pythia-70m-L5-N1411-negative-20261210T065458Z), revises [20261210T063355Z](EleutherAI--pythia-70m-L5-N1411-negative-20261210T063355Z) | review | NEEDS_REVISION | 0.71 | 0.11 | Broad retrospective continuation dial rather than a topic detector: once a text has... |

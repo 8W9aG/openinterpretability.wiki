@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **7100** · units: **4241** · NEEDS_REVISION: 3544 · REJECTED: 1629 · VERIFIED: 1927
+Experiments: **7101** · units: **4241** · NEEDS_REVISION: 3544 · REJECTED: 1629 · VERIFIED: 1928
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -167,6 +167,7 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 | [2026-12-10](EleutherAI--pythia-70m-L3-N971-positive-20261210T102644Z) | [EleutherAI/pythia-70m L3/N971+](EleutherAI--pythia-70m-L3-N971-positive) | review | NEEDS_REVISION | 0.78 | Broad, sparse, retrospective word-initial complement/adjunct detector (English main job, weaker... |
 | [2026-12-10](EleutherAI--pythia-70m-L0-N1552-positive-20261210T100357Z) | [EleutherAI/pythia-70m L0/N1552+](EleutherAI--pythia-70m-L0-N1552-positive) | review | VERIFIED | 0.96 | Layer 0 has no context (100% of the input attribution sits on the current token), so this pole... |
 | [2026-12-10](EleutherAI--pythia-70m-L3-N971-positive-20261210T100222Z) | [EleutherAI/pythia-70m L3/N971+](EleutherAI--pythia-70m-L3-N971-positive) | review | NEEDS_REVISION | 0.62 | Broad but sparse retrospective word-onset unit: it reaches the weak band (0.25-0.7 of max) on a... |
+| [2026-12-10](EleutherAI--pythia-70m-L5-N1411-negative-20261210T095925Z) | [EleutherAI/pythia-70m L5/N1411−](EleutherAI--pythia-70m-L5-N1411-negative) | review | VERIFIED | 0.84 | A broad retrospective text/subword boundary dial: it fires on nearly all running text — full... |
 | [2026-12-10](EleutherAI--pythia-70m-L5-N1411-negative-20261210T094154Z) | [EleutherAI/pythia-70m L5/N1411−](EleutherAI--pythia-70m-L5-N1411-negative) | review | NEEDS_REVISION | 0.81 | Broad retrospective multi-token continuation / segment-junction dial rather than a topic, POS or... |
 | [2026-12-10](EleutherAI--pythia-70m-L4-N656-positive-20261210T094115Z) | [EleutherAI/pythia-70m L4/N656+](EleutherAI--pythia-70m-L4-N656-positive) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.65 | This pole fires retrospectively on the final subword of a finite lexical main verb that... |
 | [2026-12-10](openai-community--gpt2-L8-N248-positive-20261210T094020Z) | [openai-community/gpt2 L8/N248+](openai-community--gpt2-L8-N248-positive) | review | NEEDS_REVISION | 0.72 | This pole retrospectively detects passages that report an evaluated institutional outcome —... |
