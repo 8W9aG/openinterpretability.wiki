@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-11-05)
+**Latest status:** VERIFIED (2026-12-09)
 
 > Fires on the highly predictable continuation token of a verbatim-repeated boilerplate template already established in the preceding context: a C/Go brace-plus-indent or tab, an HTML/SVG/JSX tag boundary, a #pragma diagnostic word, a debug-log '/.ssh'-style path piece, or the fixed next word of an ebook-license, email-header, or institutional/collocational formula (may be, Board of, intimate partners). Long-preamble templates (ebook license, C++ signature-plus-brace, log sequence) need tens of preceding template tokens, so the same surface token in a novel, short, or single-sentence context (a fresh Python/YAML indent, an isolated bracket emoticon, everyday of/be/intimate/ssh/clang) stays quiet; a C-style indent fires whether or not its block is closed.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-09 22:50 | [20261209T225056Z](Qwen--Qwen2.5-0.5B-L19-N4404-positive-20261209T225056Z), revises [20261101T151152Z](Qwen--Qwen2.5-0.5B-L19-N4404-positive-20261101T151152Z) | reevaluation | VERIFIED (self-reviewed) | 0.92 | 0.11 | Fires on the highly predictable continuation token of a verbatim-repeated boilerplate... |
 | 2026-11-05 16:49 | [20261105T164906Z](Qwen--Qwen2.5-0.5B-L19-N4404-positive-20261105T164906Z), revises [20261101T151152Z](Qwen--Qwen2.5-0.5B-L19-N4404-positive-20261101T151152Z) | review | VERIFIED (self-reviewed) | 0.92 | 0.8 | Fires on the highly predictable continuation token of a verbatim-repeated boilerplate... |
 | 2026-11-01 15:11 | [20261101T151152Z](Qwen--Qwen2.5-0.5B-L19-N4404-positive-20261101T151152Z) | review | NEEDS_REVISION (self-reviewed) | 0.68 | 0.8 | Fires when the current token extends or completes a stereotyped structural or... |
 
