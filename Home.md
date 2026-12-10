@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **7092** · units: **4239** · NEEDS_REVISION: 3538 · REJECTED: 1629 · VERIFIED: 1925
+Experiments: **7100** · units: **4241** · NEEDS_REVISION: 3544 · REJECTED: 1629 · VERIFIED: 1927
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -161,14 +161,22 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-10](openai-community--gpt2-L1-N3040-positive-20261210T104752Z) | [openai-community/gpt2 L1/N3040+](openai-community--gpt2-L1-N3040-positive) | reevaluation | NEEDS_REVISION | 0.86 | Fires on the lowercase, space-prefixed word-start token ' rest' in any sense ('the rest (of)',... |
+| [2026-12-10](EleutherAI--pythia-70m-L3-N971-positive-20261210T104655Z) | [EleutherAI/pythia-70m L3/N971+](EleutherAI--pythia-70m-L3-N971-positive) | review | VERIFIED | 0.82 | Broad, sparse, retrospective word-onset unit that fires at a space-initial token (the first... |
+| [2026-12-10](Qwen--Qwen2.5-0.5B-L4-N2827-negative-20261210T103654Z) | [Qwen/Qwen2.5-0.5B L4/N2827−](Qwen--Qwen2.5-0.5B-L4-N2827-negative) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.82 | This pole fires retrospectively on the current token when it completes a highly predictable... |
+| [2026-12-10](EleutherAI--pythia-70m-L3-N971-positive-20261210T102644Z) | [EleutherAI/pythia-70m L3/N971+](EleutherAI--pythia-70m-L3-N971-positive) | review | NEEDS_REVISION | 0.78 | Broad, sparse, retrospective word-initial complement/adjunct detector (English main job, weaker... |
+| [2026-12-10](EleutherAI--pythia-70m-L0-N1552-positive-20261210T100357Z) | [EleutherAI/pythia-70m L0/N1552+](EleutherAI--pythia-70m-L0-N1552-positive) | review | VERIFIED | 0.96 | Layer 0 has no context (100% of the input attribution sits on the current token), so this pole... |
+| [2026-12-10](EleutherAI--pythia-70m-L3-N971-positive-20261210T100222Z) | [EleutherAI/pythia-70m L3/N971+](EleutherAI--pythia-70m-L3-N971-positive) | review | NEEDS_REVISION | 0.62 | Broad but sparse retrospective word-onset unit: it reaches the weak band (0.25-0.7 of max) on a... |
 | [2026-12-10](EleutherAI--pythia-70m-L5-N1411-negative-20261210T094154Z) | [EleutherAI/pythia-70m L5/N1411−](EleutherAI--pythia-70m-L5-N1411-negative) | review | NEEDS_REVISION | 0.81 | Broad retrospective multi-token continuation / segment-junction dial rather than a topic, POS or... |
 | [2026-12-10](EleutherAI--pythia-70m-L4-N656-positive-20261210T094115Z) | [EleutherAI/pythia-70m L4/N656+](EleutherAI--pythia-70m-L4-N656-positive) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.65 | This pole fires retrospectively on the final subword of a finite lexical main verb that... |
 | [2026-12-10](openai-community--gpt2-L8-N248-positive-20261210T094020Z) | [openai-community/gpt2 L8/N248+](openai-community--gpt2-L8-N248-positive) | review | NEEDS_REVISION | 0.72 | This pole retrospectively detects passages that report an evaluated institutional outcome —... |
+| [2026-12-10](EleutherAI--pythia-70m-L0-N1552-positive-20261210T093504Z) | [EleutherAI/pythia-70m L0/N1552+](EleutherAI--pythia-70m-L0-N1552-positive) | review | NEEDS_REVISION | 0.74 | Layer-0 token-identity lookup: the pole reads only the current token, so a text is active if and... |
 | [2026-12-10](EleutherAI--pythia-70m-L5-N1823-positive-20261210T093400Z) | [EleutherAI/pythia-70m L5/N1823+](EleutherAI--pythia-70m-L5-N1823-positive) | review | NEEDS_REVISION | 0.65 | Broad, retrospective mid-text grammatical/word-piece dial with a small direct effect: it is... |
 | [2026-12-10](EleutherAI--pythia-70m-L1-N1622-positive-20261210T092741Z) | [EleutherAI/pythia-70m L1/N1622+](EleutherAI--pythia-70m-L1-N1622-positive) | review | NEEDS_REVISION | 0.60 | Retrospective, token-identity-dominated word-piece detector (token identity explains ~60% of the... |
 | [2026-12-10](EleutherAI--pythia-70m-L5-N1411-negative-20261210T091836Z) | [EleutherAI/pythia-70m L5/N1411−](EleutherAI--pythia-70m-L5-N1411-negative) | review | VERIFIED | 0.80 | This is a broad retrospective continuation/span-start dial: weakly active at ordinary word... |
 | [2026-12-10](EleutherAI--pythia-70m-L4-N1632-negative-20261210T091815Z) | [EleutherAI/pythia-70m L4/N1632−](EleutherAI--pythia-70m-L4-N1632-negative) | reevaluation | NEEDS_REVISION | 0.65 | This negative pole is the GELU dip of a 'content word' neuron: it saturates (~0.17) on... |
 | [2026-12-10](EleutherAI--pythia-70m-L5-N1823-positive-20261210T090902Z) | [EleutherAI/pythia-70m L5/N1823+](EleutherAI--pythia-70m-L5-N1823-positive) | review | NEEDS_REVISION | 0.76 | Broad, retrospective nominal/grammatical-modifier density dial: it is weak-active on ordinary... |
+| [2026-12-10](EleutherAI--pythia-70m-L0-N1552-positive-20261210T090641Z) | [EleutherAI/pythia-70m L0/N1552+](EleutherAI--pythia-70m-L0-N1552-positive) | review | NEEDS_REVISION | 0.67 | The unit is a context-free token lookup at layer 0 (100% of input attribution on the current... |
 | [2026-12-10](EleutherAI--pythia-70m-L1-N1622-positive-20261210T090505Z) | [EleutherAI/pythia-70m L1/N1622+](EleutherAI--pythia-70m-L1-N1622-positive) | review | REJECTED | 0.57 | Retrospective rare/technical lexical-salience detector, not a general content-word dial: it... |
 | [2026-12-10](EleutherAI--pythia-70m-L1-N1099-positive-20261210T085835Z) | [EleutherAI/pythia-70m L1/N1099+](EleutherAI--pythia-70m-L1-N1099-positive) | review | VERIFIED | 0.85 | General rule: this pole fires on the token that states a specific amount inside an... |
 | [2026-12-10](EleutherAI--pythia-70m-L5-N1498-positive-20261210T085658Z) | [EleutherAI/pythia-70m L5/N1498+](EleutherAI--pythia-70m-L5-N1498-positive) | review | REJECTED | 0.56 | Broad retrospective 'informative running prose continues' dial: it is weakly active (0.25–0.45... |

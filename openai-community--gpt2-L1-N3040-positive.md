@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-10-28)
+**Latest status:** NEEDS_REVISION (2026-12-10)
 
 > Fires on the lowercase, space-prefixed word-start token ' rest' in any sense ('the rest (of)', the verb or noun 'rest', 'rest area', and as the first piece of Spanish 'resta' or 'restorative'), at about 0.5-0.95 of max and strongest after 'the'; a smaller set of word-start pieces of abstract or Latinate words fires at about 0.4-0.95: ' mis' (French 'mis', English 'mis-'), ' complement', ' traject', ' evolution', ' ownership', ' ev' (of 'evocative'), ' gen' (of 'genotypes'), plus a LaTeX '{' right after \frac or \mathrm. It stays below about 0.25 of max on tokens that only contain 'rest' ('Rest' capitalised, ' restaurant', ' arrest', ' rested', ' restoration', ' restart'), on synonyms (' end', ' head', ' sleep', ' sit', ' others', ' members'), and on ordinary function words and concrete nouns, though some other abstract nouns (' remainder', ' whole', ' history', ' concept', ' relativity', ' gravity') reach about 0.3.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 10:47 | [20261210T104752Z](openai-community--gpt2-L1-N3040-positive-20261210T104752Z), revises [20261027T201203Z](openai-community--gpt2-L1-N3040-positive-20261027T201203Z) | reevaluation | NEEDS_REVISION | 0.86 | 0.11 | Fires on the lowercase, space-prefixed word-start token ' rest' in any sense ('the... |
 | 2026-10-28 23:46 | [20261028T234648Z](openai-community--gpt2-L1-N3040-positive-20261028T234648Z), revises [20261027T201203Z](openai-community--gpt2-L1-N3040-positive-20261027T201203Z) | review | NEEDS_REVISION | 0.86 | 0.8 | Fires on the lowercase, space-prefixed word-start token ' rest' in any sense ('the... |
 | 2026-10-27 20:12 | [20261027T201203Z](openai-community--gpt2-L1-N3040-positive-20261027T201203Z) | review | NEEDS_REVISION | 0.94 | 0.7 | Token detector for the word-initial token ' rest' (strongest, ~0.75-0.9 of max, for... |
 
