@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-29)
+**Latest status:** NEEDS_REVISION (2026-12-11)
 
 > Fires (>=0.25 x max) only in the opening run of a text before any '.', '。' or newline has occurred, on its function words, commas/semicolons, ' that', ' the' and subword or CJK/Indic byte fragments in roughly the first 15 tokens (content nouns and verbs stay low, and activity fades after ~25 tokens). Every token after the first '.' or '。' is near zero (a newline cuts it to about a third), so a text that opens with a newline or whose first sentence ends within its first 2-3 tokens (e.g. 'Hello world.\n...', '\n\nThe ...') is predicted inactive however long it runs, while ',' ';' ':' do not end the run and '!' '?' only weaken it.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-11 05:16 | [20261211T051617Z](EleutherAI--pythia-70m-L1-N707-positive-20261211T051617Z), revises [20261129T153918Z](EleutherAI--pythia-70m-L1-N707-positive-20261129T153918Z) | reevaluation | NEEDS_REVISION | 0.66 | 0.11 | Fires (>=0.25 x max) only in the opening run of a text before any '.', '。' or newline... |
 | 2026-11-29 16:08 | [20261129T160826Z](EleutherAI--pythia-70m-L1-N707-positive-20261129T160826Z), revises [20261129T153918Z](EleutherAI--pythia-70m-L1-N707-positive-20261129T153918Z) | review | NEEDS_REVISION | 0.66 | 0.10 | Fires (>=0.25 x max) only in the opening run of a text before any '.', '。' or newline... |
 | 2026-11-29 15:39 | [20261129T153918Z](EleutherAI--pythia-70m-L1-N707-positive-20261129T153918Z) | review | NEEDS_REVISION | 0.73 | 0.10 | Fires on tokens in a text's opening span, i.e. the first sentence or line before any... |
 

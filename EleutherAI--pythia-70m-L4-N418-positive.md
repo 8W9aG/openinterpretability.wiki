@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-12-09)
+**Latest status:** NEEDS_REVISION (2026-12-11)
 
-> This pole fires on the closed-class 'glue' tokens that open or continue a slot for more material: the determiners, quantifiers and possessives that introduce a new or additional referent (a, some, several, few, many, each, other, another, own, my, our, your) and the connectives and separators that open a further clause, member or line (':', ';', ' and', ' or', ' including', '//' at a comment-line start); those reach 1.0-2.6 of the 2.74 maximum while content words, rare words, plain commas and non-Latin-script tokens sit at 0-0.3. For a fixed word it peaks at a complement or enumeration boundary rather than inside a given phrase (a after has/have/and 1.25-1.38 vs after as/in 0.27-0.50; the after than/be/have 0.91-1.16 vs after for/in/over 0.08-0.27), a preference that still rides on top of an unexplained positive offset across German text.
+> This broad pole retrospectively detects Germanic-language closed-class glue: the determiners, conjunctions, prepositions and separators that open a new noun-phrase, clause or list slot, with German strongest (0.76–0.92 of max), Dutch next (0.50–0.58), and English weakest and register-sensitive. In English it crosses the 0.25 line when the peak falls on a determiner before a modified, abstract or technical noun, on an additive quantifier such as 'own'/'each'/'several', or on a list colon, semicolon, comment opener or URL/technical token (0.26–0.62), while ordinary English narrative with bare concrete referents or a conjunction between short everyday clauses sits just below (0.14–0.22); Romance/Cyrillic/CJK prose and bare code lines are inactive.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-11 07:19 | [20261211T071956Z](EleutherAI--pythia-70m-L4-N418-positive-20261211T071956Z), revises [20261209T003520Z](EleutherAI--pythia-70m-L4-N418-positive-20261209T003520Z) | review | NEEDS_REVISION | 0.64 | 0.11 | This broad pole retrospectively detects Germanic-language closed-class glue: the... |
 | 2026-12-09 00:35 | [20261209T003520Z](EleutherAI--pythia-70m-L4-N418-positive-20261209T003520Z) | reevaluation | REJECTED (self-reviewed) | 0.55 | 0.11 | This pole fires on the closed-class 'glue' tokens that open or continue a slot for... |
 | 2026-11-21 11:07 | [20261121T110701Z](EleutherAI--pythia-70m-L4-N418-positive-20261121T110701Z) | review | REJECTED (self-reviewed) | 0.55 | 0.10 | This pole fires on the closed-class 'glue' tokens that open or continue a slot for... |
 

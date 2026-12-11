@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-12-09)
+**Latest status:** VERIFIED (2026-12-11)
 
-> Fires on the current token when it completes a locally constraining bigram or fixed frame: the predictable second half of a frequent two-token unit, including subword continuations (Greek pa after u, Russian od after eg, th closing a table header tag), affix or camelCase completions (forward before ly, set before Value), and keyword, type, or collocation completions (public List, const string, colon Map, tilde BIT, return plus bang, Hello world, to update). Predicted active only when the peak token follows its constraining left context; predicted inactive for the same token after a non-constraining predecessor and for open-class continuations such as common nouns after determiners.
+> Retrospective: it peaks on a token that belongs to an artificial or technical notation frame, or on a sub-token inside an already-started word, rather than on a freely chosen narrative word. Active classes: markup tag names and their fragments pressed against punctuation ('th', 'tr', 'ol', 'li', 'ul', 'h', 'p' in '</th>', '<tr>', '</li>'); SQL, code and operator tokens in their fixed slots (' AND' between a quoted literal and a column, ' +', ' [', ' !'); mathematics and coding vocabulary inside a definition or expression (' square', ' transpose', ' string', ' bool', ' multiply'); procedural step words (' then', ' wait', ' button'); and mid-word sub-token fragments in any language, including ordinary English technical terms (English 'ant' in Pl|ant, Greek 'πα', 'τη', 'ό', Dutch 'der', Russian 'ет', 'уп', Tamil and Korean continuation-byte '�' tokens). Quiet classes: free-standing words of ordinary narrative prose in any script (English ' the', ' before', ' boxes'; Chinese, Japanese, Arabic, Hindi, Thai word-initial tokens), the same strings used as plain words or in weak frames ('th' as an English word, Greek fragments inside date or list lines, a bare code line whose peak is a free identifier such as ' return', ' user', ' public', ' first'), and rare or merged markup such as '<note><to>', which tokenizes without the familiar tag fragments.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-11 07:34 | [20261211T073419Z](EleutherAI--pythia-70m-L1-N88-positive-20261211T073419Z), revises [20261209T072019Z](EleutherAI--pythia-70m-L1-N88-positive-20261209T072019Z) | review | VERIFIED | 0.99 | 0.11 | Retrospective: it peaks on a token that belongs to an artificial or technical notation... |
 | 2026-12-09 07:20 | [20261209T072019Z](EleutherAI--pythia-70m-L1-N88-positive-20261209T072019Z) | reevaluation | REJECTED (self-reviewed) | 0.57 | 0.11 | Fires on the current token when it completes a locally constraining bigram or fixed... |
 | 2026-11-27 01:57 | [20261127T015739Z](EleutherAI--pythia-70m-L1-N88-positive-20261127T015739Z) | review | REJECTED (self-reviewed) | 0.57 | 0.10 | Fires on the current token when it completes a locally constraining bigram or fixed... |
 
