@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-05)
+**Latest status:** REJECTED (2026-12-11)
 
-> Retrospective and context-free: at layer 0 this pole is a piece lookup, so its strength is a fixed function of the current BPE piece (token identity explains 100% of the scan variance, the preceding tokens contribute nothing, and a piece scores the same alone or in a sentence), and it fires on a fixed union of two lexical clusters - occurrence quantifiers, i.e. frequency adverbs of how often (seldom 0.91, frequently 0.84, rarely 0.74, invariably 0.70, always/usually/never/oftentimes 0.56-0.66, sometimes, occasionally, regularly, typically, infrequently) together with the '-n' stems of negated auxiliaries (isn 0.91, wasn 0.73, wouldn 0.69, hasn 0.53, aren 0.48, shouldn 0.43, doesn 0.32, weren 0.33, hadn, didn, don) and Graeco-Latin technical/biomedical stems and capitalised word-initial fragments (Staphylococcus 0.78, Escherichia 0.69, Salmonella, bacteri-, infect-, microbiome, antibiotics, medications, hepatitis, influenza, amino, acetyl, magnesium 0.55, zinc, and the En-/Ein-/Eisen-/Cros-/Stern- name pieces, e.g. 'En' of Enchant and Enlightenment at 0.78). It is silent on the bare auxiliaries (is, was, are, would), on the word 'not', on certainty and manner adverbs (certainly, definitely, easily, properly), on pathogen words that are not Graeco-Latin stems (virus, disease, coli) and on ordinary everyday nouns (house, food, book, time, people), however close those are in meaning or slot.
+> Broad, retrospective, context-free layer-0 piece lookup: a text's activation is the max over its tokens of a fixed per-piece value, so preceding context and position contribute almost nothing, and it repeats exactly when the same piece recurs. The positive set is a broad fixed mixture—frequency/quantity adverbs and numerals ('frequently', 'seldom', 'rarely', 'always', 'often', 'usually', 'twenty', 'thirty'), negated auxiliary/copula stems ('isn', 'wasn', 'wouldn', 'don'), high-projection clinical/Latinate and capitalized/foreign pieces ('aphylococcus', 'antibiotics', 'infect', 'microbi', 'doctor', 'En', 'ella', 'toda'), and scattered common words ('team', 'bed', 'budget', 'crews', 'dorm', 'freezing', 'slowly', 'inspected', 'water', 'table')—while many equally ordinary pieces, especially rural/landscape/agricultural vocabulary ('crop', 'forest', 'timber', 'spring', 'barn', 'rose', 'stream', 'cattle', 'cold') and some short/function/office pieces ('Not', 'self', 'folders', 'counter'), stay below the line.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-11 01:59 | [20261211T015909Z](EleutherAI--pythia-70m-L0-N648-positive-20261211T015909Z), revises [20261205T031340Z](EleutherAI--pythia-70m-L0-N648-positive-20261205T031340Z) | review | REJECTED | 0.57 | 0.11 | Broad, retrospective, context-free layer-0 piece lookup: a text's activation is the... |
 | 2026-12-05 03:13 | [20261205T031340Z](EleutherAI--pythia-70m-L0-N648-positive-20261205T031340Z) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.65 | 0.11 | Retrospective and context-free: at layer 0 this pole is a piece lookup, so its... |
 | 2026-11-27 18:49 | [20261127T184942Z](EleutherAI--pythia-70m-L0-N648-positive-20261127T184942Z) | review | NEEDS_REVISION (self-reviewed) | 0.65 | 0.10 | Retrospective and context-free: at layer 0 this pole is a piece lookup, so its... |
 

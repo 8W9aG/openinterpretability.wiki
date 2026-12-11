@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-10-27)
+**Latest status:** VERIFIED (2026-12-10)
 
-> Retrospective, default-on dial for locally coherent English-text continuation: the pole fires whenever the current token continues flowing text with intact preceding 1-2 tokens, across word classes and sentence positions, explicitly including sentence-initial function words (Of, In, All, To), bare imperatives (shouted charge), proper-noun fragments (MG Road, Greater Manchester) and bare numbers (9.). Replacing the immediately preceding tokens with a punctuation/symbol break, a script switch, or newline/quote formatting grades the peak down toward zero, while changing only later tokens leaves it unchanged.
+> Retrospective and broad: plain prose and bare short sentences stay in the weak band (0.05-0.2 of max), while the pole fires at or above the line (0.25-1.0) when a classifying phrase pins a type, provenance or period on an entity the clause has already named — a place/people/period/social-class word, or its Romance/Germanic cognate, as the complement of 'of', 'de' or an equivalent classifying frame ('of Scandinavian origin', 'was of Turkish origin', 'de origen medieval', 'ha origini scandinave'), a technical modifier after a preposition ('built to full race specifications'), or an internal subword of a long derived, foreign or compound word in running text ('bron' in 'deeply bronzed', 'ungs' in a German sentence, 'Log' in Logtown). It stays below the line when that word opens the phrase as subject, NP head or first modifier after a determiner ('Turkish soldiers crossed the river', 'the medieval castle', 'the Turkish origin of the custom'), after scalar modifiers ('very/more/typical Scandinavian design'), as a direct object ('sent the full race specifications'), as a bare participle ('came back bronzed'), when a foreign word is only quoted as a metalinguistic example in English ('the German word ernährungsphysiologisch'), in verbless catalogue phrases ('Textile of Turkish origin, seventeenth century'), in plain prose, and for ordinary quality adjectives (obscure, local, common, theatrical, aristocratic) even in the same 'of' frame; a derivation adjective like volcanic or monastic also stays below it with a bare pronoun subject ('He was of volcanic origin', 'It was of volcanic origin') and reaches the line only when the subject is a full definite NP whose wording is topically related ('The monks' diet was of monastic origin', 'The soil in the lower field is of volcanic origin').
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 21:49 | [20261210T214941Z](Qwen--Qwen2.5-0.5B-L8-N2212-negative-20261210T214941Z), revises [20261027T000555Z](Qwen--Qwen2.5-0.5B-L8-N2212-negative-20261027T000555Z) | review | VERIFIED | 0.88 | 0.11 | Retrospective and broad: plain prose and bare short sentences stay in the weak band... |
 | 2026-10-27 00:05 | [20261027T000555Z](Qwen--Qwen2.5-0.5B-L8-N2212-negative-20261027T000555Z), revises [20261025T182022Z](Qwen--Qwen2.5-0.5B-L8-N2212-negative-20261025T182022Z) | review | REJECTED (self-reviewed) | 0.55 | 0.7 | Retrospective, default-on dial for locally coherent English-text continuation: the... |
 | 2026-10-25 18:20 | [20261025T182022Z](Qwen--Qwen2.5-0.5B-L8-N2212-negative-20261025T182022Z) | review | REJECTED (self-reviewed) | 0.50 | 0.7 | Retrospective detector for a peak token that completes a tight local unit with the... |
 

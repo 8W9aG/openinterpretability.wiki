@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-20)
+**Latest status:** NEEDS_REVISION (2026-12-10)
 
 > Fires retrospectively when the current token is a masculine third-person pronoun (he/He/his/His) referring to a male person in the surrounding discourse, or the final subtoken of a male proper name or male-associated title. The same leading-space ' he' surface form also triggers word-internally (e.g. heirloom -> he + irloom) as a token-shape false positive.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 18:44 | [20261210T184405Z](openai-community--gpt2-L7-N79-positive-20261210T184405Z) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.73 | 0.11 | Fires retrospectively when the current token is a masculine third-person pronoun... |
 | 2026-11-20 16:45 | [20261120T164548Z](openai-community--gpt2-L7-N79-positive-20261120T164548Z) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.73 | 0.10 | Fires retrospectively when the current token is a masculine third-person pronoun... |
 | 2026-11-07 05:45 | [20261107T054535Z](openai-community--gpt2-L7-N79-positive-20261107T054535Z) | review | NEEDS_REVISION (self-reviewed) | 0.73 | 0.8 | Fires retrospectively when the current token is a masculine third-person pronoun... |
 
