@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-12-11)
+**Latest status:** NEEDS_REVISION (2026-12-12)
 
-> Broad, cumulative and retrospective: over roughly the last 40 tokens it sums weighted relational markers and fires when a finite clause, list/table/contact/recipe frame, or assignment frame contains at least two counted elements — verb-attached spatial/contrastive/partitive PPs (against, between, through, under, by, behind, on, from, during, of after a plural/type noun, de/sobre/del), a coordinator/sequencer (and, then, y), a directional particle (home, aside), or a list separator (:, |, @, →, =, newline, commas between quantity-unit pairs). It stays below the line on a single static locative or noun-complement PP (under the table, of distant thunder, across the lake, on the wire above the field), a temporal before/until clause, German stacked PPs, bare noun headings, arithmetic code with single-letter variables, and non-finite participial series without finite coordination; a lone counted preposition is only weak (0.25–0.40).
+> Broad, retrospective English relational/clause-complexity accumulator: it is weakly active across ordinary English prose when the current clause or clause fragment contains at least one contentful relational link—a preposition joining two concrete/specific NPs ('at the plant', 'of the sky', 'with her mother', 'after the long walk'), a nominal coordinator/list ('chairs, tables, and lamps', 'tires and the lights', 'between the couch and the wall'), a parenthetical/participial or quoted label, a comparative/adversarial 'against', or an assignment/arrow/table separator—and it climbs with the number and length of such links, so multi-link paragraphs and structured lines are strong. It stays at or below the line on bare intransitive or predicate/adjective coordination ('laughed and clapped', 'old and rusty gate'), spatial-contact 'against' with a single locative ('leaned against the shed', 'stood against the wall'), partitive/fixed 'of' ('a cup of tea', 'thought of the answer'), a single proper-place locative plus purpose infinitive ('met him in Geneva to review'), abstract nominalization/passive chains with instrumental 'with' ('report of the committee with the revised budget was released'), single-line code comments with only a path/'of options', and most non-English prose (German, Portuguese, French), though a Spanish definite-article/coordinated clause can sit in the weak band.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-12 00:07 | [20261212T000755Z](EleutherAI--pythia-70m-L3-N1680-positive-20261212T000755Z), revises [20261211T211202Z](EleutherAI--pythia-70m-L3-N1680-positive-20261211T211202Z) | review | NEEDS_REVISION | 0.82 | 0.11 | Broad, retrospective English relational/clause-complexity accumulator: it is weakly... |
 | 2026-12-11 21:12 | [20261211T211202Z](EleutherAI--pythia-70m-L3-N1680-positive-20261211T211202Z), revises [20261211T204611Z](EleutherAI--pythia-70m-L3-N1680-positive-20261211T204611Z) | review | REJECTED | 0.57 | 0.11 | Broad, cumulative and retrospective: over roughly the last 40 tokens it sums weighted... |
 | 2026-12-11 20:46 | [20261211T204611Z](EleutherAI--pythia-70m-L3-N1680-positive-20261211T204611Z) | review | REJECTED | 0.57 | 0.11 | Broad, slow and retrospective: it is a dial on how much explicit... |
 

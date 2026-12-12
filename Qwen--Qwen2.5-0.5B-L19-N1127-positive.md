@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-11-05)
+**Latest status:** REJECTED (2026-12-11)
 
 > L19/N1127+ is a familiarity detector for formulaic web text: it fires while the model reads a span it has stored verbatim from pretraining - site titles, taglines, footers, disclaimers, citation/attribution lines and famous quotations (NASA APOD's 'Discover the cosmos!', British History Online's 'A History of the County of <name>: Volume <n>', the Library of Congress 'Search America's historic newspaper pages from 1789-1924 ...' blurb, hypermail archive footers, 'Published on PsychCentral.com. All rights reserved.', 'First in war, first in peace, and first in the hearts of his countrymen') - and peaks on one token inside that span, usually the closing punctuation or a name/number token in it. Novel prose of any register, and even a one-word paraphrase of a stored formula ('Search Canada's ...', 'Discover the universe!', '...: Part 2'), leaves it below a tenth of its 8.5 scale; its write merely closes the clause (it suppresses comma-initial continuations such as ',', ',the', ',a' and promotes quote-plus-newline tokens), and zeroing it barely moves the next-token distribution, so the pole is retrospective.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-11 22:19 | [20261211T221933Z](Qwen--Qwen2.5-0.5B-L19-N1127-positive-20261211T221933Z) | reevaluation | REJECTED | 0.57 | 0.11 | L19/N1127+ is a familiarity detector for formulaic web text: it fires while the model... |
 | 2026-11-05 05:09 | [20261105T050926Z](Qwen--Qwen2.5-0.5B-L19-N1127-positive-20261105T050926Z) | review | REJECTED | 0.57 | 0.8 | L19/N1127+ is a familiarity detector for formulaic web text: it fires while the model... |
 | 2026-11-01 23:37 | [20261101T233742Z](Qwen--Qwen2.5-0.5B-L19-N1127-positive-20261101T233742Z) | review | REJECTED (self-reviewed) | 0.57 | 0.8 | L19/N1127+ is a familiarity detector for formulaic web text: it fires while the model... |
 
