@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-11-30)
+**Latest status:** NEEDS_REVISION (2026-12-13)
 
-> In English prose, fires on the tokens that follow a mention of a plural group of people or animals in the current or previous clause (a plural animate noun such as 'soldiers', 'children', 'wolves', 'doctors', two coordinated people 'the player and coach', or 'they/them/their' for such a group), whether that group is subject or object; it rises through the rest of the clause and peaks (about 0.4-0.8 of max) on clause continuations such as 'and/but/while/than', the next 'the', a resumptive 'they/their/them', or the first word of the next sentence, not on the group noun itself. With the group made singular ('the soldier', 'he/she/it') or first/second person ('we', 'you', 'our team'), or with only inanimate plurals ('books', 'boxes', 'prices', 'tables'), every token stays below about a fifth to a third of max (sentence-final periods sit near 0.16).
+> In English prose this unit is active on clauses that refer to a plurality: a plural noun of people or animals anywhere in the main clause ('the men/children/dogs'), any concrete plural noun that is the clause's subject or sits in a prepositional phrase ('the rocks/boxes/cities'), a bare third-person plural pronoun ('they/their/them'), a collective person noun ('the team/staff/police'), or two coordinated people ('the boy and the girl'). A plural subject or a bare 'they/their/them' is already in the weak band (0.25-0.45 of max), and the unit becomes strong (0.45-0.9) when the clause continues past the plural through the resumptive 'they', a clause-linking 'and/but/while' or a following predicate; it stays below the line (0.13-0.24) when the current main clause has only singular uncoordinated referents (a coordination of singular inanimate nouns like 'the box and the table' does not count), when the only plural sits in an earlier sentence, for abstract or mass plurals ('results', 'data', 'problems'), for quantifier-indefinite plurals in short clauses ('many/several/three people attended'), for plural nouns that are only direct objects of a transitive verb with no continuation ('packed the boxes', 'wrote the articles', 'studied the results') or that sit inside a subordinate relative clause, and in code.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-13 13:53 | [20261213T135309Z](EleutherAI--pythia-70m-L5-N121-positive-20261213T135309Z) | review | NEEDS_REVISION | 0.78 | 0.12 | In English prose this unit is active on clauses that refer to a plurality: a plural... |
 | 2026-11-30 00:36 | [20261130T003634Z](EleutherAI--pythia-70m-L5-N121-positive-20261130T003634Z), revises [20261130T001859Z](EleutherAI--pythia-70m-L5-N121-positive-20261130T001859Z) | review | VERIFIED | 0.82 | 0.10 | In English prose, fires on the tokens that follow a mention of a plural group of... |
 | 2026-11-30 00:18 | [20261130T001859Z](EleutherAI--pythia-70m-L5-N121-positive-20261130T001859Z) | review | NEEDS_REVISION | 0.89 | 0.10 | In English prose, fires while the current clause's subject is a third-person plural... |
 

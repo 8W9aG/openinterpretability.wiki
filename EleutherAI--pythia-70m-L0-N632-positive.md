@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-12-12)
+**Latest status:** VERIFIED (2026-12-13)
 
 > General rule: N632+ is a layer-0, purely retrospective, context-free token-identity detector (100% of attribution on the peak token, single-token replacement rho=+1.00, ablation KL=3.1e-4), so a text is ACTIVE exactly when at least one of its tokens falls in this unit's fixed positive slice, and quiet only when no token does. The slice is a very wide register/orthography band, not a short word list: strongest are fused closing bracket-and-quote runs ('()));', '\"));', "'));", '\");') and the bare token 'set' (0.7-1.0); next come multi-character whitespace/indent runs such as '\n\n\n' (0.26-0.35, while a single space is not); then a broad tail that runs from formal Latinate content words (behaviour .99, domain .83, operating .83, spontaneously .88, experiment .81, language .80, refused .73, machine .62, service .39) through the American spelling ' behavior' (.46) and ordinary capitalized content words like ' Clear' (.49), all the way down to everyday content vocabulary and foreign or code subword pieces (' shop' .50, near .40, slept .26, treatments .27, ' muy' .39, 'imiento' .45, ' vo' .49, ' entre' .27, 'junit' .37, ' ER' inside TODDLER .37). Because a text takes the max over its tokens and that tail is wide, ordinary sentences and 40-70-word narrative paragraphs usually cross the line on one everyday content word, and a long paragraph is quiet only by luck (measured long prose peaked .13-.26). A text stays quiet only when every token lies in the measured quiet subclass (house .21, decision .21, glass .21, trap .11, brown .02, function/array/strings/returns 0.00, 'vement' .24, 'ße' .20, 'asser' .16) or is a function word, determiner, bare single punctuation, digit, or one of the lens-suppressed tokens (clothing/consumer nouns and web/translation identifiers: ' shirt', ' jacket', ' sleeves', ' Marathon', 'href', 'msgstr', ' commem', 'doibase', all 0.00-0.03).
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-13 03:55 | [20261213T035546Z](EleutherAI--pythia-70m-L0-N632-positive-20261213T035546Z), revises [20261212T035159Z](EleutherAI--pythia-70m-L0-N632-positive-20261212T035159Z) | reevaluation | VERIFIED | 0.92 | 0.12 | General rule: N632+ is a layer-0, purely retrospective, context-free token-identity... |
 | 2026-12-12 04:02 | [20261212T040240Z](EleutherAI--pythia-70m-L0-N632-positive-20261212T040240Z), revises [20261212T035159Z](EleutherAI--pythia-70m-L0-N632-positive-20261212T035159Z) | review | VERIFIED | 0.92 | 0.11 | General rule: N632+ is a layer-0, purely retrospective, context-free token-identity... |
 | 2026-12-12 03:51 | [20261212T035159Z](EleutherAI--pythia-70m-L0-N632-positive-20261212T035159Z), revises [20261212T033815Z](EleutherAI--pythia-70m-L0-N632-positive-20261212T033815Z) | review | NEEDS_REVISION | 0.67 | 0.11 | This is a broad, retrospective, context-free layer-0 token-identity detector:... |
 | 2026-12-12 03:38 | [20261212T033815Z](EleutherAI--pythia-70m-L0-N632-positive-20261212T033815Z) | review | NEEDS_REVISION | 1.00 | 0.11 | General rule: activation is set by the current token alone (layer 0, retrospective;... |

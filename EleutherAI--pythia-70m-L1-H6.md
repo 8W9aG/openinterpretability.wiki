@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-12-03)
+**Latest status:** VERIFIED (2026-12-13)
 
-> Broad retrospective copy/continuation head: at each ordinary content word it attends back to one earlier word, usually 1-3 tokens back to a function word such as that/it/so (weight 0.95-0.99) and sometimes 10-40 tokens back to a topic word such as baseball or Tottenham, and re-emits it (OV copy score +0.44). Strength is |W_O(z - mean z)| with active line ~0.76 (0.25 of max 3.04), so almost any 8+ token ordinary English prose is active (typically 0.8-2.0, strong 2.5-3.0 on demonstrative-that plus time/place noun like that point/moment/day, it/there plus be plus evaluative adjective like it is evident/desirable/true, and $/math-delimiter or sports-topic words), while only bare comma-separated digit lists with no letters stay inactive (~0.0-0.4).
+> Broad retrospective copy head: at a content word it attends almost entirely (weight 0.9-0.99) to one earlier token and re-emits that token's centered value, so it fires on the token after a pointer rather than on the pointer itself (the ' that'/' it' token is quiet). It is strong (0.6-1.0 in a sentence, up to 3.0 in long context) when that attended token is a referring pointer - the demonstrative ' that'/'That' before a noun or "'s", ' it' after a copula, or ' so' - and it is weakly active (typically 0.3-0.6, also above the line) on any other natural-language text of a few tokens that contains an ordinary word, including plain prose with no pointer, non-English prose and code-like text; swapping the demonstrative for 'the'/'a' at the same position drops the peak by 0.25-0.55 of max. Texts made only of isolated single letters (e.g. 'a b c d e f g h' or 'q w e r t y'), short number lists (e.g. '9 8 7 6 5 4 3 2 1 0' or '12 34 56 78 90') or bare punctuation stay inactive at 0.0-0.25; a bracketed symbol list such as '{} [] () ; : , .' and a long spaced number list such as '1 2 3 4 5 6 7 8 9 10 11 12' are the exception and fire at 0.26-0.28, and a few short expository corpus windows land at 0.10-0.25 on no particular pattern.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-13 05:27 | [20261213T052716Z](EleutherAI--pythia-70m-L1-H6-20261213T052716Z) | review | VERIFIED | 0.97 | 0.12 | Broad retrospective copy head: at a content word it attends almost entirely (weight... |
 | 2026-12-03 04:44 | [20261203T044415Z](EleutherAI--pythia-70m-L1-H6-20261203T044415Z), revises [20261203T043508Z](EleutherAI--pythia-70m-L1-H6-20261203T043508Z) | review | VERIFIED | 1.00 | 0.10 | Broad retrospective copy/continuation head: at each ordinary content word it attends... |
 | 2026-12-03 04:35 | [20261203T043508Z](EleutherAI--pythia-70m-L1-H6-20261203T043508Z), revises [20261203T010258Z](EleutherAI--pythia-70m-L1-H6-20261203T010258Z) | review | REJECTED | 0.53 | 0.10 | Peaks retrospectively on the shell word that encapsulates the preceding clause via a... |
 | 2026-12-03 01:02 | [20261203T010258Z](EleutherAI--pythia-70m-L1-H6-20261203T010258Z) | review | REJECTED | 0.55 | 0.10 | Broad retrospective attention head: at each position it attends almost entirely to a... |

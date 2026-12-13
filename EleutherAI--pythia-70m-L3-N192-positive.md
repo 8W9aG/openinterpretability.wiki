@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-12-11)
+**Latest status:** VERIFIED (2026-12-13)
 
 > Broad (about 4% of tokens), retrospective, graded phrase-boundary detector: it fires at the token that closes a *specific* word — the final piece of a tokenizer-split or hyphenated rare word ('butternut'→'ut', 'rye'→'ye', 'tulips'→'ips', 'asbestos-containing'→'containing', byte pieces of Hebrew/Arabic/Tamil/Hindi) and at a content word or relator (of, for, beside, above, over, outside, that, mat) inside a concrete descriptive, locative or technical phrase ('a small clinic', 'the charging station', 'on the mat', 'on the counter', 'for an hour', 'over the lazy dog', 'ran outside', 'Diseases of the lung', 'in the hope that'); its small write is toward whitespace/line-break runs and away from word-continuation pieces, but the ablation shows it is retrospective — it marks a boundary just passed rather than predicting the next word. So any English sentence carrying one concrete prepositional or attributive phrase (including ordinary narrative like 'jumps over the lazy dog' 0.49 or 'ran outside into the yard' 0.39) reaches the weak band 0.25–0.50, at or just above the line, and should be called active; it stays clearly below on generic bare plurals ('samples', 'wells', 'varieties', 'bases', 'promastigotes'), on boundaries into highly predictable complements in plain procedural sentences ('salt in a bowl', 'the pot on the fire', 'the plums on the table'), on lexicalised hyphenated compounds ('state-of-the-art' 0.06), on short sentences with no specific detail (0.00–0.15), and on German/French/Spanish/Russian/Japanese prose and source code.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-13 03:28 | [20261213T032853Z](EleutherAI--pythia-70m-L3-N192-positive-20261213T032853Z), revises [20261211T055054Z](EleutherAI--pythia-70m-L3-N192-positive-20261211T055054Z) | reevaluation | VERIFIED | 0.78 | 0.12 | Broad (about 4% of tokens), retrospective, graded phrase-boundary detector: it fires... |
 | 2026-12-11 06:09 | [20261211T060902Z](EleutherAI--pythia-70m-L3-N192-positive-20261211T060902Z), revises [20261211T055054Z](EleutherAI--pythia-70m-L3-N192-positive-20261211T055054Z) | review | VERIFIED | 0.78 | 0.11 | Broad (about 4% of tokens), retrospective, graded phrase-boundary detector: it fires... |
 | 2026-12-11 05:50 | [20261211T055054Z](EleutherAI--pythia-70m-L3-N192-positive-20261211T055054Z) | review | NEEDS_REVISION | 0.72 | 0.11 | A broad, graded word-boundary/whitespace-formatting pole: it peaks on the last token... |
 
