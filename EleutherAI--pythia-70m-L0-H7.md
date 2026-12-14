@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-11-23)
+**Latest status:** NEEDS_REVISION (2026-12-13)
 
-> Pythia-70m L0/H7 is a previous-token value-writer: at each position it puts 0.9-1.0 of its attention on the token before it exactly where the two tokens form a tight unit - the next piece of a word split across tokens ('ining' after 'Kal', 'ives' after 'Object', 'oro' after ' lav', 'Parser' after 'Argument', 'anges' after ' or'), a CJK/Arabic UTF-8 byte fragment, or a familiar collocation (' as' after ' such', ' settings' after ' cookie', ' Kong' after ' Hong') - and writes that previous token's value forward, so its strength is that attention weight times how far the previous token's value write sits from the head's mean write (5.1 for ' such', 5.0 for ' cookie', 5.1 for ' Object', against a vocabulary median of 3.1 and 0.6-0.8 for 'the', 'of', 'and', 'a', 'with', 'for', 'this', 'his', 'her'). Peaks of 2.2-3.9 (max 3.95) therefore need both a concentrated pair and a content-like previous token: 'cookie settings' and 'Hong Kong' read 3.9 and 2.2 while 'garden settings', 'cookie page', 'such settings' and 'the schools' read 0.0-0.5, and the highest-frequency function words contribute almost nothing even at attention 0.5-0.98; plain prose is active-weak (8 of 12 plain sentences peaked 1.0-2.5, just over the 0.99 line), most often at the second token after a content-like opener ('He', 'We', 'She', 'Our') or at a word-internal piece, while predicted inactive (peak below 0.25 in every measured case) are comma-separated lists of one-token integers (5/5, max 0.18) and strings built only from the highest-frequency function words ('The of it was and to a in that he she they we.' 0.17, 'The of and to a in was it that he she they we.' 0.00).
+> Layer-0 head H7 is a broad previous-token value-copy head: it attends mainly to the immediately preceding token and writes its value forward, so it is strong at the right-hand member of a tight local unit—word-internal/byte fragments (Detect|ives, sett|les, pear|s, Greek τα, allclasses_|navbar), fixed function-word/lexical collocations (such as, more than, do it, brown fox, in 1998, National Register of Historic Places, Welcome back, slept under), and finite past-tense predicates after their subject (rain fell, wind blew, sun set, neighbor painted, She folded). It is broad and active-weak on ordinary prose at these contentful continuations, but stays below the line when the peak token is a high-frequency particle/preposition after a verb or noun (sat down, rolled by, flows through, water in, lemma about), a common noun inside a nominal phrase (red ball, Monday morning, on paper, the garden), an -ing participle (using), or a list of integers/determiners.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-13 23:42 | [20261213T234224Z](EleutherAI--pythia-70m-L0-H7-20261213T234224Z) | review | NEEDS_REVISION | 0.71 | 0.12 | Layer-0 head H7 is a broad previous-token value-copy head: it attends mainly to the... |
 | 2026-11-23 20:43 | [20261123T204313Z](EleutherAI--pythia-70m-L0-H7-20261123T204313Z) | review | NEEDS_REVISION (self-reviewed) | 0.78 | 0.10 | Pythia-70m L0/H7 is a previous-token value-writer: at each position it puts 0.9-1.0 of... |
 | 2026-11-18 02:35 | [20261118T023546Z](EleutherAI--pythia-70m-L0-H7-20261118T023546Z) | review | VERIFIED | 1.00 | 0.10 | Previous-token copy head that fires when the current token continues a tight... |
 

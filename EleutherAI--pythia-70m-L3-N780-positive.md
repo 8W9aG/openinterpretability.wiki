@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-11)
+**Latest status:** NEEDS_REVISION (2026-12-13)
 
-> Broad, retrospective 'concrete/specific natural-language prose is continuing' dial. It is weakly active across ordinary prose and becomes strong (0.4-1.7) at a syntactic boundary or continuation token—comma, contrastive/additive connective/focus particle (but, too), locative/temporal preposition (at, within, dans), numeral/date, content-word onset, or line-start label—when the surrounding span carries concrete specifics (dates, numbers, names, technical terms, physical objects/events) or is a parallel/templatic frame with a focus particle; it stays below 0.25 on short generic abstract contrasts, bare noun lists, bare code, non-English generic label cards, repeated static fact templates without a focus/boundary trigger, and position-0 labels.
+> Broad, retrospective 'an English clause/phrase relation is being elaborated and the text must keep going' dial: weakly active across ordinary English prose, it clears the line at a comma/colon/semicolon, at a contrast/coordination connective ('but', 'and' before a predicate, 'although', 'whenever', 'with'), at an adjunct/locative/temporal preposition ('at', 'within', 'from', 'under', 'among'), at a date/numeral inside such a clause ('in 1987'), or at a relational/technical content word opening or heading the next dependent phrase ('allocation of', 'administrative fee', 'leadership style', 'torn ear', sentence-initial 'Mix the...'), especially when a following complement, relative/participial clause, or list makes the relation span more than a local phrase; it also weakly clears on a code statement-closing '];' after a multi-item literal. It stays below the line on non-English text, on slot-filling/structured formats (field:value cards, JSON, HTML, pipe tables, bare enumerations), on archaic legal boilerplate, and on short single-clause or minimally coordinated narrative/action sentences whose peak is a plain common content word or auxiliary with no such open relation ('cracked leather boot', 'counted the coins', 'the wheel above the sluice', 'might have been apples'), even when a year, a bare 'and', or a local preposition is present.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-13 22:33 | [20261213T223322Z](EleutherAI--pythia-70m-L3-N780-positive-20261213T223322Z) | review | NEEDS_REVISION | 0.60 | 0.12 | Broad, retrospective 'an English clause/phrase relation is being elaborated and the... |
 | 2026-12-11 14:10 | [20261211T141043Z](EleutherAI--pythia-70m-L3-N780-positive-20261211T141043Z), revises [20261211T134942Z](EleutherAI--pythia-70m-L3-N780-positive-20261211T134942Z) | review | NEEDS_REVISION | 0.66 | 0.11 | Broad, retrospective 'concrete/specific natural-language prose is continuing' dial. It... |
 | 2026-12-11 13:49 | [20261211T134942Z](EleutherAI--pythia-70m-L3-N780-positive-20261211T134942Z), revises [20261211T132733Z](EleutherAI--pythia-70m-L3-N780-positive-20261211T132733Z) | review | NEEDS_REVISION | 0.60 | 0.11 | Broad, retrospective 'the connected text keeps going' dial rather than a token-class... |
 | 2026-12-11 13:27 | [20261211T132733Z](EleutherAI--pythia-70m-L3-N780-positive-20261211T132733Z) | review | NEEDS_REVISION | 0.78 | 0.11 | Broad, retrospective 'the next token is genuinely uncertain here' unit: driven mostly... |

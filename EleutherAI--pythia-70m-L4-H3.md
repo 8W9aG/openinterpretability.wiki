@@ -2,14 +2,16 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-12-05)
+**Latest status:** NEEDS_REVISION (2026-12-14)
 
-> Broad separator-copy head: at its peaks it attends near-exclusively to one earlier non-word character token and copies a separator-like write, so it is silent on ordinary text and fires when the text contains a non-standard separator character. Plain ASCII prose (letters, spaces, commas, periods, semicolons, parentheses, straight quotes, ordinary hyphens, colons, plain line breaks) is inactive (0.00-0.17 of max), while one non-standard separator makes the text active with strength scaling by the character's rarity: non-breaking/typographic hyphens U+2010 '‐' and U+2011 '‑' 0.63-0.85, lone high-byte/mojibake sequences such as 'â€™' 0.57, '§' 0.45, en dash '–' 0.41-0.48, em dash '—' 0.27-0.40, backslash 0.47, '&' 0.40, '#' 0.36, '%' 0.30, ellipsis '…' 0.27; ASCII formatting such as parentheses, '##' headers, colon lists and normal code stays at 0.00-0.18, and comment/code and rare-script byte text sit in the weak 0.25-0.4 band.
+> Broad retrospective single-token copier: at peak the head puts nearly all its attention weight on one earlier token and writes a copy-like vector, so strength mostly reflects how unusual or 'structural' the attended token is, while the token the peak is measured on can be an ordinary word or subword — peaks land on ' as', ' in', ' and', 'ty' or a bare comma when a rare or mark-like token is what is attended. Top band (0.5 up to the 1.0 max): the window contains a rare glyph or byte run — mojibake/escape bytes, an acute or spacing accent, emoji, box-drawing '┌│└', arrows '→', math '∑ ∫ ∂', units '°C µg', '>>', fused code punctuation '();' '=>' — or the shredded byte tokens of Armenian, Khmer, Amharic, Chinese or Japanese. Middle band (0.25-0.55): digits and decimal runs ('1998', '297,000', '12.5'), abbreviation/dot clusters ('LICENSE_1_0.txt'), em dashes, hashtags, tight HTML tags ('<p>'), long code identifiers and operators ('def compute_total', 'x =>', 'public int'), and short factual clauses built on commas, a coordinating ' and' or a plain preposition, which is why 'In 1998, the committee met in Geneva to review the report.' reaches 0.43 on ' in'. Quiet (0.00-0.20): short clean alphabetical prose, long running prose with no digits or list marks, Arabic, Cyrillic, Greek, French, Georgian and Tibetan, well-formed attribute-heavy HTML, simple short code and hex digests.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-14 04:45 | [20261214T044519Z](EleutherAI--pythia-70m-L4-H3-20261214T044519Z), revises [20261214T043421Z](EleutherAI--pythia-70m-L4-H3-20261214T043421Z) | review | NEEDS_REVISION | 0.72 | 0.12 | Broad retrospective single-token copier: at peak the head puts nearly all its... |
+| 2026-12-14 04:34 | [20261214T043421Z](EleutherAI--pythia-70m-L4-H3-20261214T043421Z) | review | NEEDS_REVISION | 0.91 | 0.12 | Retrospective rare-format/anchor copier: at peak it attends near-exclusively to one... |
 | 2026-12-05 22:59 | [20261205T225915Z](EleutherAI--pythia-70m-L4-H3-20261205T225915Z) | review | VERIFIED | 0.78 | 0.11 | Broad separator-copy head: at its peaks it attends near-exclusively to one earlier... |
 | 2026-11-21 18:18 | [20261121T181836Z](EleutherAI--pythia-70m-L4-H3-20261121T181836Z) | review | VERIFIED (self-reviewed) | 0.76 | 0.10 | Retrospective structural-span-retrieval head: it fires on tokens that continue,... |
 
