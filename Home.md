@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **8832** · units: **4939** · NEEDS_REVISION: 4681 · REJECTED: 1852 · VERIFIED: 2299
+Experiments: **8836** · units: **4941** · NEEDS_REVISION: 4683 · REJECTED: 1852 · VERIFIED: 2301
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -273,6 +273,10 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-14](Qwen--Qwen2.5-0.5B-L18-N1537-positive-20261214T211200Z) | [Qwen/Qwen2.5-0.5B L18/N1537+](Qwen--Qwen2.5-0.5B-L18-N1537-positive) | review | NEEDS_REVISION | 0.60 | L18/N1537+ is a lookahead feature for an opening quotation mark: it fires on the token... |
+| [2026-12-14](EleutherAI--pythia-70m-L0-N777-positive-20261214T210607Z) | [EleutherAI/pythia-70m L0/N777+](EleutherAI--pythia-70m-L0-N777-positive) | reevaluation | NEEDS_REVISION | 0.71 | Retrospective, context-blind layer-0 token-identity detector for one... |
+| [2026-12-14](openai-community--gpt2-L6-N138-positive-20261214T172015Z) | [openai-community/gpt2 L6/N138+](openai-community--gpt2-L6-N138-positive) | review | VERIFIED (self-reviewed) | 1.00 | The pole is retrospective and attitudinal and interpersonal. It fires strongest on meeting and... |
+| [2026-12-14](openai-community--gpt2-L4-N744-positive-20261214T112732Z) | [openai-community/gpt2 L4/N744+](openai-community--gpt2-L4-N744-positive) | review | VERIFIED (self-reviewed) | 1.00 | The pole is broad and retrospective. It fires strongest on a named person or character in... |
 | [2026-12-14](openai-community--gpt2-L6-N1597-positive-20261214T052345Z) | [openai-community/gpt2 L6/N1597+](openai-community--gpt2-L6-N1597-positive) | review | VERIFIED (self-reviewed) | 1.00 | The pole fires retrospectively at the onset of the second or a later member of a pair, list or... |
 | [2026-12-14](EleutherAI--pythia-70m-L4-H3-20261214T044519Z) | [EleutherAI/pythia-70m L4/H3](EleutherAI--pythia-70m-L4-H3) | review | NEEDS_REVISION | 0.72 | Broad retrospective single-token copier: at peak the head puts nearly all its attention weight... |
 | [2026-12-14](EleutherAI--pythia-70m-L4-H3-20261214T043421Z) | [EleutherAI/pythia-70m L4/H3](EleutherAI--pythia-70m-L4-H3) | review | NEEDS_REVISION | 0.91 | Retrospective rare-format/anchor copier: at peak it attends near-exclusively to one... |

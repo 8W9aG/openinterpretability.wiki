@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-11)
+**Latest status:** NEEDS_REVISION (2026-12-14)
 
 > Retrospective, context-blind layer-0 token-identity detector for one marked-orthography/foreign-lexical embedding direction: activation is set by the current token alone (100% attribution on the peak token). Strong on non-ASCII letter, currency and script pieces such as ö, ü, €, نا, ب, ως and hier, and on a sparse English/foreign embedding tail whose tokens sit on the same direction: sum, dollars, euros, square, there, bring, html, and split-off foreign pieces such as bek, ac and E. It stays below the line on whole high-frequency function words and ordinary content words not on this direction (die, dans, from, across, total, spring, scar, lie), on the prefix Hind, and on Cyrillic pieces such as аб, so it is not simply 'any non-Latin script' or 'any money word'.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-14 21:06 | [20261214T210607Z](EleutherAI--pythia-70m-L0-N777-positive-20261214T210607Z), revises [20261211T134251Z](EleutherAI--pythia-70m-L0-N777-positive-20261211T134251Z) | reevaluation | NEEDS_REVISION | 0.71 | 0.12 | Retrospective, context-blind layer-0 token-identity detector for one... |
 | 2026-12-11 14:03 | [20261211T140302Z](EleutherAI--pythia-70m-L0-N777-positive-20261211T140302Z), revises [20261211T134251Z](EleutherAI--pythia-70m-L0-N777-positive-20261211T134251Z) | review | NEEDS_REVISION | 0.71 | 0.11 | Retrospective, context-blind layer-0 token-identity detector for one... |
 | 2026-12-11 13:42 | [20261211T134251Z](EleutherAI--pythia-70m-L0-N777-positive-20261211T134251Z), revises [20261211T132922Z](EleutherAI--pythia-70m-L0-N777-positive-20261211T132922Z) | review | NEEDS_REVISION | 0.69 | 0.11 | General rule: this is a layer-0 token-identity detector for a family of... |
 | 2026-12-11 13:29 | [20261211T132922Z](EleutherAI--pythia-70m-L0-N777-positive-20261211T132922Z) | review | NEEDS_REVISION | 0.90 | 0.11 | At layer 0 this is a token-identity dial for a rare-orthography/foreign-token... |
