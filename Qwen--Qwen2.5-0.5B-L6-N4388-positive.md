@@ -4,12 +4,13 @@
 
 **Latest status:** VERIFIED (2026-12-08)
 
-> Retrospective and word-specific: the pole fires on a short attested family of word-final inflectional pieces belonging to particular inflected forms, not on the ending class in general - '-ты' of 'Варианты', '-ки' of 'проверки' and 'строки', '-ienia' of 'uruchomienia', '-ения' of 'исследования', '-ены' of the plural participles 'проверены' and 'построены', the plural '-ы' of 'описаны'/'методы', '-icy' of 'pracownicy', '-ί' of 'γνωστοί', the German 3rd-person-plural preterite '-ierten' ('diskutierten', 'propagierten'), the identifier tail '-aves' inside 'it_behaves_like', and the phrase 'attacks on' (weak, peak on ' on'). The same endings on other stems do not fire ('строения', 'urządzenia', 'ученики', 'завершены', 'написаны', 'изучены', 'propagierte', singular '-iert', '-mente' and '-ally' adverbs), nor do ordinary whole words, single-letter Cyrillic pieces, derivational English endings ('-ness', '-ization', '-able'), or prepositions after ordinary nouns, with only the two measured English boundary cases 'gave books to the students' (peak ' to', 0.28) and 'barked loudly in the small yard' (peak ' in', 0.28) crossing the line.
+> Fires retrospectively on a multi-character, word-final BPE piece that closes a longer stem (Russian 'обы', 'ы', 'ены', 'ами', 'ется'; Polish 'ienia'; English 'ones', 'atically', 'aves', 'ados', 'jumps' as one token piece; Greek 'ί', 'ς'; German 'ierten'; Hebrew 'ים'). Peak is 38% self-attributed, kurtosis 3.6 with 0% Jacobian-lens agreement and heterogeneous following tokens, so it summarises the closing of a long word rather than preparing an upcoming token; length-composition of the tokenizer piece, not word meaning or language, sets the strength (sposoby 1.10 > spoc 0.18; 'uruchomienia' 0.60 > 'uruchom' 0.10).
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 17:44 | [20261208T174419Z](Qwen--Qwen2.5-0.5B-L6-N4388-positive-20261208T174419Z) | review | VERIFIED (self-reviewed) | 0.79 | 0.11 | Fires retrospectively on a multi-character, word-final BPE piece that closes a longer... |
 | 2026-12-08 12:03 | [20261208T120344Z](Qwen--Qwen2.5-0.5B-L6-N4388-positive-20261208T120344Z), revises [20261208T112943Z](Qwen--Qwen2.5-0.5B-L6-N4388-positive-20261208T112943Z) | review | VERIFIED | 0.78 | 0.11 | Retrospective and word-specific: the pole fires on a short attested family of... |
 | 2026-12-08 11:29 | [20261208T112943Z](Qwen--Qwen2.5-0.5B-L6-N4388-positive-20261208T112943Z) | review | NEEDS_REVISION | 0.67 | 0.11 | Retrospective word-final inflection detector: the pole fires on the last sub-token of... |
 
