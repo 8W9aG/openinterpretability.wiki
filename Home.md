@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **8836** · units: **4941** · NEEDS_REVISION: 4683 · REJECTED: 1852 · VERIFIED: 2301
+Experiments: **8837** · units: **4942** · NEEDS_REVISION: 4683 · REJECTED: 1852 · VERIFIED: 2302
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -273,6 +273,7 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-14](openai-community--gpt2-L7-N355-positive-20261214T232446Z) | [openai-community/gpt2 L7/N355+](openai-community--gpt2-L7-N355-positive) | review | VERIFIED (self-reviewed) | 1.00 | Broad and retrospective. The pole fires strongest on a big, huge, large, enormous or massive... |
 | [2026-12-14](Qwen--Qwen2.5-0.5B-L18-N1537-positive-20261214T211200Z) | [Qwen/Qwen2.5-0.5B L18/N1537+](Qwen--Qwen2.5-0.5B-L18-N1537-positive) | review | NEEDS_REVISION | 0.60 | L18/N1537+ is a lookahead feature for an opening quotation mark: it fires on the token... |
 | [2026-12-14](EleutherAI--pythia-70m-L0-N777-positive-20261214T210607Z) | [EleutherAI/pythia-70m L0/N777+](EleutherAI--pythia-70m-L0-N777-positive) | reevaluation | NEEDS_REVISION | 0.71 | Retrospective, context-blind layer-0 token-identity detector for one... |
 | [2026-12-14](openai-community--gpt2-L6-N138-positive-20261214T172015Z) | [openai-community/gpt2 L6/N138+](openai-community--gpt2-L6-N138-positive) | review | VERIFIED (self-reviewed) | 1.00 | The pole is retrospective and attitudinal and interpersonal. It fires strongest on meeting and... |
