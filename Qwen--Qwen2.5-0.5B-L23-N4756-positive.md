@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-07)
+**Latest status:** NEEDS_REVISION (2026-12-15)
 
 > A retrospective **clause/atomic-start position detector**: it fires on the first token of a syntactic unit that is not continuing the current topic — a new sentence or list item opening (Tamil/Arabic/Cyrillic/Hindi word onset after '.', danda, or ', and'), a capitalized subject pronoun opening a clause ('We', 'You', 'they', 'Prices', 'So we'), or a bare-infinitive 'to' after a subject NP — with the trigger carried by the ~5 tokens immediately before (the prospective opener of a new unit, often preceded by a light auxiliary have/is/are or a word like 'dates', 'topic', 'enterprise'). It suppresses the continuative possessive clitic ''s', the token that would extend the current unit instead of starting a new one.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-15 07:51 | [20261215T075142Z](Qwen--Qwen2.5-0.5B-L23-N4756-positive-20261215T075142Z) | reevaluation | NEEDS_REVISION | 0.67 | 0.12 | A retrospective **clause/atomic-start position detector**: it fires on the first token... |
 | 2026-12-07 21:06 | [20261207T210612Z](Qwen--Qwen2.5-0.5B-L23-N4756-positive-20261207T210612Z) | review | NEEDS_REVISION | 0.67 | 0.11 | A retrospective **clause/atomic-start position detector**: it fires on the first token... |
 | 2026-12-07 18:31 | [20261207T183102Z](Qwen--Qwen2.5-0.5B-L23-N4756-positive-20261207T183102Z) | review | REJECTED (self-reviewed) | 0.57 | 0.11 | A retrospective **clause/atomic-start position detector**: it fires on the first token... |
 
