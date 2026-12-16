@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-16 09:24 | [20261216T092424Z](EleutherAI--pythia-70m-L5-N319-positive-20261216T092424Z), revises [20261216T082208Z](EleutherAI--pythia-70m-L5-N319-positive-20261216T082208Z) | review | VERIFIED | 0.90 | 0.12 | This is a broad retrospective local-novelty unit: it fires when the token just read is... |
 | 2026-12-16 09:00 | [20261216T090027Z](EleutherAI--pythia-70m-L5-N319-positive-20261216T090027Z), revises [20261216T082208Z](EleutherAI--pythia-70m-L5-N319-positive-20261216T082208Z) | review | VERIFIED | 0.90 | 0.12 | This is a broad retrospective local-novelty unit: it fires when the token just read is... |
 | 2026-12-16 08:22 | [20261216T082208Z](EleutherAI--pythia-70m-L5-N319-positive-20261216T082208Z), revises [20261216T065728Z](EleutherAI--pythia-70m-L5-N319-positive-20261216T065728Z) | review | NEEDS_REVISION | 0.80 | 0.12 | This is a broad retrospective complexity/salience unit: it accumulates evidence over a... |
 | 2026-12-16 06:57 | [20261216T065728Z](EleutherAI--pythia-70m-L5-N319-positive-20261216T065728Z), revises [20261216T055820Z](EleutherAI--pythia-70m-L5-N319-positive-20261216T055820Z) | review | NEEDS_REVISION | 0.72 | 0.12 | This is a broad retrospective novelty/surprisal and register unit: it peaks on the... |
