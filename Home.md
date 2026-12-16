@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **9019** · units: **5001** · NEEDS_REVISION: 4756 · REJECTED: 1865 · VERIFIED: 2398
+Experiments: **9029** · units: **5007** · NEEDS_REVISION: 4761 · REJECTED: 1865 · VERIFIED: 2403
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -276,6 +276,16 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-16](Qwen--Qwen2.5-3B-L14-N3223-negative-20261216T210752Z) | [Qwen/Qwen2.5-3B L14/N3223−](Qwen--Qwen2.5-3B-L14-N3223-negative) | review | NEEDS_REVISION | 0.81 | Retrospective detector of dense symbolic or structured token sequences: it fires on compact... |
+| [2026-12-16](Qwen--Qwen2.5-3B-L18-N7269-negative-20261216T204310Z) | [Qwen/Qwen2.5-3B L18/N7269−](Qwen--Qwen2.5-3B-L18-N7269-negative) | review | VERIFIED | 0.80 | It is a narrow retrospective detector of an explicit two-sided relational frame: it fires when a... |
+| [2026-12-16](Qwen--Qwen2.5-3B-L17-N1426-negative-20261216T203800Z) | [Qwen/Qwen2.5-3B L17/N1426−](Qwen--Qwen2.5-3B-L17-N1426-negative) | review | VERIFIED | 0.95 | General rule: the pole fires when a short marker token is read as the next member of an... |
+| [2026-12-16](Qwen--Qwen2.5-3B-L15-N5088-positive-20261216T202744Z) | [Qwen/Qwen2.5-3B L15/N5088+](Qwen--Qwen2.5-3B-L15-N5088-positive) | review | NEEDS_REVISION | 0.65 | Retrospective detector for fixed code/technical idioms, rare multi-part identifiers, and... |
+| [2026-12-16](Qwen--Qwen2.5-3B-L17-N1426-negative-20261216T202711Z) | [Qwen/Qwen2.5-3B L17/N1426−](Qwen--Qwen2.5-3B-L17-N1426-negative) | review | VERIFIED | 0.95 | General rule: the pole fires when a short marker token is read as the next member of an... |
+| [2026-12-16](openai-community--gpt2-L11-N2600-positive-20261216T202634Z) | [openai-community/gpt2 L11/N2600+](openai-community--gpt2-L11-N2600-positive) | review | NEEDS_REVISION | 0.78 | Broad unit, predict active: any ordinary English sentence of five or more words (weak, about... |
+| [2026-12-16](Qwen--Qwen2.5-3B-L14-N3223-negative-20261216T201536Z) | [Qwen/Qwen2.5-3B L14/N3223−](Qwen--Qwen2.5-3B-L14-N3223-negative) | review | NEEDS_REVISION | 0.72 | Retrospective detector of construction-internal or non-whole-word tokens: it fires on rare... |
+| [2026-12-16](openai-community--gpt2-L11-N737-positive-20261216T201525Z) | [openai-community/gpt2 L11/N737+](openai-community--gpt2-L11-N737-positive) | review | VERIFIED | 0.93 | Fires on line-break tokens ('\\n', '\\n\\n') that end a line of code, markup, a list item, a... |
+| [2026-12-16](openai-community--gpt2-L11-N584-positive-20261216T201513Z) | [openai-community/gpt2 L11/N584+](openai-community--gpt2-L11-N584-positive) | review | NEEDS_REVISION | 0.93 | Broad unit: fires on almost every single line-break token '\\n' (after a prose sentence, a... |
+| [2026-12-16](openai-community--gpt2-L11-N2123-positive-20261216T201501Z) | [openai-community/gpt2 L11/N2123+](openai-community--gpt2-L11-N2123-positive) | review | VERIFIED | 0.90 | A confidence-style unit: fires on a token after which the next token is nearly certain from... |
 | [2026-12-16](stanford-crfm--arwen-gpt2-medium-x21-L4-N2183-positive-20261216T194657Z) | [stanford-crfm/arwen-gpt2-medium-x21 L4/N2183+](stanford-crfm--arwen-gpt2-medium-x21-L4-N2183-positive) | review | VERIFIED | 0.82 | This pole is a sparse retrospective lexeme-in-context detector: it fires strongly on base or... |
 | [2026-12-16](Qwen--Qwen2.5-3B-L31-N1497-positive-20261216T193925Z) | [Qwen/Qwen2.5-3B L31/N1497+](Qwen--Qwen2.5-3B-L31-N1497-positive) | review | NEEDS_REVISION | 0.68 | Retrospectively, this pole fires in English academic, policy, proposal, intervention, annotation... |
 | [2026-12-16](Qwen--Qwen2.5-3B-L18-N7269-negative-20261216T192138Z) | [Qwen/Qwen2.5-3B L18/N7269−](Qwen--Qwen2.5-3B-L18-N7269-negative) | review | VERIFIED | 0.78 | It is a narrow retrospective detector of an explicit two-sided relational frame: it fires when a... |

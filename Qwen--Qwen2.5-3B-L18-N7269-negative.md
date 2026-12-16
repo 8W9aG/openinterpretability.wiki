@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-16 20:43 | [20261216T204310Z](Qwen--Qwen2.5-3B-L18-N7269-negative-20261216T204310Z), revises [20261216T173341Z](Qwen--Qwen2.5-3B-L18-N7269-negative-20261216T173341Z) | review | VERIFIED | 0.80 | 0.12 | It is a narrow retrospective detector of an explicit two-sided relational frame: it... |
 | 2026-12-16 19:21 | [20261216T192138Z](Qwen--Qwen2.5-3B-L18-N7269-negative-20261216T192138Z), revises [20261216T173341Z](Qwen--Qwen2.5-3B-L18-N7269-negative-20261216T173341Z) | review | VERIFIED | 0.78 | 0.12 | It is a narrow retrospective detector of an explicit two-sided relational frame: it... |
 | 2026-12-16 17:33 | [20261216T173341Z](Qwen--Qwen2.5-3B-L18-N7269-negative-20261216T173341Z), revises [20261216T160601Z](Qwen--Qwen2.5-3B-L18-N7269-negative-20261216T160601Z) | review | NEEDS_REVISION | 0.68 | 0.12 | Retrospective detector of an explicit two-sided relational... |
 | 2026-12-16 16:06 | [20261216T160601Z](Qwen--Qwen2.5-3B-L18-N7269-negative-20261216T160601Z), revises [20261216T150415Z](Qwen--Qwen2.5-3B-L18-N7269-negative-20261216T150415Z) | review | REJECTED | 0.57 | 0.12 | Retrospective detector of an explicit two-sided relational, contrast, or combination... |
