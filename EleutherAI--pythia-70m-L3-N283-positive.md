@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-16 10:39 | [20261216T103906Z](EleutherAI--pythia-70m-L3-N283-positive-20261216T103906Z), revises [20261216T095651Z](EleutherAI--pythia-70m-L3-N283-positive-20261216T095651Z) | review | VERIFIED | 0.82 | 0.12 | Broad retrospective local-lexical-density and orthographic-seam dial: it fires... |
 | 2026-12-16 10:15 | [20261216T101547Z](EleutherAI--pythia-70m-L3-N283-positive-20261216T101547Z), revises [20261216T095651Z](EleutherAI--pythia-70m-L3-N283-positive-20261216T095651Z) | review | VERIFIED | 0.85 | 0.12 | Broad retrospective local-lexical-density and orthographic-seam dial: it fires... |
 | 2026-12-16 09:56 | [20261216T095651Z](EleutherAI--pythia-70m-L3-N283-positive-20261216T095651Z), revises [20261216T091658Z](EleutherAI--pythia-70m-L3-N283-positive-20261216T091658Z) | review | NEEDS_REVISION | 0.80 | 0.12 | Broad retrospective orthographic-seam and local lexical-density dial: it fires... |
 | 2026-12-16 09:40 | [20261216T094038Z](EleutherAI--pythia-70m-L3-N283-positive-20261216T094038Z), revises [20261216T091658Z](EleutherAI--pythia-70m-L3-N283-positive-20261216T091658Z) | review | VERIFIED | 0.90 | 0.12 | Broad retrospective orthographic-seam and local lexical-density dial: it fires... |

@@ -4,13 +4,16 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **8971** · units: **4986** · NEEDS_REVISION: 4735 · REJECTED: 1864 · VERIFIED: 2372
+Experiments: **8977** · units: **4987** · NEEDS_REVISION: 4736 · REJECTED: 1864 · VERIFIED: 2377
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
 
 | Date | Unit | Outcome | Active share | Page |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 10:35 | EleutherAI/pythia-70m L3/N1991− | default-on | 84% | [20261216T103527Z](Stop-EleutherAI--pythia-70m-L3-N1991-negative-20261216T103527Z) |
+| 2026-12-16 10:34 | EleutherAI/pythia-70m L3/N1657− | default-on | 54% | [20261216T103409Z](Stop-EleutherAI--pythia-70m-L3-N1657-negative-20261216T103409Z) |
+| 2026-12-16 10:32 | EleutherAI/pythia-70m L5/N1677− | default-on | 76% | [20261216T103241Z](Stop-EleutherAI--pythia-70m-L5-N1677-negative-20261216T103241Z) |
 | 2026-12-12 13:11 | EleutherAI/pythia-70m L4/N585− | default-on | 56% | [20261212T131149Z](Stop-EleutherAI--pythia-70m-L4-N585-negative-20261212T131149Z) |
 | 2026-12-12 11:08 | EleutherAI/pythia-70m L5/N1123− | default-on | 53% | [20261212T110826Z](Stop-EleutherAI--pythia-70m-L5-N1123-negative-20261212T110826Z) |
 | 2026-12-12 11:08 | EleutherAI/pythia-70m L5/N1244− | default-on | 50% | [20261212T110826Z](Stop-EleutherAI--pythia-70m-L5-N1244-negative-20261212T110826Z) |
@@ -273,6 +276,12 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-16](stanford-crfm--arwen-gpt2-medium-x21-L22-N1243-positive-20261216T110531Z) | [stanford-crfm/arwen-gpt2-medium-x21 L22/N1243+](stanford-crfm--arwen-gpt2-medium-x21-L22-N1243-positive) | review | VERIFIED | 0.90 | A retrospective detector for two typographic events: its main band peaks on the last content... |
+| [2026-12-16](Qwen--Qwen2.5-3B-L17-N10451-positive-20261216T105451Z) | [Qwen/Qwen2.5-3B L17/N10451+](Qwen--Qwen2.5-3B-L17-N10451-positive) | review | VERIFIED | 0.82 | Retrospective canonical file/document-header and header-end detector: it fires when a... |
+| [2026-12-16](Qwen--Qwen2.5-3B-L31-N590-positive-20261216T105121Z) | [Qwen/Qwen2.5-3B L31/N590+](Qwen--Qwen2.5-3B-L31-N590-positive) | review | NEEDS_REVISION | 0.68 | This is an extremely sparse retrospective pole that fires when a salient lexical label is... |
+| [2026-12-16](stanford-crfm--arwen-gpt2-medium-x21-L10-N3321-positive-20261216T104609Z) | [stanford-crfm/arwen-gpt2-medium-x21 L10/N3321+](stanford-crfm--arwen-gpt2-medium-x21-L10-N3321-positive) | review | VERIFIED | 0.75 | Broad retrospective lexical-register and salience detector: it fires on contextually integrated,... |
+| [2026-12-16](EleutherAI--pythia-70m-L3-N283-positive-20261216T103906Z) | [EleutherAI/pythia-70m L3/N283+](EleutherAI--pythia-70m-L3-N283-positive) | review | VERIFIED | 0.82 | Broad retrospective local-lexical-density and orthographic-seam dial: it fires strongly on... |
+| [2026-12-16](stanford-crfm--arwen-gpt2-medium-x21-L10-N3321-positive-20261216T103037Z) | [stanford-crfm/arwen-gpt2-medium-x21 L10/N3321+](stanford-crfm--arwen-gpt2-medium-x21-L10-N3321-positive) | review | VERIFIED | 0.93 | Broad retrospective lexical-register and salience detector: it fires on contextually integrated,... |
 | [2026-12-16](EleutherAI--pythia-70m-L3-N283-positive-20261216T101547Z) | [EleutherAI/pythia-70m L3/N283+](EleutherAI--pythia-70m-L3-N283-positive) | review | VERIFIED | 0.85 | Broad retrospective local-lexical-density and orthographic-seam dial: it fires strongly on... |
 | [2026-12-16](Qwen--Qwen2.5-3B-L25-N3300-negative-20261216T100113Z) | [Qwen/Qwen2.5-3B L25/N3300−](Qwen--Qwen2.5-3B-L25-N3300-negative) | review | VERIFIED | 0.82 | Retrospective discourse-alternative/contrast boundary detector: at medial contrastive... |
 | [2026-12-16](EleutherAI--pythia-70m-L3-N283-positive-20261216T095651Z) | [EleutherAI/pythia-70m L3/N283+](EleutherAI--pythia-70m-L3-N283-positive) | review | NEEDS_REVISION | 0.80 | Broad retrospective orthographic-seam and local lexical-density dial: it fires strongly when a... |

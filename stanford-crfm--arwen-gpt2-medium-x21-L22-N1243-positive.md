@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-16)
+**Latest status:** VERIFIED (2026-12-16)
 
-> A retrospective declarative-boundary/formatting detector: it fires above line on a newline that hard-closes a declarative or statement segment after '.', ';', or ':' (including a period inside an ASCII closing quote, doubled paragraph breaks, role/tag breaks such as 'User:' or '<|im_end|>', and section-label boundaries such as '\nAbstract'), but not on a newline after '?', on English comma-plus-conjunction line wraps, or on an unpunctuated line wrap inside a clause. In documents that already show a pattern of typographic replacement-byte quotation pairs it also fires on the last content token before a closing replacement-byte quote; an isolated mojibake quote in otherwise clean prose, straight ASCII quotes, a lone replacement character, and unclosed quotes stay quiet, while a Spanish comma line break before a fresh coordinated clause ('níquel,\ny después...') is a weak-band exception and punctuation-free runs of short capitalized clauses (e.g. 'Roses are red ... Sugar is sweet ...') mimic stripped line breaks and fire.
+> A retrospective detector for two typographic events: its main band peaks on the last content token of a short phrase (roughly one to four words) introduced by curly/mojibake quotation marks, and for a single quoted word the opening quote is enough—removing the closing quote often leaves the peak unchanged; it stays quiet for straight ASCII quotes, unquoted terms, long quoted titles or recitations, isolated replacement characters, and many non-English or generic multiword quoted phrases. Its secondary weak band fires on a newline token in structured line breaks—after sentence punctuation, a colon, a comma, a chat/system tag, in indented code, after a short list label, or in a doubled paragraph break closing a heading or nominal label—while a single unpunctuated prose line wrap, a doubled break after an ordinary verb, and plain running prose stay quiet.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-16 11:05 | [20261216T110531Z](stanford-crfm--arwen-gpt2-medium-x21-L22-N1243-positive-20261216T110531Z), revises [20261216T095338Z](stanford-crfm--arwen-gpt2-medium-x21-L22-N1243-positive-20261216T095338Z) | review | VERIFIED | 0.90 | 0.12 | A retrospective detector for two typographic events: its main band peaks on the last... |
 | 2026-12-16 09:53 | [20261216T095338Z](stanford-crfm--arwen-gpt2-medium-x21-L22-N1243-positive-20261216T095338Z), revises [20261215T222206Z](stanford-crfm--arwen-gpt2-medium-x21-L22-N1243-positive-20261215T222206Z) | review | NEEDS_REVISION | 0.75 | 0.12 | A retrospective declarative-boundary/formatting detector: it fires above line on a... |
 | 2026-12-15 22:22 | [20261215T222206Z](stanford-crfm--arwen-gpt2-medium-x21-L22-N1243-positive-20261215T222206Z) | review | NEEDS_REVISION | 0.62 | 0.12 | The pole is a retrospective hard-segment-boundary detector: it fires most strongly on... |
 

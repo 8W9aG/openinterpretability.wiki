@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-16 10:54 | [20261216T105451Z](Qwen--Qwen2.5-3B-L17-N10451-positive-20261216T105451Z), revises [20261215T234749Z](Qwen--Qwen2.5-3B-L17-N10451-positive-20261215T234749Z) | review | VERIFIED | 0.82 | 0.12 | Retrospective canonical file/document-header and header-end detector: it fires when a... |
 | 2026-12-16 00:27 | [20261216T002717Z](Qwen--Qwen2.5-3B-L17-N10451-positive-20261216T002717Z), revises [20261215T234749Z](Qwen--Qwen2.5-3B-L17-N10451-positive-20261215T234749Z) | review | VERIFIED | 0.91 | 0.12 | Retrospective canonical file/document-header and header-end detector: it fires when a... |
 | 2026-12-15 23:47 | [20261215T234749Z](Qwen--Qwen2.5-3B-L17-N10451-positive-20261215T234749Z), revises [20261215T214454Z](Qwen--Qwen2.5-3B-L17-N10451-positive-20261215T214454Z) | review | NEEDS_REVISION | 0.78 | 0.12 | Retrospective structural-boundary detector: once roughly 35–40 tokens of a prelude or... |
 | 2026-12-15 21:44 | [20261215T214454Z](Qwen--Qwen2.5-3B-L17-N10451-positive-20261215T214454Z) | review | NEEDS_REVISION | 0.75 | 0.12 | Retrospective front-matter/file-boundary detector that peaks when an initial... |
