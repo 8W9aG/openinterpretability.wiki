@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-16 09:22 | [20261216T092225Z](EleutherAI--pythia-70m-L3-N1939-positive-20261216T092225Z), revises [20261216T080832Z](EleutherAI--pythia-70m-L3-N1939-positive-20261216T080832Z) | review | VERIFIED | 0.85 | 0.12 | Retrospective generic-generalization pole: it fires on a finite copula or modal ('is',... |
 | 2026-12-16 08:23 | [20261216T082332Z](EleutherAI--pythia-70m-L3-N1939-positive-20261216T082332Z), revises [20261216T080832Z](EleutherAI--pythia-70m-L3-N1939-positive-20261216T080832Z) | review | VERIFIED | 0.90 | 0.12 | Retrospective generic-generalization pole: it fires on a finite copula or modal ('is',... |
 | 2026-12-16 08:08 | [20261216T080832Z](EleutherAI--pythia-70m-L3-N1939-positive-20261216T080832Z) | review | NEEDS_REVISION | 0.72 | 0.12 | Retrospective evaluative-generalization pole: in an established expository,... |
 | 2026-12-16 08:01 | [20261216T080153Z](EleutherAI--pythia-70m-L3-N1939-positive-20261216T080153Z) | review | VERIFIED | 0.80 | 0.12 | Retrospective evaluative-generalization pole: in an established expository,... |
