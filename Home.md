@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **8964** · units: **4986** · NEEDS_REVISION: 4732 · REJECTED: 1864 · VERIFIED: 2368
+Experiments: **8968** · units: **4986** · NEEDS_REVISION: 4734 · REJECTED: 1864 · VERIFIED: 2370
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -273,6 +273,10 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-16](stanford-crfm--arwen-gpt2-medium-x21-L22-N1243-positive-20261216T095338Z) | [stanford-crfm/arwen-gpt2-medium-x21 L22/N1243+](stanford-crfm--arwen-gpt2-medium-x21-L22-N1243-positive) | review | NEEDS_REVISION | 0.75 | A retrospective declarative-boundary/formatting detector: it fires above line on a newline that... |
+| [2026-12-16](EleutherAI--pythia-70m-L3-N283-positive-20261216T094038Z) | [EleutherAI/pythia-70m L3/N283+](EleutherAI--pythia-70m-L3-N283-positive) | review | VERIFIED | 0.90 | Broad retrospective orthographic-seam and local lexical-density dial: it fires strongly when a... |
+| [2026-12-16](stanford-crfm--arwen-gpt2-medium-x21-L7-N1003-positive-20261216T093241Z) | [stanford-crfm/arwen-gpt2-medium-x21 L7/N1003+](stanford-crfm--arwen-gpt2-medium-x21-L7-N1003-positive) | review | NEEDS_REVISION | 0.78 | General rule: this is a broad retrospective closure detector that fires when the current token... |
+| [2026-12-16](EleutherAI--pythia-70m-L3-N1380-positive-20261216T092724Z) | [EleutherAI/pythia-70m L3/N1380+](EleutherAI--pythia-70m-L3-N1380-positive) | review | VERIFIED | 0.93 | Retrospective enumeration and salience detector for everyday concrete or specific content: it... |
 | [2026-12-16](EleutherAI--pythia-70m-L5-N319-positive-20261216T092424Z) | [EleutherAI/pythia-70m L5/N319+](EleutherAI--pythia-70m-L5-N319-positive) | review | VERIFIED | 0.90 | This is a broad retrospective local-novelty unit: it fires when the token just read is a locally... |
 | [2026-12-16](EleutherAI--pythia-70m-L3-N1939-positive-20261216T092225Z) | [EleutherAI/pythia-70m L3/N1939+](EleutherAI--pythia-70m-L3-N1939-positive) | review | VERIFIED | 0.85 | Retrospective generic-generalization pole: it fires on a finite copula or modal ('is', 'are',... |
 | [2026-12-16](EleutherAI--pythia-70m-L2-N753-positive-20261216T092022Z) | [EleutherAI/pythia-70m L2/N753+](EleutherAI--pythia-70m-L2-N753-positive) | review | VERIFIED | 0.86 | General rule: this is a broad retrospective local-boundary/surprisal pole. It fires strongest on... |

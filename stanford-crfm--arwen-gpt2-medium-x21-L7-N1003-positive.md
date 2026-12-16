@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-12-15)
+**Latest status:** NEEDS_REVISION (2026-12-16)
 
 > General rule: this is a broad retrospective closure detector that fires when the current token is the final piece of a unit the tokenizer or phrasing has split or tightly bound together. Strong active classes are rare, expressive, or technical split words and hyphenated compounds (lifelike→ike, wiggly→ly, dreamlike, real-world, 3-D, crystal-clear, arm-in-arm, head-to-head), reciprocal/return/resultative/contrastive frames (one another, each other, back to, gave way, led past, sooner rather than later, one way … is), capitalized -ify forms, and degree/temporal closures such as 'ten minutes early'; it also fires in a weak band on foreign accent-final wordpieces (Spanish ó, ño, á), multi-character code operators and heading/list colons (===, ==, :), ordinary phrase-boundary transitions such as article use after a verb ('uses a'), unhyphenated noun modifiers ('real world'), and function-word closures that complete a cued dependency or frame (impact on, so do they, and the assignment, left … spellbound, going home). It stays below the line for common transparent derivations (simplify, quietly, expensive, gracefully), conventional hyphens (X-ray, wait-and-see, 17th-century), bare another/world/in the past, proper-name lists, unaccented foreign fragments (Portuguese os, Polish inka), and most long plain prose; long prose crosses only if any one of those weak clause-final, boundary, or dependency closures occurs anywhere in it, so label a long text active when such a closure is present.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-16 09:32 | [20261216T093241Z](stanford-crfm--arwen-gpt2-medium-x21-L7-N1003-positive-20261216T093241Z), revises [20261215T224706Z](stanford-crfm--arwen-gpt2-medium-x21-L7-N1003-positive-20261215T224706Z) | review | NEEDS_REVISION | 0.78 | 0.12 | General rule: this is a broad retrospective closure detector that fires when the... |
 | 2026-12-15 22:57 | [20261215T225725Z](stanford-crfm--arwen-gpt2-medium-x21-L7-N1003-positive-20261215T225725Z), revises [20261215T224706Z](stanford-crfm--arwen-gpt2-medium-x21-L7-N1003-positive-20261215T224706Z) | review | VERIFIED | 0.90 | 0.12 | General rule: this is a broad retrospective closure detector that fires when the... |
 | 2026-12-15 22:47 | [20261215T224706Z](stanford-crfm--arwen-gpt2-medium-x21-L7-N1003-positive-20261215T224706Z), revises [20261215T101551Z](stanford-crfm--arwen-gpt2-medium-x21-L7-N1003-positive-20261215T101551Z) | review | NEEDS_REVISION | 0.75 | 0.12 | This is a broad retrospective two-token/closure detector for tightly cued multi-token... |
 | 2026-12-15 10:15 | [20261215T101551Z](stanford-crfm--arwen-gpt2-medium-x21-L7-N1003-positive-20261215T101551Z) | review | NEEDS_REVISION | 0.68 | 0.12 | This is a broad, low-rate retrospective completion pole: it fires when the current... |

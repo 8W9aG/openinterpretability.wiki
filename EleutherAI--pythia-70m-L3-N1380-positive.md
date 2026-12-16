@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-16 09:27 | [20261216T092724Z](EleutherAI--pythia-70m-L3-N1380-positive-20261216T092724Z), revises [20261216T085008Z](EleutherAI--pythia-70m-L3-N1380-positive-20261216T085008Z) | review | VERIFIED | 0.93 | 0.12 | Retrospective enumeration and salience detector for everyday concrete or specific... |
 | 2026-12-16 09:17 | [20261216T091755Z](EleutherAI--pythia-70m-L3-N1380-positive-20261216T091755Z), revises [20261216T085008Z](EleutherAI--pythia-70m-L3-N1380-positive-20261216T085008Z) | review | VERIFIED | 0.87 | 0.12 | Retrospective enumeration and salience detector for everyday concrete or specific... |
 | 2026-12-16 08:50 | [20261216T085008Z](EleutherAI--pythia-70m-L3-N1380-positive-20261216T085008Z) | review | NEEDS_REVISION | 0.82 | 0.12 | Retrospective everyday-concrete-noun/list detector: it fires on ordinary imageable... |
 | 2026-12-16 08:29 | [20261216T082928Z](EleutherAI--pythia-70m-L3-N1380-positive-20261216T082928Z) | review | VERIFIED | 0.90 | 0.12 | Retrospective everyday-concrete-noun/list detector: it fires on ordinary imageable... |
