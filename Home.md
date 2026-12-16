@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **8977** · units: **4987** · NEEDS_REVISION: 4736 · REJECTED: 1864 · VERIFIED: 2377
+Experiments: **8982** · units: **4990** · NEEDS_REVISION: 4739 · REJECTED: 1864 · VERIFIED: 2379
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -276,6 +276,11 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-16](Qwen--Qwen2.5-3B-L4-N7505-negative-20261216T122738Z) | [Qwen/Qwen2.5-3B L4/N7505−](Qwen--Qwen2.5-3B-L4-N7505-negative) | review | VERIFIED | 0.92 | General rule: this sparse retrospective detector fires strongest on document-initial indefinite... |
+| [2026-12-16](stanford-crfm--arwen-gpt2-medium-x21-L21-N889-positive-20261216T121045Z) | [stanford-crfm/arwen-gpt2-medium-x21 L21/N889+](stanford-crfm--arwen-gpt2-medium-x21-L21-N889-positive) | review | NEEDS_REVISION | 0.76 | Retrospective, broad accumulator of well-formed but tokenization-heavy or information-dense... |
+| [2026-12-16](stanford-crfm--arwen-gpt2-medium-x21-L21-N889-positive-20261216T114805Z) | [stanford-crfm/arwen-gpt2-medium-x21 L21/N889+](stanford-crfm--arwen-gpt2-medium-x21-L21-N889-positive) | review | NEEDS_REVISION | 0.72 | Retrospective, sparse accumulator of low-predictability open-class material: it fires while an... |
+| [2026-12-16](stanford-crfm--arwen-gpt2-medium-x21-L21-N889-positive-20261216T112507Z) | [stanford-crfm/arwen-gpt2-medium-x21 L21/N889+](stanford-crfm--arwen-gpt2-medium-x21-L21-N889-positive) | review | NEEDS_REVISION | 0.74 | Retrospective detector of high-novelty open-class spans: it fires while a list or coordination... |
+| [2026-12-16](EleutherAI--pythia-70m-L1-N1587-positive-20261216T112348Z) | [EleutherAI/pythia-70m L1/N1587+](EleutherAI--pythia-70m-L1-N1587-positive) | review | VERIFIED (self-reviewed) | 1.00 | Retrospective and mixed. It fires strongest on go, goes, going or went plus on or and, went plus... |
 | [2026-12-16](stanford-crfm--arwen-gpt2-medium-x21-L22-N1243-positive-20261216T110531Z) | [stanford-crfm/arwen-gpt2-medium-x21 L22/N1243+](stanford-crfm--arwen-gpt2-medium-x21-L22-N1243-positive) | review | VERIFIED | 0.90 | A retrospective detector for two typographic events: its main band peaks on the last content... |
 | [2026-12-16](Qwen--Qwen2.5-3B-L17-N10451-positive-20261216T105451Z) | [Qwen/Qwen2.5-3B L17/N10451+](Qwen--Qwen2.5-3B-L17-N10451-positive) | review | VERIFIED | 0.82 | Retrospective canonical file/document-header and header-end detector: it fires when a... |
 | [2026-12-16](Qwen--Qwen2.5-3B-L31-N590-positive-20261216T105121Z) | [Qwen/Qwen2.5-3B L31/N590+](Qwen--Qwen2.5-3B-L31-N590-positive) | review | NEEDS_REVISION | 0.68 | This is an extremely sparse retrospective pole that fires when a salient lexical label is... |
