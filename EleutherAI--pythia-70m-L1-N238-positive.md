@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 08:36 | [20261217T083615Z](EleutherAI--pythia-70m-L1-N238-positive-20261217T083615Z), revises [20261217T080951Z](EleutherAI--pythia-70m-L1-N238-positive-20261217T080951Z) | review | VERIFIED | 0.93 | 0.12 | This is a broad, retrospective English-centric lexical/register detector that fires on... |
 | 2026-12-17 08:24 | [20261217T082409Z](EleutherAI--pythia-70m-L1-N238-positive-20261217T082409Z), revises [20261217T080951Z](EleutherAI--pythia-70m-L1-N238-positive-20261217T080951Z) | review | VERIFIED | 0.80 | 0.12 | This is a broad, retrospective English-centric lexical/register detector that fires on... |
 | 2026-12-17 08:09 | [20261217T080951Z](EleutherAI--pythia-70m-L1-N238-positive-20261217T080951Z), revises [20261217T072717Z](EleutherAI--pythia-70m-L1-N238-positive-20261217T072717Z) | review | NEEDS_REVISION | 0.78 | 0.12 | This is a broad, retrospective English lexical detector, by whole token or... |
 | 2026-12-17 07:53 | [20261217T075344Z](EleutherAI--pythia-70m-L1-N238-positive-20261217T075344Z), revises [20261217T072717Z](EleutherAI--pythia-70m-L1-N238-positive-20261217T072717Z) | review | VERIFIED | 0.85 | 0.12 | This is a broad, retrospective English lexical detector, by whole token or... |

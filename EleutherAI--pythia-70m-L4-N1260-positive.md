@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 08:31 | [20261217T083148Z](EleutherAI--pythia-70m-L4-N1260-positive-20261217T083148Z), revises [20261217T074835Z](EleutherAI--pythia-70m-L4-N1260-positive-20261217T074835Z) | review | VERIFIED | 0.83 | 0.12 | Broad and retrospective, this is a long-window accumulation dial for fragmented or... |
 | 2026-12-17 08:13 | [20261217T081321Z](EleutherAI--pythia-70m-L4-N1260-positive-20261217T081321Z), revises [20261217T074835Z](EleutherAI--pythia-70m-L4-N1260-positive-20261217T074835Z) | review | VERIFIED | 0.93 | 0.12 | Broad and retrospective, this is a long-window accumulation dial for fragmented or... |
 | 2026-12-17 07:48 | [20261217T074835Z](EleutherAI--pythia-70m-L4-N1260-positive-20261217T074835Z) | review | NEEDS_REVISION | 0.85 | 0.12 | Retrospectively, this is a broad rare-piece accumulation dial: it reaches the line... |
 

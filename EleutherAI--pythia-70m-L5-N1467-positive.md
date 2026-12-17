@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 09:41 | [20261217T094137Z](EleutherAI--pythia-70m-L5-N1467-positive-20261217T094137Z), revises [20261217T081502Z](EleutherAI--pythia-70m-L5-N1467-positive-20261217T081502Z) | review | VERIFIED | 0.95 | 0.12 | General rule: this broad retrospective pole fires on running text in non-Latin scripts... |
 | 2026-12-17 08:22 | [20261217T082258Z](EleutherAI--pythia-70m-L5-N1467-positive-20261217T082258Z), revises [20261217T081502Z](EleutherAI--pythia-70m-L5-N1467-positive-20261217T081502Z) | review | VERIFIED | 0.90 | 0.12 | General rule: this broad retrospective pole fires on running text in non-Latin scripts... |
 | 2026-12-17 08:15 | [20261217T081502Z](EleutherAI--pythia-70m-L5-N1467-positive-20261217T081502Z), revises [20261217T080428Z](EleutherAI--pythia-70m-L5-N1467-positive-20261217T080428Z) | review | NEEDS_REVISION | 0.85 | 0.12 | Broad retrospective script/morphology detector: it crosses the line on almost any... |
 | 2026-12-17 08:04 | [20261217T080428Z](EleutherAI--pythia-70m-L5-N1467-positive-20261217T080428Z) | review | NEEDS_REVISION | 0.70 | 0.12 | This is a broad retrospective detector of ongoing script and clause-internal... |

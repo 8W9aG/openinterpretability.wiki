@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 10:15 | [20261217T101534Z](EleutherAI--pythia-70m-L3-N1775-positive-20261217T101534Z), revises [20261217T080807Z](EleutherAI--pythia-70m-L3-N1775-positive-20261217T080807Z) | review | VERIFIED | 0.90 | 0.12 | Retrospective presentational-subject detector: it fires (peak on the predicate or its... |
 | 2026-12-17 08:18 | [20261217T081843Z](EleutherAI--pythia-70m-L3-N1775-positive-20261217T081843Z), revises [20261217T080807Z](EleutherAI--pythia-70m-L3-N1775-positive-20261217T080807Z) | review | VERIFIED | 1.00 | 0.12 | Retrospective presentational-subject detector: it fires (peak on the predicate or its... |
 | 2026-12-17 08:08 | [20261217T080807Z](EleutherAI--pythia-70m-L3-N1775-positive-20261217T080807Z), revises [20261217T073107Z](EleutherAI--pythia-70m-L3-N1775-positive-20261217T073107Z) | review | NEEDS_REVISION | 0.65 | 0.12 | Retrospective presentational/resultative detector: it peaks when an indefinite, bare,... |
 | 2026-12-17 07:55 | [20261217T075517Z](EleutherAI--pythia-70m-L3-N1775-positive-20261217T075517Z), revises [20261217T073107Z](EleutherAI--pythia-70m-L3-N1775-positive-20261217T073107Z) | review | VERIFIED | 0.93 | 0.12 | Retrospective presentational/resultative detector: it peaks when an indefinite, bare,... |
