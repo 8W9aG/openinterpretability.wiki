@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **9595** · units: **5167** · NEEDS_REVISION: 5079 · REJECTED: 1896 · VERIFIED: 2620
+Experiments: **9598** · units: **5170** · NEEDS_REVISION: 5079 · REJECTED: 1896 · VERIFIED: 2623
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -277,6 +277,9 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-17](EleutherAI--pythia-70m-L1-N1213-positive-20261217T234901Z) | [EleutherAI/pythia-70m L1/N1213+](EleutherAI--pythia-70m-L1-N1213-positive) | review | VERIFIED | 0.80 | Broad, graded retrospective lexical-fragment/content-word pole: it peaks on the token that... |
+| [2026-12-17](EleutherAI--pythia-70m-L0-N1468-positive-20261217T234803Z) | [EleutherAI/pythia-70m L0/N1468+](EleutherAI--pythia-70m-L0-N1468-positive) | review | VERIFIED | 0.89 | At layer 0 this pole is a retrospective, context-free token detector (100% of activation is on... |
+| [2026-12-17](EleutherAI--pythia-70m-L4-N1064-positive-20261217T234427Z) | [EleutherAI/pythia-70m L4/N1064+](EleutherAI--pythia-70m-L4-N1064-positive) | review | VERIFIED | 0.89 | General rule: this broad retrospective pole fires on tokens carrying specialised, quantitative,... |
 | [2026-12-17](EleutherAI--pythia-70m-L0-N947-positive-20261217T233709Z) | [EleutherAI/pythia-70m L0/N947+](EleutherAI--pythia-70m-L0-N947-positive) | review | VERIFIED | 0.95 | At layer 0 this pole is a retrospective, context-free token-identity detector for a lexical... |
 | [2026-12-17](EleutherAI--pythia-70m-L3-N279-positive-20261217T233150Z) | [EleutherAI/pythia-70m L3/N279+](EleutherAI--pythia-70m-L3-N279-positive) | review | NEEDS_REVISION | 0.66 | This is a broad retrospective subword/symbol-density pole, not a language- or currency-specific... |
 | [2026-12-17](EleutherAI--pythia-70m-L1-N982-positive-20261217T233111Z) | [EleutherAI/pythia-70m L1/N982+](EleutherAI--pythia-70m-L1-N982-positive) | review | NEEDS_REVISION | 0.83 | Retrospective, broad, graded local-completion detector: it fires most strongly when the current... |
