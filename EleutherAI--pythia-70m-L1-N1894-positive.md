@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 16:32 | [20261217T163209Z](EleutherAI--pythia-70m-L1-N1894-positive-20261217T163209Z), revises [20261217T144941Z](EleutherAI--pythia-70m-L1-N1894-positive-20261217T144941Z) | review | VERIFIED | 0.93 | 0.12 | Retrospective lexical-register accumulator: activation rises on, and is carried... |
 | 2026-12-17 15:04 | [20261217T150451Z](EleutherAI--pythia-70m-L1-N1894-positive-20261217T150451Z), revises [20261217T144941Z](EleutherAI--pythia-70m-L1-N1894-positive-20261217T144941Z) | review | VERIFIED | 0.97 | 0.12 | Retrospective lexical-register accumulator: activation rises on, and is carried... |
 | 2026-12-17 14:49 | [20261217T144941Z](EleutherAI--pythia-70m-L1-N1894-positive-20261217T144941Z), revises [20261217T143522Z](EleutherAI--pythia-70m-L1-N1894-positive-20261217T143522Z) | review | NEEDS_REVISION | 0.70 | 0.12 | Retrospective lexical-chunk and register detector: it fires when the current token... |
 | 2026-12-17 14:35 | [20261217T143522Z](EleutherAI--pythia-70m-L1-N1894-positive-20261217T143522Z) | review | NEEDS_REVISION | 0.70 | 0.12 | A retrospective lexical-chunk detector: it fires when the current token is the salient... |

@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 15:47 | [20261217T154716Z](EleutherAI--pythia-70m-L2-N200-positive-20261217T154716Z), revises [20261217T120607Z](EleutherAI--pythia-70m-L2-N200-positive-20261217T120607Z) | review | VERIFIED | 0.80 | 0.12 | Broad retrospective syntactic-frame continuation pole: strongest (about 0.6-1.0 of... |
 | 2026-12-17 12:20 | [20261217T122017Z](EleutherAI--pythia-70m-L2-N200-positive-20261217T122017Z), revises [20261217T120607Z](EleutherAI--pythia-70m-L2-N200-positive-20261217T120607Z) | review | VERIFIED | 0.82 | 0.12 | Broad retrospective syntactic-frame continuation pole: strongest (about 0.6-1.0 of... |
 | 2026-12-17 12:06 | [20261217T120607Z](EleutherAI--pythia-70m-L2-N200-positive-20261217T120607Z), revises [20261217T114040Z](EleutherAI--pythia-70m-L2-N200-positive-20261217T114040Z) | review | NEEDS_REVISION | 0.68 | 0.12 | Broad retrospective frame-continuation pole: it is strongest when an exact cardinal or... |
 | 2026-12-17 11:53 | [20261217T115317Z](EleutherAI--pythia-70m-L2-N200-positive-20261217T115317Z), revises [20261217T114040Z](EleutherAI--pythia-70m-L2-N200-positive-20261217T114040Z) | review | VERIFIED | 0.88 | 0.12 | Broad retrospective frame-continuation pole: it is strongest when an exact cardinal or... |
