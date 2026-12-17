@@ -4,12 +4,13 @@
 
 **Latest status:** NEEDS_REVISION (2026-12-16)
 
-> Retrospective detector of dense symbolic or structured token sequences: it fires on compact C/Java/JavaScript/Python/Rust-style code, JSON, comma-delimited row lists, shell export/echo chains and nested template/parameter punctuation, often peaking at statement separators (semicolons, commas, braces/newlines) or compact identifiers; isolated rare words or medical terms do not fire by themselves. Clean HTML/CSS, license and legal boilerplate, prose mentions of APIs or annotations, short isolated formulas/tables and ordinary short narration stay below the line, while a weak tail can just cross it (about 0.26-0.32) on some longer multi-clause, heavily coordinated prose passages; earlier plain-sentence crossings around the line are accepted as that same weak tail, not as a rare-subword rule.
+> Retrospective detector of dense, multi-line symbolic structure rather than of individual rare words: it fires strongly on indented multi-statement source code (function, loop or import blocks in Python, Rust, Java and JavaScript) and on standalone whitespace-formatted multi-field JSON objects, peaking at indentation, semicolons or braces, loop variables and module names (for example ';', '   ', ' i', ' numpy'), and crosses weakly at a common function word (for example ' of') late in very long multi-clause plain narratives. Ordinary short narrative (apart from occasional weak-tail content-word crossings near the line), isolated long or rare clinical and subword terms, one-line algebra and number grids, single-line SQL or shell export, YAML config, numbered instructions, inline compact JSON and prose containing a compact object stay below line; rare split pieces of technical compounds contribute only weak-band activation inside a technical phrase or list and are not sufficient on their own.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-16 22:29 | [20261216T222932Z](Qwen--Qwen2.5-3B-L14-N3223-negative-20261216T222932Z), revises [20261216T210752Z](Qwen--Qwen2.5-3B-L14-N3223-negative-20261216T210752Z) | review | NEEDS_REVISION | 0.93 | 0.12 | Retrospective detector of dense, multi-line symbolic structure rather than of... |
 | 2026-12-16 21:07 | [20261216T210752Z](Qwen--Qwen2.5-3B-L14-N3223-negative-20261216T210752Z), revises [20261216T201536Z](Qwen--Qwen2.5-3B-L14-N3223-negative-20261216T201536Z) | review | NEEDS_REVISION | 0.81 | 0.12 | Retrospective detector of dense symbolic or structured token sequences: it fires on... |
 | 2026-12-16 20:15 | [20261216T201536Z](Qwen--Qwen2.5-3B-L14-N3223-negative-20261216T201536Z) | review | NEEDS_REVISION | 0.72 | 0.12 | Retrospective detector of construction-internal or non-whole-word tokens: it fires on... |
 

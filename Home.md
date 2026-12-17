@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **9029** · units: **5007** · NEEDS_REVISION: 4761 · REJECTED: 1865 · VERIFIED: 2403
+Experiments: **9038** · units: **5011** · NEEDS_REVISION: 4767 · REJECTED: 1866 · VERIFIED: 2405
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -276,6 +276,15 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-17](stanford-crfm--arwen-gpt2-medium-x21-L17-N1012-positive-20261217T003831Z) | [stanford-crfm/arwen-gpt2-medium-x21 L17/N1012+](stanford-crfm--arwen-gpt2-medium-x21-L17-N1012-positive) | review | VERIFIED | 0.75 | Broad retrospective juncture/NP-onset unit: it is quiet through most plain prose but fires... |
+| [2026-12-17](Qwen--Qwen2.5-3B-L35-N5201-negative-20261217T002228Z) | [Qwen/Qwen2.5-3B L35/N5201−](Qwen--Qwen2.5-3B-L35-N5201-negative) | review | REJECTED | 0.56 | The pole is a retrospective tight-continuation/onset detector: it spikes on a token when the... |
+| [2026-12-16](stanford-crfm--arwen-gpt2-medium-x21-L17-N1012-positive-20261216T233439Z) | [stanford-crfm/arwen-gpt2-medium-x21 L17/N1012+](stanford-crfm--arwen-gpt2-medium-x21-L17-N1012-positive) | review | NEEDS_REVISION | 0.75 | Broad retrospective phrase-juncture/boundary unit: it is quiet through most plain prose (about... |
+| [2026-12-16](EleutherAI--pythia-70m-L4-N1026-positive-20261216T232314Z) | [EleutherAI/pythia-70m L4/N1026+](EleutherAI--pythia-70m-L4-N1026-positive) | review | VERIFIED (self-reviewed) | 1.00 | Broad and retrospective. It fires strongest, near saturation, on the first attached period token... |
+| [2026-12-16](Qwen--Qwen2.5-3B-L35-N2308-negative-20261216T231146Z) | [Qwen/Qwen2.5-3B L35/N2308−](Qwen--Qwen2.5-3B-L35-N2308-negative) | review | NEEDS_REVISION | 0.73 | Retrospective detector for a short subword or token whose identity is already strongly forced by... |
+| [2026-12-16](Qwen--Qwen2.5-3B-L35-N2308-negative-20261216T224041Z) | [Qwen/Qwen2.5-3B L35/N2308−](Qwen--Qwen2.5-3B-L35-N2308-negative) | review | NEEDS_REVISION | 0.93 | Retrospective sparse detector for exact low-entropy continuations in two regimes: (i) a token... |
+| [2026-12-16](Qwen--Qwen2.5-3B-L14-N3223-negative-20261216T222932Z) | [Qwen/Qwen2.5-3B L14/N3223−](Qwen--Qwen2.5-3B-L14-N3223-negative) | review | NEEDS_REVISION | 0.93 | Retrospective detector of dense, multi-line symbolic structure rather than of individual rare... |
+| [2026-12-16](Qwen--Qwen2.5-3B-L15-N5088-positive-20261216T221020Z) | [Qwen/Qwen2.5-3B L15/N5088+](Qwen--Qwen2.5-3B-L15-N5088-positive) | review | NEEDS_REVISION | 0.82 | Retrospective detector for a small set of rare technical compounds and code idioms in code or... |
+| [2026-12-16](Qwen--Qwen2.5-3B-L35-N2308-negative-20261216T214659Z) | [Qwen/Qwen2.5-3B L35/N2308−](Qwen--Qwen2.5-3B-L35-N2308-negative) | review | NEEDS_REVISION | 0.66 | Retrospective detector that fires in the upper band on (i) running lowercase Greek prose—a full... |
 | [2026-12-16](Qwen--Qwen2.5-3B-L14-N3223-negative-20261216T210752Z) | [Qwen/Qwen2.5-3B L14/N3223−](Qwen--Qwen2.5-3B-L14-N3223-negative) | review | NEEDS_REVISION | 0.81 | Retrospective detector of dense symbolic or structured token sequences: it fires on compact... |
 | [2026-12-16](Qwen--Qwen2.5-3B-L18-N7269-negative-20261216T204310Z) | [Qwen/Qwen2.5-3B L18/N7269−](Qwen--Qwen2.5-3B-L18-N7269-negative) | review | VERIFIED | 0.80 | It is a narrow retrospective detector of an explicit two-sided relational frame: it fires when a... |
 | [2026-12-16](Qwen--Qwen2.5-3B-L17-N1426-negative-20261216T203800Z) | [Qwen/Qwen2.5-3B L17/N1426−](Qwen--Qwen2.5-3B-L17-N1426-negative) | review | VERIFIED | 0.95 | General rule: the pole fires when a short marker token is read as the next member of an... |
