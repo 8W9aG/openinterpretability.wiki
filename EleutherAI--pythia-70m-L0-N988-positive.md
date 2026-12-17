@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 20:54 | [20261217T205431Z](EleutherAI--pythia-70m-L0-N988-positive-20261217T205431Z), revises [20261217T145403Z](EleutherAI--pythia-70m-L0-N988-positive-20261217T145403Z) | review | VERIFIED | 0.90 | 0.12 | Broad retrospective BPE-continuation detector: the unit is ACTIVE when the current... |
 | 2026-12-17 15:08 | [20261217T150847Z](EleutherAI--pythia-70m-L0-N988-positive-20261217T150847Z), revises [20261217T145403Z](EleutherAI--pythia-70m-L0-N988-positive-20261217T145403Z) | review | VERIFIED | 0.88 | 0.12 | Broad retrospective BPE-continuation detector: the unit is ACTIVE when the current... |
 | 2026-12-17 14:54 | [20261217T145403Z](EleutherAI--pythia-70m-L0-N988-positive-20261217T145403Z), revises [20261217T143655Z](EleutherAI--pythia-70m-L0-N988-positive-20261217T143655Z) | review | NEEDS_REVISION | 0.85 | 0.12 | Broad retrospective BPE-continuation-fragment detector: a text is ACTIVE when it... |
 | 2026-12-17 14:48 | [20261217T144842Z](EleutherAI--pythia-70m-L0-N988-positive-20261217T144842Z), revises [20261217T143655Z](EleutherAI--pythia-70m-L0-N988-positive-20261217T143655Z) | review | VERIFIED | 0.95 | 0.12 | Broad retrospective BPE-continuation-fragment detector: a text is ACTIVE when it... |

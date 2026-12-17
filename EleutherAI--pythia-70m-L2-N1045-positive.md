@@ -2,14 +2,16 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-17)
+**Latest status:** VERIFIED (2026-12-17)
 
-> N1045+ is a broad retrospective token-form/status unit. It fires at or above the line (0.25×max) on (i) short split-off word pieces and separators, especially in non-English or hyphenated text ('j', 'r', 'τ', 'д', 'ек', 'eg', ' delic', ' inj', ' y', hyphens); (ii) short connectors completing common sequences (' of' after 'Think', ' to' after 'right', and a brace after 'else' only in some clause positions); and (iii) a weak tail of outcome/status nouns in formal prose ('safety', 'quality', 'effects', 'health', 'independence'). It stays quiet on most ordinary complete-word narrative and bureaucratic prose, on common suffixes, on garble and isolated replacement characters, on foreign letters that do not split (e.g. Greek 'ζ' in Κύζικος), and on else-braces outside trigger contexts. Two caveats keep it broad: long formal passages cross when one weak outcome/status noun reaches the band, and an occasional ordinary word can just reach it (the measured exception 'loaf' at 0.255; 'stood' at 0.39); without such a token, ordinary prose remains below the line.
+> N1045+ is a retrospective short-fragment and marked-boundary detector: it crosses the line when the current token is a short non-final piece left by tokenising an uncommon or non-English word (measured j in grający/terjangkau/mahjong/menjual/viajero, b in Anbau, ri in sonrió, enz in comenzó, end in endete, y in Turkish eşyaları, τ in αντιμετωπίζει, δ in δασκάλα, i in examiné) or when a short connector/separator opens a phrase after a specific host (right to, weaker right for, Think of, protects them from, splashed into, { after else, the hyphen in Bourg-en-Bresse, the apostrophe in з'їдуться). Ordinary complete-word prose and code without an else-brace stay below the line, as do Greek isolated/final ζ in Κύζικος, the hyphen in Saint-Étienne, split pieces such as Spanish aj or Polish cy, and ordinary purpose for/of; a weak tail of concrete/material/time/list nouns (loaf in ordinary prose, plate in a list-like sentence, wooden and dawn in long prose) can cross, so long plain prose is quiet unless one such token lands in the weak band.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 21:21 | [20261217T212109Z](EleutherAI--pythia-70m-L2-N1045-positive-20261217T212109Z), revises [20261217T170232Z](EleutherAI--pythia-70m-L2-N1045-positive-20261217T170232Z) | review | VERIFIED | 0.85 | 0.12 | N1045+ is a retrospective short-fragment and marked-boundary detector: it crosses the... |
+| 2026-12-17 21:05 | [20261217T210553Z](EleutherAI--pythia-70m-L2-N1045-positive-20261217T210553Z), revises [20261217T170232Z](EleutherAI--pythia-70m-L2-N1045-positive-20261217T170232Z) | review | VERIFIED | 0.80 | 0.12 | N1045+ is a retrospective short-fragment and marked-boundary detector: it crosses the... |
 | 2026-12-17 17:02 | [20261217T170232Z](EleutherAI--pythia-70m-L2-N1045-positive-20261217T170232Z) | review | NEEDS_REVISION | 0.76 | 0.12 | N1045+ is a broad retrospective token-form/status unit. It fires at or above the line... |
 | 2026-12-17 16:56 | [20261217T165609Z](EleutherAI--pythia-70m-L2-N1045-positive-20261217T165609Z) | review | VERIFIED | 0.85 | 0.12 | N1045+ is a broad retrospective token-form/status unit. It fires at or above the line... |
 
