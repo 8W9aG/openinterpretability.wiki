@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **9424** · units: **5120** · NEEDS_REVISION: 4984 · REJECTED: 1889 · VERIFIED: 2551
+Experiments: **9435** · units: **5126** · NEEDS_REVISION: 4991 · REJECTED: 1890 · VERIFIED: 2554
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -277,11 +277,22 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-17](EleutherAI--pythia-70m-L4-N91-positive-20261217T153603Z) | [EleutherAI/pythia-70m L4/N91+](EleutherAI--pythia-70m-L4-N91-positive) | review | REJECTED | 0.57 | This is a broad retrospective lexical-head/contextual-specificity pole: in ordinary English... |
+| [2026-12-17](EleutherAI--pythia-70m-L3-N1803-positive-20261217T153529Z) | [EleutherAI/pythia-70m L3/N1803+](EleutherAI--pythia-70m-L3-N1803-positive) | review | NEEDS_REVISION | 0.93 | Broad retrospective token-boundary fragment detector: it is active-weak (0.25–0.4×max) on... |
+| [2026-12-17](EleutherAI--pythia-70m-L4-N1492-positive-20261217T153445Z) | [EleutherAI/pythia-70m L4/N1492+](EleutherAI--pythia-70m-L4-N1492-positive) | review | VERIFIED | 0.88 | This is a broad retrospective detector for the onset of an indefinite, quantified, or... |
+| [2026-12-17](EleutherAI--pythia-70m-L1-N317-positive-20261217T153048Z) | [EleutherAI/pythia-70m L1/N317+](EleutherAI--pythia-70m-L1-N317-positive) | review | VERIFIED | 0.88 | Main job: retrospective continuation-piece detector. It fires when the current token is a... |
+| [2026-12-17](EleutherAI--pythia-70m-L5-N791-positive-20261217T152803Z) | [EleutherAI/pythia-70m L5/N791+](EleutherAI--pythia-70m-L5-N791-positive) | review | NEEDS_REVISION | 0.80 | A broad retrospective unit for an unresolved descriptive or property slot: it peaks when a token... |
+| [2026-12-17](EleutherAI--pythia-70m-L0-N711-positive-20261217T152752Z) | [EleutherAI/pythia-70m L0/N711+](EleutherAI--pythia-70m-L0-N711-positive) | review | NEEDS_REVISION | 0.81 | This is a broad retrospective exact-surface-piece detector. It peaks near 1 on the strong BPE... |
+| [2026-12-17](EleutherAI--pythia-70m-L4-N1492-positive-20261217T152300Z) | [EleutherAI/pythia-70m L4/N1492+](EleutherAI--pythia-70m-L4-N1492-positive) | review | VERIFIED | 0.82 | This is a broad retrospective detector for the onset of an indefinite, quantified, or... |
+| [2026-12-17](EleutherAI--pythia-70m-L4-N91-positive-20261217T152213Z) | [EleutherAI/pythia-70m L4/N91+](EleutherAI--pythia-70m-L4-N91-positive) | review | NEEDS_REVISION | 0.65 | This is a broad retrospective lexical-selection/specificity pole: it is weakly active across... |
+| [2026-12-17](EleutherAI--pythia-70m-L0-N711-positive-20261217T152052Z) | [EleutherAI/pythia-70m L0/N711+](EleutherAI--pythia-70m-L0-N711-positive) | review | NEEDS_REVISION | 0.81 | Broad retrospective tokenizer-fragment detector. A text is active if it contains (i) a token in... |
 | [2026-12-17](EleutherAI--pythia-70m-L1-N1202-positive-20261217T151342Z) | [EleutherAI/pythia-70m L1/N1202+](EleutherAI--pythia-70m-L1-N1202-positive) | review | VERIFIED | 0.92 | Retrospective local-frame detector: it fires when a familiar content word or word-initial... |
+| [2026-12-17](EleutherAI--pythia-70m-L0-N711-positive-20261217T151256Z) | [EleutherAI/pythia-70m L0/N711+](EleutherAI--pythia-70m-L0-N711-positive) | review | NEEDS_REVISION | 0.75 | General rule: this L0 pole is a retrospective surface-token and tokenizer-fragment detector... |
 | [2026-12-17](EleutherAI--pythia-70m-L1-N1357-positive-20261217T151116Z) | [EleutherAI/pythia-70m L1/N1357+](EleutherAI--pythia-70m-L1-N1357-positive) | review | NEEDS_REVISION | 0.62 | General rule: a broad, retrospective detector of familiar English continuation — it fires on the... |
 | [2026-12-17](EleutherAI--pythia-70m-L0-N988-positive-20261217T150847Z) | [EleutherAI/pythia-70m L0/N988+](EleutherAI--pythia-70m-L0-N988-positive) | review | VERIFIED | 0.88 | Broad retrospective BPE-continuation detector: the unit is ACTIVE when the current token is a... |
 | [2026-12-17](EleutherAI--pythia-70m-L4-N1517-positive-20261217T150845Z) | [EleutherAI/pythia-70m L4/N1517+](EleutherAI--pythia-70m-L4-N1517-positive) | review | NEEDS_REVISION | 0.78 | General rule: a broad retrospective lexical-focus detector. It fires (>=0.25) on an open-class... |
 | [2026-12-17](EleutherAI--pythia-70m-L4-N544-positive-20261217T150702Z) | [EleutherAI/pythia-70m L4/N544+](EleutherAI--pythia-70m-L4-N544-positive) | review | VERIFIED | 0.80 | Broad neuron pole: its weak band just above the line (0.25–0.4×max) covers ordinary content... |
+| [2026-12-17](EleutherAI--pythia-70m-L4-N91-positive-20261217T150657Z) | [EleutherAI/pythia-70m L4/N91+](EleutherAI--pythia-70m-L4-N91-positive) | review | NEEDS_REVISION | 0.65 | This is a broad, retrospective token/continuation-uncertainty (lexical-entropy) pole: in... |
 | [2026-12-17](EleutherAI--pythia-70m-L1-N1894-positive-20261217T150451Z) | [EleutherAI/pythia-70m L1/N1894+](EleutherAI--pythia-70m-L1-N1894-positive) | review | VERIFIED | 0.97 | Retrospective lexical-register accumulator: activation rises on, and is carried forward for... |
 | [2026-12-17](EleutherAI--pythia-70m-L1-N689-positive-20261217T150337Z) | [EleutherAI/pythia-70m L1/N689+](EleutherAI--pythia-70m-L1-N689-positive) | review | NEEDS_REVISION | 0.64 | General rule: this is a broad retrospective detector of tokenizer-split word pieces, firing when... |
 | [2026-12-17](EleutherAI--pythia-70m-L5-N1678-positive-20261217T150112Z) | [EleutherAI/pythia-70m L5/N1678+](EleutherAI--pythia-70m-L5-N1678-positive) | review | VERIFIED | 0.86 | General rule: broad retrospective detector of a marked current token, with weak clause-level... |
