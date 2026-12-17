@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **9038** · units: **5011** · NEEDS_REVISION: 4767 · REJECTED: 1866 · VERIFIED: 2405
+Experiments: **9049** · units: **5014** · NEEDS_REVISION: 4769 · REJECTED: 1867 · VERIFIED: 2413
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -276,6 +276,17 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-17](stanford-crfm--arwen-gpt2-medium-x21-L8-N2100-positive-20261217T043053Z) | [stanford-crfm/arwen-gpt2-medium-x21 L8/N2100+](stanford-crfm--arwen-gpt2-medium-x21-L8-N2100-positive) | review | VERIFIED | 0.75 | General rule: it retrospectively tracks a postnominal relational continuation—of, in, with,... |
+| [2026-12-17](Qwen--Qwen2.5-3B-L15-N1471-negative-20261217T042117Z) | [Qwen/Qwen2.5-3B L15/N1471−](Qwen--Qwen2.5-3B-L15-N1471-negative) | review | VERIFIED | 0.77 | Retrospective sparse generic schema/measure/class common-noun pole: it crosses the line when a... |
+| [2026-12-17](stanford-crfm--arwen-gpt2-medium-x21-L8-N2100-positive-20261217T035307Z) | [stanford-crfm/arwen-gpt2-medium-x21 L8/N2100+](stanford-crfm--arwen-gpt2-medium-x21-L8-N2100-positive) | review | VERIFIED | 0.76 | General rule: it retrospectively tracks a postnominal relational continuation—of, in, with,... |
+| [2026-12-17](Qwen--Qwen2.5-3B-L15-N1471-negative-20261217T034155Z) | [Qwen/Qwen2.5-3B L15/N1471−](Qwen--Qwen2.5-3B-L15-N1471-negative) | review | REJECTED | 0.52 | Retrospective sparse generic-class/measure common-noun pole: it peaks when the current token is... |
+| [2026-12-17](Qwen--Qwen2.5-3B-L35-N5201-negative-20261217T030743Z) | [Qwen/Qwen2.5-3B L35/N5201−](Qwen--Qwen2.5-3B-L35-N5201-negative) | review | VERIFIED | 0.85 | The pole is a retrospective, ultra-sparse completion-slot onset detector: it peaks on an... |
+| [2026-12-17](Qwen--Qwen2.5-3B-L15-N1471-negative-20261217T025644Z) | [Qwen/Qwen2.5-3B L15/N1471−](Qwen--Qwen2.5-3B-L15-N1471-negative) | review | NEEDS_REVISION | 0.72 | Retrospective broad-but-sparse expository common-noun pole: it peaks when a high-frequency... |
+| [2026-12-17](Qwen--Qwen2.5-3B-L16-N2632-positive-20261217T023410Z) | [Qwen/Qwen2.5-3B L16/N2632+](Qwen--Qwen2.5-3B-L16-N2632-positive) | review | VERIFIED | 0.89 | Retrospective and broad: the pole fires when a text presents or depicts something visual — an... |
+| [2026-12-17](Qwen--Qwen2.5-3B-L16-N2632-positive-20261217T020606Z) | [Qwen/Qwen2.5-3B L16/N2632+](Qwen--Qwen2.5-3B-L16-N2632-positive) | review | VERIFIED | 0.97 | Retrospective and broad: the pole fires when a text presents or depicts something visual — an... |
+| [2026-12-17](stanford-crfm--arwen-gpt2-medium-x21-L17-N1012-positive-20261217T020315Z) | [stanford-crfm/arwen-gpt2-medium-x21 L17/N1012+](stanford-crfm--arwen-gpt2-medium-x21-L17-N1012-positive) | review | VERIFIED | 0.88 | Broad retrospective juncture/NP-onset unit: it is quiet through most plain prose but fires... |
+| [2026-12-17](Qwen--Qwen2.5-3B-L35-N5201-negative-20261217T015249Z) | [Qwen/Qwen2.5-3B L35/N5201−](Qwen--Qwen2.5-3B-L35-N5201-negative) | review | VERIFIED | 0.77 | The pole is a retrospective, ultra-sparse completion-slot onset detector: it peaks on an... |
+| [2026-12-17](Qwen--Qwen2.5-3B-L35-N5201-negative-20261217T010517Z) | [Qwen/Qwen2.5-3B L35/N5201−](Qwen--Qwen2.5-3B-L35-N5201-negative) | review | NEEDS_REVISION | 0.68 | The pole is a retrospective, long-context confirmation detector for a word-initial or... |
 | [2026-12-17](stanford-crfm--arwen-gpt2-medium-x21-L17-N1012-positive-20261217T003831Z) | [stanford-crfm/arwen-gpt2-medium-x21 L17/N1012+](stanford-crfm--arwen-gpt2-medium-x21-L17-N1012-positive) | review | VERIFIED | 0.75 | Broad retrospective juncture/NP-onset unit: it is quiet through most plain prose but fires... |
 | [2026-12-17](Qwen--Qwen2.5-3B-L35-N5201-negative-20261217T002228Z) | [Qwen/Qwen2.5-3B L35/N5201−](Qwen--Qwen2.5-3B-L35-N5201-negative) | review | REJECTED | 0.56 | The pole is a retrospective tight-continuation/onset detector: it spikes on a token when the... |
 | [2026-12-16](stanford-crfm--arwen-gpt2-medium-x21-L17-N1012-positive-20261216T233439Z) | [stanford-crfm/arwen-gpt2-medium-x21 L17/N1012+](stanford-crfm--arwen-gpt2-medium-x21-L17-N1012-positive) | review | NEEDS_REVISION | 0.75 | Broad retrospective phrase-juncture/boundary unit: it is quiet through most plain prose (about... |

@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 02:03 | [20261217T020315Z](stanford-crfm--arwen-gpt2-medium-x21-L17-N1012-positive-20261217T020315Z), revises [20261216T233439Z](stanford-crfm--arwen-gpt2-medium-x21-L17-N1012-positive-20261216T233439Z) | review | VERIFIED | 0.88 | 0.12 | Broad retrospective juncture/NP-onset unit: it is quiet through most plain prose but... |
 | 2026-12-17 00:38 | [20261217T003831Z](stanford-crfm--arwen-gpt2-medium-x21-L17-N1012-positive-20261217T003831Z), revises [20261216T233439Z](stanford-crfm--arwen-gpt2-medium-x21-L17-N1012-positive-20261216T233439Z) | review | VERIFIED | 0.75 | 0.12 | Broad retrospective juncture/NP-onset unit: it is quiet through most plain prose but... |
 | 2026-12-16 23:34 | [20261216T233439Z](stanford-crfm--arwen-gpt2-medium-x21-L17-N1012-positive-20261216T233439Z) | review | NEEDS_REVISION | 0.75 | 0.12 | Broad retrospective phrase-juncture/boundary unit: it is quiet through most plain... |
 
