@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 11:57 | [20261217T115758Z](EleutherAI--pythia-70m-L2-N1700-positive-20261217T115758Z), revises [20261217T105402Z](EleutherAI--pythia-70m-L2-N1700-positive-20261217T105402Z) | review | VERIFIED | 0.75 | 0.12 | Retrospective tight-continuation/non-default-boundary pole: it is above the line when... |
 | 2026-12-17 11:06 | [20261217T110620Z](EleutherAI--pythia-70m-L2-N1700-positive-20261217T110620Z), revises [20261217T105402Z](EleutherAI--pythia-70m-L2-N1700-positive-20261217T105402Z) | review | VERIFIED | 0.91 | 0.12 | Retrospective tight-continuation/non-default-boundary pole: it is above the line when... |
 | 2026-12-17 10:54 | [20261217T105402Z](EleutherAI--pythia-70m-L2-N1700-positive-20261217T105402Z) | review | NEEDS_REVISION | 0.70 | 0.12 | Broad retrospective predictable-continuation pole: it is weakly active across ordinary... |
 
