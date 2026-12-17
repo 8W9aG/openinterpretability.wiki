@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 11:16 | [20261217T111602Z](EleutherAI--pythia-70m-L1-N1520-positive-20261217T111602Z) | review | VERIFIED (self-reviewed) | 1.00 | 0.12 | Broad and retrospective. It fires, strongest near saturation, on a graded set of... |
 | 2026-12-17 05:16 | [20261217T051643Z](EleutherAI--pythia-70m-L1-N1520-positive-20261217T051643Z) | review | VERIFIED (self-reviewed) | 1.00 | 0.12 | Broad and retrospective. It fires, strongest near saturation, on a graded set of... |
 | 2026-12-12 00:35 | [20261212T003527Z](EleutherAI--pythia-70m-L1-N1520-positive-20261212T003527Z) | review | VERIFIED | 0.72 | 0.11 | The pole is broad and retrospective, and its main trigger is lexical: it is active... |
 

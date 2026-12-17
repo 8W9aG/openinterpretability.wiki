@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 11:11 | [20261217T111112Z](EleutherAI--pythia-70m-L3-N577-positive-20261217T111112Z), revises [20261217T104800Z](EleutherAI--pythia-70m-L3-N577-positive-20261217T104800Z) | review | VERIFIED | 0.95 | 0.12 | General rule: this is a broad retrospective non-routine-continuation detector. It... |
 | 2026-12-17 11:02 | [20261217T110257Z](EleutherAI--pythia-70m-L3-N577-positive-20261217T110257Z), revises [20261217T104800Z](EleutherAI--pythia-70m-L3-N577-positive-20261217T104800Z) | review | VERIFIED | 0.90 | 0.12 | General rule: this is a broad retrospective non-routine-continuation detector. It... |
 | 2026-12-17 10:48 | [20261217T104800Z](EleutherAI--pythia-70m-L3-N577-positive-20261217T104800Z) | review | NEEDS_REVISION | 0.85 | 0.12 | General rule: this is a broad retrospective English phrase-onset detector. It peaks on... |
 

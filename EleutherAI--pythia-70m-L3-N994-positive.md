@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 11:11 | [20261217T111127Z](EleutherAI--pythia-70m-L3-N994-positive-20261217T111127Z), revises [20261217T105129Z](EleutherAI--pythia-70m-L3-N994-positive-20261217T105129Z) | review | VERIFIED | 0.82 | 0.12 | General rule: this is a broad retrospective detector of formally structured,... |
 | 2026-12-17 11:01 | [20261217T110131Z](EleutherAI--pythia-70m-L3-N994-positive-20261217T110131Z), revises [20261217T105129Z](EleutherAI--pythia-70m-L3-N994-positive-20261217T105129Z) | review | VERIFIED | 0.92 | 0.12 | General rule: this is a broad retrospective detector of formally structured,... |
 | 2026-12-17 10:51 | [20261217T105129Z](EleutherAI--pythia-70m-L3-N994-positive-20261217T105129Z) | review | NEEDS_REVISION | 0.75 | 0.12 | Broad retrospective detector of explicit relational, quantitative, or notational... |
 
