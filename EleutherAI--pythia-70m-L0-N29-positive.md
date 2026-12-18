@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 16:09 | [20261218T160958Z](EleutherAI--pythia-70m-L0-N29-positive-20261218T160958Z), revises [20261218T150142Z](EleutherAI--pythia-70m-L0-N29-positive-20261218T150142Z) | review | VERIFIED | 0.85 | 0.12 | Retrospectively, this pole is a sparse exact-wordpiece-identity detector at the... |
 | 2026-12-18 15:46 | [20261218T154608Z](EleutherAI--pythia-70m-L0-N29-positive-20261218T154608Z), revises [20261218T150142Z](EleutherAI--pythia-70m-L0-N29-positive-20261218T150142Z) | review | VERIFIED | 0.90 | 0.12 | Retrospectively, this pole is a sparse exact-wordpiece-identity detector at the... |
 | 2026-12-18 15:01 | [20261218T150142Z](EleutherAI--pythia-70m-L0-N29-positive-20261218T150142Z) | review | NEEDS_REVISION | 0.82 | 0.12 | Retrospectively, this pole is a sparse token-identity trigger detector: at the current... |
 | 2026-12-18 14:34 | [20261218T143457Z](EleutherAI--pythia-70m-L0-N29-positive-20261218T143457Z) | review | VERIFIED | 0.90 | 0.12 | Retrospectively, this pole is a sparse token-identity trigger detector: at the current... |

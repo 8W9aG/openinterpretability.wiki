@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-12-18)
+**Latest status:** NEEDS_REVISION (2026-12-18)
 
 > General rule: N1404+ is a broad retrospective detector of written-register clause or line transitions and their continuation/function tokens: it crosses the line on legal permission and warranty boilerplate ('provided', 'released', 'accepts', 'Permission is granted'), on typed code and declarations with assignments, operators, braces or colons, and on running non-English prose through high-frequency function words, articles, particles, split subword pieces and diacritic-bearing forms (Italian 'che/i', Spanish 'el' and 'habría', Portuguese 'ç', German articles, French 'dans', Greek connectives, Turkish 've' in coordinated clauses, Hindi/Devanagari vowel signs, Japanese and Chinese particles). It also crosses weakly in English on narrative, reporting and quantity transitions ('looked', 'sold', 'so', 'says', 'then', 'most', 'few', 'bottles') and on comparison or predicate clauses, while long plain prose sits near the line and tips over when one such quantity/determiner or list token appears. It stays quiet on short plain English description, on lone file-list or bare code-comment licence mentions and URL-only licence comments, on simple untyped code, on empty using/namespace blocks, and on short foreign fragments or single-connective clauses without enough running structure (Finnish, Arabic and one Turkish clause stay at 0.18-0.22, and a short Turkish fragment at 0.198).
 
@@ -10,6 +10,8 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 16:16 | [20261218T161644Z](EleutherAI--pythia-70m-L1-N1404-positive-20261218T161644Z), revises [20261218T150143Z](EleutherAI--pythia-70m-L1-N1404-positive-20261218T150143Z) | review | NEEDS_REVISION | 0.61 | 0.12 | General rule: N1404+ is a broad retrospective detector of written-register clause or... |
+| 2026-12-18 15:56 | [20261218T155615Z](EleutherAI--pythia-70m-L1-N1404-positive-20261218T155615Z), revises [20261218T150143Z](EleutherAI--pythia-70m-L1-N1404-positive-20261218T150143Z) | review | NEEDS_REVISION | 0.69 | 0.12 | General rule: N1404+ is a broad retrospective detector of written-register clause or... |
 | 2026-12-18 15:36 | [20261218T153649Z](EleutherAI--pythia-70m-L1-N1404-positive-20261218T153649Z), revises [20261218T150143Z](EleutherAI--pythia-70m-L1-N1404-positive-20261218T150143Z) | review | REJECTED | 0.58 | 0.12 | General rule: N1404+ is a broad retrospective detector of written-register clause or... |
 | 2026-12-18 15:10 | [20261218T151007Z](EleutherAI--pythia-70m-L1-N1404-positive-20261218T151007Z), revises [20261218T150143Z](EleutherAI--pythia-70m-L1-N1404-positive-20261218T150143Z) | review | VERIFIED | 0.77 | 0.12 | General rule: N1404+ is a broad retrospective detector of written-register clause or... |
 | 2026-12-18 15:01 | [20261218T150143Z](EleutherAI--pythia-70m-L1-N1404-positive-20261218T150143Z), revises [20261218T144540Z](EleutherAI--pythia-70m-L1-N1404-positive-20261218T144540Z) | review | NEEDS_REVISION | 0.68 | 0.12 | Broad retrospective clause-chain/formula detector: it crosses the line on full... |
