@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-09)
+**Latest status:** NEEDS_REVISION (2026-12-18)
 
 > The pole fires retrospectively on the concrete vocabulary of ordinary town-and-home life: the street and the public places a person passes, shops in or stays at (street, sidewalk, boulevard, alley, plaza, promenade, shop, store, bazaar, cafe, restaurant, bar, pub, hotel, motel, lounge, lobby, corridor), the shared rooms of a dwelling (home, room, kitchen, hall, porch, bathtub), and the small narrative words that put someone there (local, lived, sat, walked, went out, on his way, dinner, evening). It stays at zero on institutions and abstractions (library, museum, school, bank, church, hospital, market, square), on private rooms (bedroom, bathroom, garage, attic), on open landscape (river, forest, mountain, sea, field, farm) and on code, maths or other technical prose, even when a place word appears inside them.
 
@@ -10,6 +10,8 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 08:20 | [20261218T082006Z](EleutherAI--pythia-70m-L2-N1318-positive-20261218T082006Z) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.88 | 0.12 | The pole fires retrospectively on the concrete vocabulary of ordinary town-and-home... |
+| 2026-12-18 08:16 | [20261218T081652Z](EleutherAI--pythia-70m-L2-N1318-positive-20261218T081652Z) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.88 | 0.12 | The pole fires retrospectively on the concrete vocabulary of ordinary town-and-home... |
 | 2026-12-09 09:26 | [20261209T092604Z](EleutherAI--pythia-70m-L2-N1318-positive-20261209T092604Z) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.88 | 0.11 | The pole fires retrospectively on the concrete vocabulary of ordinary town-and-home... |
 | 2026-11-17 08:14 | [20261117T081421Z](EleutherAI--pythia-70m-L2-N1318-positive-20261117T081421Z) | review | NEEDS_REVISION (self-reviewed) | 0.88 | 0.9 | The pole fires retrospectively on the concrete vocabulary of ordinary town-and-home... |
 

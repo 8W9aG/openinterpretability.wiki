@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 07:36 | [20261218T073643Z](EleutherAI--pythia-70m-L2-N1245-positive-20261218T073643Z), revises [20261218T061043Z](EleutherAI--pythia-70m-L2-N1245-positive-20261218T061043Z) | review | VERIFIED | 0.85 | 0.12 | A broad, retrospective local-completion pole: it fires when a high-frequency English... |
 | 2026-12-18 06:20 | [20261218T062011Z](EleutherAI--pythia-70m-L2-N1245-positive-20261218T062011Z), revises [20261218T061043Z](EleutherAI--pythia-70m-L2-N1245-positive-20261218T061043Z) | review | VERIFIED | 0.95 | 0.12 | A broad, retrospective local-completion pole: it fires when a high-frequency English... |
 | 2026-12-18 06:10 | [20261218T061043Z](EleutherAI--pythia-70m-L2-N1245-positive-20261218T061043Z), revises [20261218T053216Z](EleutherAI--pythia-70m-L2-N1245-positive-20261218T053216Z) | review | NEEDS_REVISION | 0.85 | 0.12 | This is a broad, retrospective local-completion/function-word detector for... |
 | 2026-12-18 06:00 | [20261218T060001Z](EleutherAI--pythia-70m-L2-N1245-positive-20261218T060001Z), revises [20261218T053216Z](EleutherAI--pythia-70m-L2-N1245-positive-20261218T053216Z) | review | VERIFIED | 0.97 | 0.12 | This is a broad, retrospective local-completion/function-word detector for... |
