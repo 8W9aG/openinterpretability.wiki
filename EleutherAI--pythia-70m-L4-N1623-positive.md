@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 20:04 | [20261218T200415Z](EleutherAI--pythia-70m-L4-N1623-positive-20261218T200415Z), revises [20261218T192858Z](EleutherAI--pythia-70m-L4-N1623-positive-20261218T192858Z) | review | VERIFIED | 0.85 | 0.12 | Retrospective English scalar/ranked-predicate detector in report/expository prose: it... |
 | 2026-12-18 19:48 | [20261218T194836Z](EleutherAI--pythia-70m-L4-N1623-positive-20261218T194836Z), revises [20261218T192858Z](EleutherAI--pythia-70m-L4-N1623-positive-20261218T192858Z) | review | VERIFIED | 0.85 | 0.12 | Retrospective English scalar/ranked-predicate detector in report/expository prose: it... |
 | 2026-12-18 19:28 | [20261218T192858Z](EleutherAI--pythia-70m-L4-N1623-positive-20261218T192858Z) | review | NEEDS_REVISION | 0.65 | 0.12 | Retrospective English scalar/emphasis detector, biased toward copular and... |
 | 2026-12-18 19:12 | [20261218T191232Z](EleutherAI--pythia-70m-L4-N1623-positive-20261218T191232Z) | review | VERIFIED | 0.88 | 0.12 | Retrospective English scalar/emphasis detector, biased toward copular and... |

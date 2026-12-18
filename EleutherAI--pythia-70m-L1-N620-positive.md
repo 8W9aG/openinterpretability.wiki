@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 20:14 | [20261218T201424Z](EleutherAI--pythia-70m-L1-N620-positive-20261218T201424Z), revises [20261218T193547Z](EleutherAI--pythia-70m-L1-N620-positive-20261218T193547Z) | review | VERIFIED | 0.96 | 0.12 | Retrospective, narrow lexical/subword detector rather than a general content-word or... |
 | 2026-12-18 19:52 | [20261218T195245Z](EleutherAI--pythia-70m-L1-N620-positive-20261218T195245Z), revises [20261218T193547Z](EleutherAI--pythia-70m-L1-N620-positive-20261218T193547Z) | review | VERIFIED | 0.90 | 0.12 | Retrospective, narrow lexical/subword detector rather than a general content-word or... |
 | 2026-12-18 19:35 | [20261218T193547Z](EleutherAI--pythia-70m-L1-N620-positive-20261218T193547Z), revises [20261218T191956Z](EleutherAI--pythia-70m-L1-N620-positive-20261218T191956Z) | review | NEEDS_REVISION | 0.72 | 0.12 | This is a broad, retrospective lexical-salience detector that fires on... |
 | 2026-12-18 19:19 | [20261218T191956Z](EleutherAI--pythia-70m-L1-N620-positive-20261218T191956Z) | review | NEEDS_REVISION | 0.70 | 0.12 | Retrospective, narrow lexical detector for a learned cluster of familiar, semantically... |

@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 20:12 | [20261218T201257Z](EleutherAI--pythia-70m-L0-N1125-positive-20261218T201257Z), revises [20261218T193038Z](EleutherAI--pythia-70m-L0-N1125-positive-20261218T193038Z) | review | VERIFIED | 0.86 | 0.12 | At layer 0 this is a broad, context-free exact-token identity pole: a text is active... |
 | 2026-12-18 19:45 | [20261218T194534Z](EleutherAI--pythia-70m-L0-N1125-positive-20261218T194534Z), revises [20261218T193038Z](EleutherAI--pythia-70m-L0-N1125-positive-20261218T193038Z) | review | VERIFIED | 0.93 | 0.12 | At layer 0 this is a broad, context-free exact-token identity pole: a text is active... |
 | 2026-12-18 19:30 | [20261218T193038Z](EleutherAI--pythia-70m-L0-N1125-positive-20261218T193038Z) | review | NEEDS_REVISION | 0.84 | 0.12 | This is a broad, context-free layer-0 token-identity pole: a text is active (weakly or... |
 
