@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 12:29 | [20261218T122908Z](EleutherAI--pythia-70m-L1-N1121-positive-20261218T122908Z), revises [20261218T093258Z](EleutherAI--pythia-70m-L1-N1121-positive-20261218T093258Z) | review | VERIFIED | 0.90 | 0.12 | Broad retrospective tokenizer-continuation/completion pole: the unit fires at peak... |
 | 2026-12-18 09:51 | [20261218T095154Z](EleutherAI--pythia-70m-L1-N1121-positive-20261218T095154Z), revises [20261218T093258Z](EleutherAI--pythia-70m-L1-N1121-positive-20261218T093258Z) | review | VERIFIED | 0.84 | 0.12 | Broad retrospective tokenizer-continuation/completion pole: the unit fires at peak... |
 | 2026-12-18 09:32 | [20261218T093258Z](EleutherAI--pythia-70m-L1-N1121-positive-20261218T093258Z), revises [20261218T091357Z](EleutherAI--pythia-70m-L1-N1121-positive-20261218T091357Z) | review | NEEDS_REVISION | 0.60 | 0.12 | Broad retrospective tokenizer-continuation/completion pole: it is quiet on... |
 | 2026-12-18 09:13 | [20261218T091357Z](EleutherAI--pythia-70m-L1-N1121-positive-20261218T091357Z) | review | NEEDS_REVISION | 0.70 | 0.12 | Broad retrospective tokenizer-continuation/completion pole: it is only weakly active... |

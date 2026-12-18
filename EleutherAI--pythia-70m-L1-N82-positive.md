@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 11:51 | [20261218T115155Z](EleutherAI--pythia-70m-L1-N82-positive-20261218T115155Z), revises [20261218T112956Z](EleutherAI--pythia-70m-L1-N82-positive-20261218T112956Z) | review | VERIFIED | 0.85 | 0.12 | This is a broad retrospective non-prose/rare-token detector with a weak-band floor: it... |
 | 2026-12-18 11:37 | [20261218T113739Z](EleutherAI--pythia-70m-L1-N82-positive-20261218T113739Z), revises [20261218T112956Z](EleutherAI--pythia-70m-L1-N82-positive-20261218T112956Z) | review | VERIFIED | 0.90 | 0.12 | This is a broad retrospective non-prose/rare-token detector with a weak-band floor: it... |
 | 2026-12-18 11:29 | [20261218T112956Z](EleutherAI--pythia-70m-L1-N82-positive-20261218T112956Z), revises [20261218T111431Z](EleutherAI--pythia-70m-L1-N82-positive-20261218T111431Z) | review | NEEDS_REVISION | 0.81 | 0.12 | Broad retrospective token/register detector. It reaches the line on (a) structural... |
 | 2026-12-18 11:14 | [20261218T111431Z](EleutherAI--pythia-70m-L1-N82-positive-20261218T111431Z) | review | NEEDS_REVISION | 0.82 | 0.12 | General rule: this is a retrospective non-prose/rare-token detector; it fires at or... |

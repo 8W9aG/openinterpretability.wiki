@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 11:48 | [20261218T114815Z](EleutherAI--pythia-70m-L0-N1025-positive-20261218T114815Z), revises [20261218T110902Z](EleutherAI--pythia-70m-L0-N1025-positive-20261218T110902Z) | review | VERIFIED | 0.88 | 0.12 | General rule: this is a broad, retrospective, context-free layer-0 tokenizer-piece... |
 | 2026-12-18 11:24 | [20261218T112442Z](EleutherAI--pythia-70m-L0-N1025-positive-20261218T112442Z), revises [20261218T110902Z](EleutherAI--pythia-70m-L0-N1025-positive-20261218T110902Z) | review | VERIFIED | 0.93 | 0.12 | General rule: this is a broad, retrospective, context-free layer-0 tokenizer-piece... |
 | 2026-12-18 11:09 | [20261218T110902Z](EleutherAI--pythia-70m-L0-N1025-positive-20261218T110902Z), revises [20261218T105343Z](EleutherAI--pythia-70m-L0-N1025-positive-20261218T105343Z) | review | NEEDS_REVISION | 0.76 | 0.12 | Retrospective, context-free layer-0 tokenizer-piece detector: strength is fixed by the... |
 | 2026-12-18 10:53 | [20261218T105343Z](EleutherAI--pythia-70m-L0-N1025-positive-20261218T105343Z), revises [20261218T101739Z](EleutherAI--pythia-70m-L0-N1025-positive-20261218T101739Z) | review | NEEDS_REVISION | 0.88 | 0.12 | Broad, retrospective, context-free layer-0 tokenizer-piece detector: 100% of... |

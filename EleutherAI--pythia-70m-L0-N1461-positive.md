@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 13:41 | [20261218T134153Z](EleutherAI--pythia-70m-L0-N1461-positive-20261218T134153Z), revises [20261218T090919Z](EleutherAI--pythia-70m-L0-N1461-positive-20261218T090919Z) | review | VERIFIED | 1.00 | 0.12 | Broad, retrospective, context-free layer-0 exact-BPE-token detector: a text's strength... |
 | 2026-12-18 09:25 | [20261218T092515Z](EleutherAI--pythia-70m-L0-N1461-positive-20261218T092515Z), revises [20261218T090919Z](EleutherAI--pythia-70m-L0-N1461-positive-20261218T090919Z) | review | VERIFIED | 0.92 | 0.12 | Broad, retrospective, context-free layer-0 exact-BPE-token detector: a text's strength... |
 | 2026-12-18 09:09 | [20261218T090919Z](EleutherAI--pythia-70m-L0-N1461-positive-20261218T090919Z), revises [20261218T084925Z](EleutherAI--pythia-70m-L0-N1461-positive-20261218T084925Z) | review | NEEDS_REVISION | 0.73 | 0.12 | Broad, retrospective, context-free layer-0 exact-BPE-token detector: a text's strength... |
 | 2026-12-18 08:49 | [20261218T084925Z](EleutherAI--pythia-70m-L0-N1461-positive-20261218T084925Z) | review | NEEDS_REVISION | 0.82 | 0.12 | Retrospective, context-free layer-0 exact-BPE-token detector (broad): a text is ACTIVE... |

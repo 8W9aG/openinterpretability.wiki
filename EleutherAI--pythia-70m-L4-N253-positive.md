@@ -2,14 +2,17 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-12-18)
+**Latest status:** REJECTED (2026-12-18)
 
-> Broad retrospective lexical/content-and-marked-token detector with long context integration: it peaks on the current token when that token is an information-bearing or orthographically marked item—a noun, verb, adjective/adverb or other specific content word (even in short, basic or repeated clauses), or a marked symbol/operator such as ';', '+', square/parenthesis brackets or §/¶/‡—and atypical sequences can accumulate weak activation when they contain such an item. It stays below the line on predictable high-frequency runs: ordinary auxiliary/pronoun or subordinator function-word lists, arithmetic number progressions, repeated curly/angle bracket pairs, plain section/chapter/part/figure label lists, and most repeated timestamp runs, while lists containing a marked item such as 'yet', 'ours', 'para' or 'no', newline-separated lists, and occasional zero-padded timestamp fields such as 03/09 can cross weakly.
+> Broad retrospective context-integrating structural/lexical-complexity dial: it accumulates over roughly the preceding 50–120 tokens and peaks on the current most contentful or structurally marked token when the span contains several clause/sentence segments, distinct content or discourse items, varied numeric/timing/code fields, or several repetitions of a multi-word clause (even a common one), so it crosses weakly for a multi-clause descriptive sentence, two or more multi-clause phatic/hospitality sentences, a varied list of distinct short function/discourse items, a repeated clause or structured numeric/bracket sequence, and is stronger for stacked English prose, technical/literary lists, or long multi-clause non-Latin text. It stays below on a homogeneous run of a single bare word or a repeated two-word phrase without clause structure, short single-clause formulas/idioms/quotes, a one-line formal request with salutation, short document identifiers/imprints, and very basic four-clause SOV Devanagari kinship/food sequences made only of core vocabulary; Devanagari crosses weakly once a proper name, loan/less-core noun, or descriptive modifier is present, and short symbol-bearing statements with only one clause stay below.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 12:15 | [20261218T121557Z](EleutherAI--pythia-70m-L4-N253-positive-20261218T121557Z), revises [20261218T115346Z](EleutherAI--pythia-70m-L4-N253-positive-20261218T115346Z) | review | REJECTED | 0.55 | 0.12 | Broad retrospective context-integrating structural/lexical-complexity dial: it... |
+| 2026-12-18 11:53 | [20261218T115346Z](EleutherAI--pythia-70m-L4-N253-positive-20261218T115346Z), revises [20261218T111945Z](EleutherAI--pythia-70m-L4-N253-positive-20261218T111945Z) | review | NEEDS_REVISION | 0.79 | 0.12 | Broad retrospective context-integrating lexical/marked-token detector: over roughly... |
+| 2026-12-18 11:19 | [20261218T111945Z](EleutherAI--pythia-70m-L4-N253-positive-20261218T111945Z), revises [20261218T105450Z](EleutherAI--pythia-70m-L4-N253-positive-20261218T105450Z) | review | NEEDS_REVISION | 0.68 | 0.12 | Broad retrospective lexical/content-and-marked-token detector with long context... |
 | 2026-12-18 11:13 | [20261218T111331Z](EleutherAI--pythia-70m-L4-N253-positive-20261218T111331Z), revises [20261218T105450Z](EleutherAI--pythia-70m-L4-N253-positive-20261218T105450Z) | review | VERIFIED | 0.82 | 0.12 | Broad retrospective lexical/content-and-marked-token detector with long context... |
 | 2026-12-18 10:54 | [20261218T105450Z](EleutherAI--pythia-70m-L4-N253-positive-20261218T105450Z) | review | REJECTED | 0.49 | 0.12 | Broad retrospective lexical-richness/content-elaboration dial: it integrates over... |
 
