@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 09:19 | [20261218T091919Z](EleutherAI--pythia-70m-L4-N1727-positive-20261218T091919Z), revises [20261218T054151Z](EleutherAI--pythia-70m-L4-N1727-positive-20261218T054151Z) | review | VERIFIED | 0.93 | 0.12 | General rule (retrospective): the pole fires on the token that asserts or frames a... |
 | 2026-12-18 06:07 | [20261218T060701Z](EleutherAI--pythia-70m-L4-N1727-positive-20261218T060701Z), revises [20261218T054151Z](EleutherAI--pythia-70m-L4-N1727-positive-20261218T054151Z) | review | VERIFIED | 0.82 | 0.12 | General rule (retrospective): the pole fires on the token that asserts or frames a... |
 | 2026-12-18 05:41 | [20261218T054151Z](EleutherAI--pythia-70m-L4-N1727-positive-20261218T054151Z) | review | NEEDS_REVISION | 0.88 | 0.12 | General rule: the pole fires when a text asserts a relation among two or more... |
 | 2026-12-18 05:30 | [20261218T053046Z](EleutherAI--pythia-70m-L4-N1727-positive-20261218T053046Z) | review | VERIFIED | 0.90 | 0.12 | General rule: the pole fires when a text asserts a relation among two or more... |

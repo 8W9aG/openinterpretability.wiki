@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 09:01 | [20261218T090137Z](EleutherAI--pythia-70m-L1-N534-positive-20261218T090137Z), revises [20261218T083128Z](EleutherAI--pythia-70m-L1-N534-positive-20261218T083128Z) | review | VERIFIED | 0.88 | 0.12 | Broad, retrospective completion detector: it fires strongest when the current token is... |
 | 2026-12-18 08:40 | [20261218T084047Z](EleutherAI--pythia-70m-L1-N534-positive-20261218T084047Z), revises [20261218T083128Z](EleutherAI--pythia-70m-L1-N534-positive-20261218T083128Z) | review | VERIFIED | 0.82 | 0.12 | Broad, retrospective completion detector: it fires strongest when the current token is... |
 | 2026-12-18 08:31 | [20261218T083128Z](EleutherAI--pythia-70m-L1-N534-positive-20261218T083128Z) | review | NEEDS_REVISION | 0.71 | 0.12 | Retrospective detector for the later or embedded token that closes a familiar bound... |
 
