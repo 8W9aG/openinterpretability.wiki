@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-12-02)
+**Latest status:** REJECTED (2026-12-18)
 
 > A broad, low-amplitude sentence-continuation unit: it fires on the token that closes a clause-initial or closing parenthesis group. In code it peaks on the ');', '};' that shuts a nested call; in prose it peaks on the opening paren of a following-argument, on 'after'/' before' plus dative-ish connectives (' o', ' con'), and on ordinary number-noun slots (' ten').
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 11:36 | [20261218T113608Z](EleutherAI--pythia-70m-L4-N838-positive-20261218T113608Z), revises [20261202T142622Z](EleutherAI--pythia-70m-L4-N838-positive-20261202T142622Z) | reevaluation | REJECTED (self-reviewed) | 0.58 | 0.12 | A broad, low-amplitude sentence-continuation unit: it fires on the token that closes a... |
 | 2026-12-02 16:08 | [20261202T160842Z](EleutherAI--pythia-70m-L4-N838-positive-20261202T160842Z), revises [20261202T142622Z](EleutherAI--pythia-70m-L4-N838-positive-20261202T142622Z) | review | REJECTED (self-reviewed) | 0.58 | 0.10 | A broad, low-amplitude sentence-continuation unit: it fires on the token that closes a... |
 | 2026-12-02 14:26 | [20261202T142622Z](EleutherAI--pythia-70m-L4-N838-positive-20261202T142622Z) | review | REJECTED (self-reviewed) | 0.47 | 0.10 | This pole is a small-scale delimiter/separator marker: it fires most on the short... |
 

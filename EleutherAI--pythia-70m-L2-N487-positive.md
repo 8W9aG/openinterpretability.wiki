@@ -2,14 +2,17 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-12-18)
+**Latest status:** NEEDS_REVISION (2026-12-18)
 
-> Broad, retrospective, additive layer-2 detector of surface complexity: it is driven by word-internal subword continuation fragments in any script (strongest for bare fragments such as 'ж' in продовжить, 'ear' in Researcher, 'al', 'kan', 'er', 'esc', 'vision') and, more weakly, by content-rich tokens and compact code/markup operators or attributes when several such elements occur together; isolated whole-word copies of those strings (ear, al, kan, ж, і, ils, esc), short plain sentences, tiny tags, and plain indented number/return lists stay below the line. Strength accumulates over many content-rich clauses, so long narrative or long repetitive lists eventually cross in the weak band, and very short content-rich noun lists or sentences can just cross only when peaking on an already high-activation noun token such as ' pen' or ' pan'; removing one fragment or operator lowers strength, and the Jacobian whitespace/indentation promotion is output-side formatting rather than lookahead.
+> Broad, retrospective, additive detector of marked surface/formulaic complexity: it fires strongly on a short SQL-like 'select … from' frame, on the bare past-tense token ' changed', and on a code chain combining a camelCase call with an 'apt-get install' command, and weakly when several stranded BPE continuation pieces accumulate (e.g. repeated Spanish -ación/-ción in a clause), a short CJK clause contains 好, or a very long run of simple repetitive prose has accumulated past roughly a hundred tokens. Short ordinary sentences in English, Spanish, Russian and other languages, isolated rare whole words, isolated accented/Cyrillic fragments, short CLI/URL/brace/definition snippets, and short written-word lists stay below the line; peaks fall on the token completing the frame or fragment, and the Jacobian whitespace promotion is output-side formatting, not lookahead.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 09:24 | [20261218T092452Z](EleutherAI--pythia-70m-L2-N487-positive-20261218T092452Z), revises [20261218T090523Z](EleutherAI--pythia-70m-L2-N487-positive-20261218T090523Z) | review | NEEDS_REVISION | 0.74 | 0.12 | Broad, retrospective, additive detector of marked surface/formulaic complexity: it... |
+| 2026-12-18 09:05 | [20261218T090523Z](EleutherAI--pythia-70m-L2-N487-positive-20261218T090523Z), revises [20261218T084650Z](EleutherAI--pythia-70m-L2-N487-positive-20261218T084650Z) | review | NEEDS_REVISION | 0.78 | 0.12 | Broad, retrospective, context-accumulating detector of marked BPE continuation pieces... |
+| 2026-12-18 08:46 | [20261218T084650Z](EleutherAI--pythia-70m-L2-N487-positive-20261218T084650Z) | review | NEEDS_REVISION | 0.66 | 0.12 | Broad, retrospective, additive layer-2 detector of surface complexity: it is driven by... |
 | 2026-12-18 08:30 | [20261218T083020Z](EleutherAI--pythia-70m-L2-N487-positive-20261218T083020Z) | review | REJECTED | 0.58 | 0.12 | Broad, retrospective, additive layer-2 detector of surface complexity: it is driven by... |
 | 2026-12-18 06:27 | [20261218T062757Z](EleutherAI--pythia-70m-L2-N487-positive-20261218T062757Z) | review | VERIFIED | 0.78 | 0.12 | Broad, retrospective, additive layer-2 detector of surface complexity: it is driven by... |
 
