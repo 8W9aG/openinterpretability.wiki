@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 23:52 | [20261217T235249Z](EleutherAI--pythia-70m-L1-N428-positive-20261217T235249Z), revises [20261217T230159Z](EleutherAI--pythia-70m-L1-N428-positive-20261217T230159Z) | review | VERIFIED | 0.85 | 0.12 | Broad retrospective detector for an overt lexical (non-pronoun, non-existential)... |
 | 2026-12-17 23:13 | [20261217T231326Z](EleutherAI--pythia-70m-L1-N428-positive-20261217T231326Z), revises [20261217T230159Z](EleutherAI--pythia-70m-L1-N428-positive-20261217T230159Z) | review | VERIFIED | 0.82 | 0.12 | Broad retrospective detector for an overt lexical (non-pronoun, non-existential)... |
 | 2026-12-17 23:01 | [20261217T230159Z](EleutherAI--pythia-70m-L1-N428-positive-20261217T230159Z) | review | NEEDS_REVISION | 0.78 | 0.12 | Broad retrospective lexical-subject/predicate-onset detector with a restriction/change... |
 
