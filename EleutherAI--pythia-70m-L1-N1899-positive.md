@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 13:55 | [20261218T135551Z](EleutherAI--pythia-70m-L1-N1899-positive-20261218T135551Z), revises [20261218T095255Z](EleutherAI--pythia-70m-L1-N1899-positive-20261218T095255Z) | review | VERIFIED | 0.93 | 0.12 | General rule: this is a retrospective, sparse detector of contextually marked... |
 | 2026-12-18 10:04 | [20261218T100417Z](EleutherAI--pythia-70m-L1-N1899-positive-20261218T100417Z), revises [20261218T095255Z](EleutherAI--pythia-70m-L1-N1899-positive-20261218T095255Z) | review | VERIFIED | 0.82 | 0.12 | General rule: this is a retrospective, sparse detector of contextually marked... |
 | 2026-12-18 09:52 | [20261218T095255Z](EleutherAI--pythia-70m-L1-N1899-positive-20261218T095255Z), revises [20261218T092920Z](EleutherAI--pythia-70m-L1-N1899-positive-20261218T092920Z) | review | NEEDS_REVISION | 0.97 | 0.12 | Retrospective, sparse detector that crosses when a clause's marked content is... |
 | 2026-12-18 09:29 | [20261218T092920Z](EleutherAI--pythia-70m-L1-N1899-positive-20261218T092920Z), revises [20261218T090025Z](EleutherAI--pythia-70m-L1-N1899-positive-20261218T090025Z) | review | NEEDS_REVISION | 0.71 | 0.12 | General rule: this is a retrospective, sparse detector of the final or non-initial... |

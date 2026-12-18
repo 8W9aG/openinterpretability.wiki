@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 15:41 | [20261218T154143Z](EleutherAI--pythia-70m-L1-N149-positive-20261218T154143Z), revises [20261218T062308Z](EleutherAI--pythia-70m-L1-N149-positive-20261218T062308Z) | review | VERIFIED | 0.84 | 0.12 | Broad retrospective tokenizer-surface/rare-token detector with a secondary English... |
 | 2026-12-18 06:48 | [20261218T064838Z](EleutherAI--pythia-70m-L1-N149-positive-20261218T064838Z), revises [20261218T062308Z](EleutherAI--pythia-70m-L1-N149-positive-20261218T062308Z) | review | VERIFIED | 0.85 | 0.12 | Broad retrospective tokenizer-surface/rare-token detector with a secondary English... |
 | 2026-12-18 06:23 | [20261218T062308Z](EleutherAI--pythia-70m-L1-N149-positive-20261218T062308Z), revises [20261218T060613Z](EleutherAI--pythia-70m-L1-N149-positive-20261218T060613Z) | review | NEEDS_REVISION | 0.69 | 0.12 | Broad retrospective tokenizer-surface and boundary detector: strongly ACTIVE when a... |
 | 2026-12-18 06:06 | [20261218T060613Z](EleutherAI--pythia-70m-L1-N149-positive-20261218T060613Z) | review | NEEDS_REVISION | 0.70 | 0.12 | General rule: this broad retrospective tokenizer-surface detector fires when the... |
