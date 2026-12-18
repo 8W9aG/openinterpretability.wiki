@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-12-17)
+**Latest status:** VERIFIED (2026-12-18)
 
 > This is a broad retrospective lexical-stem and boundary detector, weakly active on ordinary space-prefixed content words in fluent prose and on isolated symbol/newline edges; it crosses the line on standalone spaces/newlines at formatting or trailing-whitespace boundaries (comments, markup, here-doc lines, before line breaks), on occasional non-Latin or replacement-script tokens, and on familiar non-generic English/Latin-root word pieces when they occur as information-bearing tokens in a locally coherent clause—whether whole space-prefixed content words such as heart, blood, sand, cob, organ, integer or printf, common modals such as can or could carried by a medical/material clause, or word-initial/internal stems split out of longer words (chron-, ange/phalang-, libr-, marginal-, municip-, encephal-, NONINFRING-ING, and Garden's arden). It stays below the line on bare sentence-initial whole words (Corn), word-final suffix or name continuations (marginalia 'ia', Debbie 'bie', technologist 'ologist', Spanish 'ing', German 'äh'), unsplit opaque rare words or abbreviations (chemotherapy, MRI, pancreas, oscilloscope), semicolon/period inventories, jumbled function words, compact generic code, and non-English sentences whose stems do not match a familiar English/Latin root (mercado/domingos, Zug/fährt).
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 18:09 | [20261218T180924Z](EleutherAI--pythia-70m-L5-N1404-positive-20261218T180924Z), revises [20261217T153812Z](EleutherAI--pythia-70m-L5-N1404-positive-20261217T153812Z) | review | VERIFIED | 0.75 | 0.12 | This is a broad retrospective lexical-stem and boundary detector, weakly active on... |
 | 2026-12-17 15:58 | [20261217T155857Z](EleutherAI--pythia-70m-L5-N1404-positive-20261217T155857Z), revises [20261217T153812Z](EleutherAI--pythia-70m-L5-N1404-positive-20261217T153812Z) | review | VERIFIED | 0.72 | 0.12 | This is a broad retrospective lexical-stem and boundary detector, weakly active on... |
 | 2026-12-17 15:38 | [20261217T153812Z](EleutherAI--pythia-70m-L5-N1404-positive-20261217T153812Z), revises [20261217T152112Z](EleutherAI--pythia-70m-L5-N1404-positive-20261217T152112Z) | review | REJECTED | 0.54 | 0.12 | This is a broad retrospective token-boundary/irregularity detector: it is weakly... |
 | 2026-12-17 15:21 | [20261217T152112Z](EleutherAI--pythia-70m-L5-N1404-positive-20261217T152112Z) | review | NEEDS_REVISION | 0.63 | 0.12 | Broad retrospective word-onset and token-boundary detector: it peaks on a... |

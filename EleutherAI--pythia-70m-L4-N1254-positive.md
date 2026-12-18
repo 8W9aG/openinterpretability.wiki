@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 17:59 | [20261218T175909Z](EleutherAI--pythia-70m-L4-N1254-positive-20261218T175909Z), revises [20261218T170705Z](EleutherAI--pythia-70m-L4-N1254-positive-20261218T170705Z) | review | VERIFIED | 0.85 | 0.12 | Broad retrospective detector of a non-canonical medial boundary or formal premodifier... |
 | 2026-12-18 17:36 | [20261218T173652Z](EleutherAI--pythia-70m-L4-N1254-positive-20261218T173652Z), revises [20261218T170705Z](EleutherAI--pythia-70m-L4-N1254-positive-20261218T170705Z) | review | VERIFIED | 0.80 | 0.12 | Broad retrospective detector of a non-canonical medial boundary or formal premodifier... |
 | 2026-12-18 17:07 | [20261218T170705Z](EleutherAI--pythia-70m-L4-N1254-positive-20261218T170705Z), revises [20261218T162416Z](EleutherAI--pythia-70m-L4-N1254-positive-20261218T162416Z) | review | NEEDS_REVISION | 0.82 | 0.12 | Broad retrospective detector of a non-canonical medial boundary or formal premodifier:... |
 | 2026-12-18 16:24 | [20261218T162416Z](EleutherAI--pythia-70m-L4-N1254-positive-20261218T162416Z), revises [20261218T145235Z](EleutherAI--pythia-70m-L4-N1254-positive-20261218T145235Z) | review | NEEDS_REVISION | 0.70 | 0.12 | General rule: a broad retrospective detector of a non-canonical medial interruption or... |

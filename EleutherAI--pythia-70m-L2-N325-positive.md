@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 17:55 | [20261218T175501Z](EleutherAI--pythia-70m-L2-N325-positive-20261218T175501Z), revises [20261218T105719Z](EleutherAI--pythia-70m-L2-N325-positive-20261218T105719Z) | review | VERIFIED | 0.97 | 0.12 | A broad retrospective everyday-content pole: its strong band is leisure, consumption... |
 | 2026-12-18 11:16 | [20261218T111639Z](EleutherAI--pythia-70m-L2-N325-positive-20261218T111639Z), revises [20261218T105719Z](EleutherAI--pythia-70m-L2-N325-positive-20261218T105719Z) | review | VERIFIED | 0.93 | 0.12 | A broad retrospective everyday-content pole: its strong band is leisure, consumption... |
 | 2026-12-18 10:57 | [20261218T105719Z](EleutherAI--pythia-70m-L2-N325-positive-20261218T105719Z) | reevaluation | NEEDS_REVISION (self-reviewed) | 0.78 | 0.12 | Fires retrospectively when the clause read so far describes a concrete human... |
 | 2026-11-15 07:23 | [20261115T072359Z](EleutherAI--pythia-70m-L2-N325-positive-20261115T072359Z) | review | NEEDS_REVISION (self-reviewed) | 0.78 | 0.9 | Fires retrospectively when the clause read so far describes a concrete human... |

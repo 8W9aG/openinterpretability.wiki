@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-12-17)
+**Latest status:** VERIFIED (2026-12-18)
 
 > Retrospective layer-0 fixed token-id lexicon detector: the current token alone sets activation, independent of context, syntax, language or meaning, and a text is active when any single token reaches 0.25×max. Strong trigger ids are Since/since, Because/because, Due/due, whole and entire; the broad weak band just above the line is a scattered learned set of token ids and subword fragments, including ' hours', ' hour', ' years', ' year', 'More', ' more', ' clay', ' part', ' parts', ' own', ' autumn', ' evaporated', ' depends', the fragment 'ALTH' in HEALTH, the fragment 'ils' in 'boils', and non-English subword/function ids such as Russian 'ы', 'ня', 'при', Ukrainian 'і', Greek 'τα', Hindi 'ी', Japanese 'った' and Arabic fragments. Ordinary words outside that learned set, including 'Owing to', 'If', 'Therefore', 'although', 'noon', 'lab', 'experiment' and 'fresh', stay quiet, so ordinary prose is quiet unless it happens to contain one of the weak-tail ids.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 17:49 | [20261218T174951Z](EleutherAI--pythia-70m-L0-N882-positive-20261218T174951Z), revises [20261217T164735Z](EleutherAI--pythia-70m-L0-N882-positive-20261217T164735Z) | review | VERIFIED | 0.94 | 0.12 | Retrospective layer-0 fixed token-id lexicon detector: the current token alone sets... |
 | 2026-12-17 16:54 | [20261217T165411Z](EleutherAI--pythia-70m-L0-N882-positive-20261217T165411Z), revises [20261217T164735Z](EleutherAI--pythia-70m-L0-N882-positive-20261217T164735Z) | review | VERIFIED | 0.97 | 0.12 | Retrospective layer-0 fixed token-id lexicon detector: the current token alone sets... |
 | 2026-12-17 16:47 | [20261217T164735Z](EleutherAI--pythia-70m-L0-N882-positive-20261217T164735Z) | review | NEEDS_REVISION | 0.89 | 0.12 | A layer-0 token-lexicon detector: activation is set by the current token id alone,... |
 | 2026-12-17 16:39 | [20261217T163947Z](EleutherAI--pythia-70m-L0-N882-positive-20261217T163947Z) | review | VERIFIED | 0.92 | 0.12 | A layer-0 token-lexicon detector: activation is set by the current token id alone,... |
