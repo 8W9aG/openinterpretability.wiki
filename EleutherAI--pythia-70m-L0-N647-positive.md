@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 03:23 | [20261218T032330Z](EleutherAI--pythia-70m-L0-N647-positive-20261218T032330Z), revises [20261218T020951Z](EleutherAI--pythia-70m-L0-N647-positive-20261218T020951Z) | review | VERIFIED | 0.95 | 0.12 | General rule: this is a broad, retrospective layer-0 exact-BPE-piece lexicon —... |
 | 2026-12-18 02:23 | [20261218T022334Z](EleutherAI--pythia-70m-L0-N647-positive-20261218T022334Z), revises [20261218T020951Z](EleutherAI--pythia-70m-L0-N647-positive-20261218T020951Z) | review | VERIFIED | 0.95 | 0.12 | General rule: this is a broad, retrospective layer-0 exact-BPE-piece lexicon —... |
 | 2026-12-18 02:09 | [20261218T020951Z](EleutherAI--pythia-70m-L0-N647-positive-20261218T020951Z) | review | NEEDS_REVISION | 0.84 | 0.12 | General rule: this is a retrospective layer-0 exact-token-piece lexicon (integrated... |
 
