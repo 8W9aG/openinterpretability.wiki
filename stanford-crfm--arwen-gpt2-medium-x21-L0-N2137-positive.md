@@ -4,12 +4,13 @@
 
 **Latest status:** NEEDS_REVISION (2026-12-19)
 
-> General rule: this layer-0 pole is retrospective and fires (at or above 0.25 of max) when the BPE tokenizer emits the word-final or continuation piece 'er' as its own token (alone or in 'ers'/'ering'/'ER'/space-prefixed ' er'), as in roof+er, row+er, snowboard+er, fre+er+ide, 29+er, Kerberos, geçerlidir and oferty. It also has a weak band just over the line on a few separately tokenized full words or fragments in technical, foreign or capitalized prose (observed: ' cluster', ' page', ' algorithm', ' Everything', ' Fer', bare 'r', 'cr', 'erc' in cerca); it stays quiet when 'er' sits inside one whole token and no weak-band piece is emitted (helper, watered, sweater, setter/getter, teacher, painter, Bäcker, boulanger), including long plain prose, while 'He wrote a helper function...header and footer...' is active because 'footer' splits to foot+er.
+> General rule: a retrospective layer-0 BPE-completion detector. It fires strongly when the tokenizer emits a separate continuation piece bearing 'er'/'ER' (also 'ers', 'erer', lower-case ' er') after a word stem, regardless of language or meaning: roofer, 29er, SOCCER, Kerberos, Meijer, meaner, oferty, talerze, geçerlidir, #footer. It is quiet when 'er' is buried in one whole token or is a capitalized word-initial piece: farmer, teacher, server, father, Bäcker, boulanger, ' ER', Er, Eric, Cerar. Weak-band exception class (0.25–0.45×max, just over the line): fragmented or residue pieces in code, foreign-language and capitalized prose can fire — observed 'erc' in cerca, 'cr' in a code option string, ' Fer' in Ferris, bare 'r' after Polish/Turkish diacritics, and sporadic whole tokens in mixed running prose such as Everything, cluster, cleaner, paper and slowly — so long plain prose stays quiet unless it contains one of these weak-band tokens.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-19 15:31 | [20261219T153115Z](stanford-crfm--arwen-gpt2-medium-x21-L0-N2137-positive-20261219T153115Z), revises [20261219T134904Z](stanford-crfm--arwen-gpt2-medium-x21-L0-N2137-positive-20261219T134904Z) | review | NEEDS_REVISION | 0.78 | 0.12 | General rule: a retrospective layer-0 BPE-completion detector. It fires strongly when... |
 | 2026-12-19 13:49 | [20261219T134904Z](stanford-crfm--arwen-gpt2-medium-x21-L0-N2137-positive-20261219T134904Z), revises [20261219T132007Z](stanford-crfm--arwen-gpt2-medium-x21-L0-N2137-positive-20261219T132007Z) | review | NEEDS_REVISION | 0.90 | 0.12 | General rule: this layer-0 pole is retrospective and fires (at or above 0.25 of max)... |
 | 2026-12-19 13:20 | [20261219T132007Z](stanford-crfm--arwen-gpt2-medium-x21-L0-N2137-positive-20261219T132007Z) | review | NEEDS_REVISION | 0.85 | 0.12 | General rule: this is a retrospective token-fragment detector at layer 0 that fires... |
 
