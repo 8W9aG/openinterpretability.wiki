@@ -2,14 +2,17 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-12-18)
+**Latest status:** NEEDS_REVISION (2026-12-19)
 
-> A broad, graded retrospective accumulator of noun-phrase specification and local boundary structure: it peaks on determiners/possessives, ordinals/cardinals, attributive modifiers before heads, split numeric/subword pieces, long comma/preposition enumerations (including repetitive 'X to Y' chains and eight-item nonsense lists), multi-line tab/CRLF layouts and repeated HTTP request blocks, and dense mixed comment wrappers such as alternating '<!-- TODO -->' and '/* */'. In the weak band it also fires on shorter modifier-rich English clauses/comments, Polish/Turkish coordinate clauses, Korean clauses with an explicit possessive or demonstrative plus stacked modifiers, modifier-rich German/Japanese clauses and longer multi-sentence French, but stays below the line on single short sentences in Spanish, Portuguese, Italian, French (even with stacked adjectives), Russian, Greek, Korean adjective-only stacks, Arabic, Hindi or Chinese, on long Spanish prose, bare repeated TODO or a single repeated comment marker such as '// // //', and sparse short nonsense lists.
+> Broad, graded retrospective accumulator of noun-phrase specification and local boundary structure: it is active on nearly all ordinary English prose, firing weakly (≈0.25–0.45) on a single salient determiner, possessive, preposition, conjunction, quantifier or punctuation boundary, and strongly (≈0.5–0.9) when a prenominal adjective/participle, ordinal, cardinal or rare technical word stacks before a noun, or when delimiter/comment/path/URL/markup cues stack. It stays quiet on terse SQL, sparse path/comment fragments without stacked cues, long accented Spanish/Italian/Greek/Arabic/Chinese/Hindi prose, short Spanish/Russian/Portuguese/Arabic/Korean/Vietnamese/Hindi clauses, and French/Polish sentences at 0.20–0.25 when no local cue crosses the line; short Greek/Chinese/Turkish/Polish/German clauses and long Russian/Korean prose can weakly cross when a rare, split, single-character, end-of-word or replacement-character token peaks (≈0.25–0.35).
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-19 00:15 | [20261219T001536Z](EleutherAI--pythia-70m-L5-N316-positive-20261219T001536Z), revises [20261219T000441Z](EleutherAI--pythia-70m-L5-N316-positive-20261219T000441Z) | review | NEEDS_REVISION | 0.79 | 0.12 | Broad, graded retrospective accumulator of noun-phrase specification and local... |
+| 2026-12-19 00:04 | [20261219T000441Z](EleutherAI--pythia-70m-L5-N316-positive-20261219T000441Z), revises [20261218T234120Z](EleutherAI--pythia-70m-L5-N316-positive-20261218T234120Z) | review | NEEDS_REVISION | 0.94 | 0.12 | Broad, graded retrospective accumulator of noun-phrase specification, structured... |
+| 2026-12-18 23:41 | [20261218T234120Z](EleutherAI--pythia-70m-L5-N316-positive-20261218T234120Z), revises [20261218T020625Z](EleutherAI--pythia-70m-L5-N316-positive-20261218T020625Z) | review | NEEDS_REVISION | 0.78 | 0.12 | A broad, graded retrospective accumulator of noun-phrase specification and local... |
 | 2026-12-18 02:22 | [20261218T022215Z](EleutherAI--pythia-70m-L5-N316-positive-20261218T022215Z), revises [20261218T020625Z](EleutherAI--pythia-70m-L5-N316-positive-20261218T020625Z) | review | VERIFIED | 0.82 | 0.12 | A broad, graded retrospective accumulator of noun-phrase specification and local... |
 | 2026-12-18 02:06 | [20261218T020625Z](EleutherAI--pythia-70m-L5-N316-positive-20261218T020625Z) | review | NEEDS_REVISION | 0.96 | 0.12 | A broad, graded retrospective specification accumulator that builds across a passage... |
 
