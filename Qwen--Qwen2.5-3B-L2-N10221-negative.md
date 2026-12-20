@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-19 22:38 | [20261219T223838Z](Qwen--Qwen2.5-3B-L2-N10221-negative-20261219T223838Z), revises [20261219T201931Z](Qwen--Qwen2.5-3B-L2-N10221-negative-20261219T201931Z) | review | VERIFIED | 0.78 | 0.12 | General rule: this is a sparse retrospective detector for a small lexical family of... |
 | 2026-12-19 21:05 | [20261219T210529Z](Qwen--Qwen2.5-3B-L2-N10221-negative-20261219T210529Z), revises [20261219T201931Z](Qwen--Qwen2.5-3B-L2-N10221-negative-20261219T201931Z) | review | VERIFIED | 0.97 | 0.12 | General rule: this is a sparse retrospective detector for a small lexical family of... |
 | 2026-12-19 20:19 | [20261219T201931Z](Qwen--Qwen2.5-3B-L2-N10221-negative-20261219T201931Z), revises [20261219T194342Z](Qwen--Qwen2.5-3B-L2-N10221-negative-20261219T194342Z) | review | NEEDS_REVISION | 0.82 | 0.12 | General rule: this is a sparse retrospective token-identity detector for a small set... |
 | 2026-12-19 19:43 | [20261219T194342Z](Qwen--Qwen2.5-3B-L2-N10221-negative-20261219T194342Z) | review | NEEDS_REVISION | 0.78 | 0.12 | General rule: this is a sparse, retrospective token-identity and wordpiece detector.... |
