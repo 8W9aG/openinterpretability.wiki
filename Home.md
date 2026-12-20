@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **10788** · units: **5508** · NEEDS_REVISION: 5751 · REJECTED: 1964 · VERIFIED: 3073
+Experiments: **10789** · units: **5509** · NEEDS_REVISION: 5751 · REJECTED: 1964 · VERIFIED: 3074
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,7 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-20](EleutherAI--pythia-70m-L1-N1041-positive-20261220T231841Z) | [EleutherAI/pythia-70m L1/N1041+](EleutherAI--pythia-70m-L1-N1041-positive) | review | VERIFIED (self-reviewed) | 1.00 | Retrospective and graded by construction, a broad early-layer pole, not plain narrative: it... |
 | [2026-12-20](EleutherAI--pythia-70m-L2-N1585-positive-20261220T171924Z) | [EleutherAI/pythia-70m L2/N1585+](EleutherAI--pythia-70m-L2-N1585-positive) | review | VERIFIED (self-reviewed) | 1.00 | Retrospective and graded by construction, a broad degree and emphasis adverb pole, not plain... |
 | [2026-12-20](Qwen--Qwen2.5-0.5B-L3-qwen2.5-0.5b-transcoders-F8091-20261220T170511Z) | [Qwen/Qwen2.5-0.5B L3/F8091 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L3-qwen2.5-0.5b-transcoders-F8091) | review | VERIFIED | 0.95 | Two things make it fire reliably. (1) The word right after "what" when that word is an auxiliary... |
 | [2026-12-20](Qwen--Qwen2.5-0.5B-L14-N4585-positive-20261220T155546Z) | [Qwen/Qwen2.5-0.5B L14/N4585+](Qwen--Qwen2.5-0.5B-L14-N4585-positive) | review | VERIFIED | 0.90 | Fires when the text writes out again an unfamiliar or long string that it has already given, in... |
