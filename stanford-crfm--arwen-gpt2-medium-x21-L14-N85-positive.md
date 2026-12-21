@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-21 14:36 | [20261221T143655Z](stanford-crfm--arwen-gpt2-medium-x21-L14-N85-positive-20261221T143655Z), revises [20261221T121208Z](stanford-crfm--arwen-gpt2-medium-x21-L14-N85-positive-20261221T121208Z) | review | VERIFIED | 0.92 | 0.12 | General rule: a broad retrospective specificity/quantity pole that crosses the line... |
 | 2026-12-21 13:29 | [20261221T132903Z](stanford-crfm--arwen-gpt2-medium-x21-L14-N85-positive-20261221T132903Z), revises [20261221T121208Z](stanford-crfm--arwen-gpt2-medium-x21-L14-N85-positive-20261221T121208Z) | review | VERIFIED | 0.87 | 0.12 | General rule: a broad retrospective specificity/quantity pole that crosses the line... |
 | 2026-12-21 12:12 | [20261221T121208Z](stanford-crfm--arwen-gpt2-medium-x21-L14-N85-positive-20261221T121208Z), revises [20261221T115403Z](stanford-crfm--arwen-gpt2-medium-x21-L14-N85-positive-20261221T115403Z) | review | NEEDS_REVISION | 0.64 | 0.12 | Retrospective specificity/measure pole. General rule: it crosses the line when a token... |
 | 2026-12-21 11:54 | [20261221T115403Z](stanford-crfm--arwen-gpt2-medium-x21-L14-N85-positive-20261221T115403Z) | review | NEEDS_REVISION | 0.70 | 0.12 | Retrospective quantity/specifier pole that fires strongly on cardinal quantity... |

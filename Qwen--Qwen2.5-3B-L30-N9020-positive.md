@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-21 14:29 | [20261221T142924Z](Qwen--Qwen2.5-3B-L30-N9020-positive-20261221T142924Z), revises [20261221T113853Z](Qwen--Qwen2.5-3B-L30-N9020-positive-20261221T113853Z) | review | VERIFIED | 0.80 | 0.12 | Retrospectively, this high-threshold pole fires on a compact, line-local cluster of... |
 | 2026-12-21 12:57 | [20261221T125746Z](Qwen--Qwen2.5-3B-L30-N9020-positive-20261221T125746Z), revises [20261221T113853Z](Qwen--Qwen2.5-3B-L30-N9020-positive-20261221T113853Z) | review | VERIFIED | 0.85 | 0.12 | Retrospectively, this high-threshold pole fires on a compact, line-local cluster of... |
 | 2026-12-21 11:38 | [20261221T113853Z](Qwen--Qwen2.5-3B-L30-N9020-positive-20261221T113853Z), revises [20261221T110500Z](Qwen--Qwen2.5-3B-L30-N9020-positive-20261221T110500Z) | review | NEEDS_REVISION | 0.70 | 0.12 | Retrospectively, this high-threshold pole fires at the rare delimiter or subword... |
 | 2026-12-21 11:05 | [20261221T110500Z](Qwen--Qwen2.5-3B-L30-N9020-positive-20261221T110500Z), revises [20261221T075110Z](Qwen--Qwen2.5-3B-L30-N9020-positive-20261221T075110Z) | review | NEEDS_REVISION | 0.70 | 0.12 | Retrospectively, this high-threshold pole fires on compact punctuation-dense machine... |
