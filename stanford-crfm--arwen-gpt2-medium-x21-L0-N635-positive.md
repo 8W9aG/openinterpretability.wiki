@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-21 22:32 | [20261221T223209Z](stanford-crfm--arwen-gpt2-medium-x21-L0-N635-positive-20261221T223209Z), revises [20261221T211320Z](stanford-crfm--arwen-gpt2-medium-x21-L0-N635-positive-20261221T211320Z) | review | VERIFIED | 0.82 | 0.12 | General rule: this broad retrospective unit fires whenever the current token is a... |
 | 2026-12-21 21:45 | [20261221T214537Z](stanford-crfm--arwen-gpt2-medium-x21-L0-N635-positive-20261221T214537Z), revises [20261221T211320Z](stanford-crfm--arwen-gpt2-medium-x21-L0-N635-positive-20261221T211320Z) | review | VERIFIED | 0.94 | 0.12 | General rule: this broad retrospective unit fires whenever the current token is a... |
 | 2026-12-21 21:13 | [20261221T211320Z](stanford-crfm--arwen-gpt2-medium-x21-L0-N635-positive-20261221T211320Z), revises [20261221T203820Z](stanford-crfm--arwen-gpt2-medium-x21-L0-N635-positive-20261221T203820Z) | review | NEEDS_REVISION | 0.83 | 0.12 | Broad retrospective detector of short, word- or identifier-initial BPE fragments that... |
 | 2026-12-21 20:38 | [20261221T203820Z](stanford-crfm--arwen-gpt2-medium-x21-L0-N635-positive-20261221T203820Z) | review | NEEDS_REVISION | 0.85 | 0.12 | This is a broad retrospective token-form unit: it peaks on short word-initial BPE/byte... |
