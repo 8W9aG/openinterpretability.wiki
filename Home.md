@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **10940** · units: **5560** · NEEDS_REVISION: 5813 · REJECTED: 1979 · VERIFIED: 3148
+Experiments: **10941** · units: **5561** · NEEDS_REVISION: 5813 · REJECTED: 1979 · VERIFIED: 3149
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,7 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-22](EleutherAI--pythia-70m-L0-N221-positive-20261222T172949Z) | [EleutherAI/pythia-70m L0/N221+](EleutherAI--pythia-70m-L0-N221-positive) | review | VERIFIED (self-reviewed) | 1.00 | Retrospective and broad, a scattered storybook token pole, weakly active on ordinary prose that... |
 | [2026-12-22](Qwen--Qwen2.5-3B-L15-N5052-positive-20261222T165817Z) | [Qwen/Qwen2.5-3B L15/N5052+](Qwen--Qwen2.5-3B-L15-N5052-positive) | review | VERIFIED | 0.78 | This is a retrospective detector for a recognizable specialist term or named identifier embedded... |
 | [2026-12-22](stanford-crfm--arwen-gpt2-medium-x21-L12-N2732-positive-20261222T153804Z) | [stanford-crfm/arwen-gpt2-medium-x21 L12/N2732+](stanford-crfm--arwen-gpt2-medium-x21-L12-N2732-positive) | review | VERIFIED | 0.82 | General rule: this is a retrospective self-reference and personal-embodiment pole that fires... |
 | [2026-12-22](stanford-crfm--arwen-gpt2-medium-x21-L12-N2732-positive-20261222T152218Z) | [stanford-crfm/arwen-gpt2-medium-x21 L12/N2732+](stanford-crfm--arwen-gpt2-medium-x21-L12-N2732-positive) | review | NEEDS_REVISION | 0.80 | General rule: this is a retrospective self-and-personal-embodiment pole, strongest on self-... |
