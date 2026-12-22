@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **10934** · units: **5556** · NEEDS_REVISION: 5812 · REJECTED: 1979 · VERIFIED: 3143
+Experiments: **10936** · units: **5558** · NEEDS_REVISION: 5812 · REJECTED: 1979 · VERIFIED: 3145
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,8 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-22](Qwen--Qwen2.5-3B-L31-N7106-negative-20261222T112050Z) | [Qwen/Qwen2.5-3B L31/N7106−](Qwen--Qwen2.5-3B-L31-N7106-negative) | review | VERIFIED | 0.97 | This pole is a retrospective baking/recipe-instruction detector: it fires strongly on imperative... |
+| [2026-12-22](EleutherAI--pythia-70m-L3-N985-positive-20261222T111746Z) | [EleutherAI/pythia-70m L3/N985+](EleutherAI--pythia-70m-L3-N985-positive) | review | VERIFIED (self-reviewed) | 1.00 | Retrospective and broad, centred on the token ' or' and a small set of function-word frames. It... |
 | [2026-12-22](Qwen--Qwen2.5-3B-L2-N3969-negative-20261222T090153Z) | [Qwen/Qwen2.5-3B L2/N3969−](Qwen--Qwen2.5-3B-L2-N3969-negative) | review | VERIFIED | 0.74 | General rule: this is a retrospective, token-identity detector for a sparse set of marked BPE... |
 | [2026-12-22](Qwen--Qwen2.5-3B-L16-N3989-positive-20261222T084314Z) | [Qwen/Qwen2.5-3B L16/N3989+](Qwen--Qwen2.5-3B-L16-N3989-positive) | review | VERIFIED | 0.88 | Retrospective, very sparse surface-frame detector whose above-line crossings are limited to four... |
 | [2026-12-22](Qwen--Qwen2.5-3B-L10-N1730-negative-20261222T083900Z) | [Qwen/Qwen2.5-3B L10/N1730−](Qwen--Qwen2.5-3B-L10-N1730-negative) | review | VERIFIED | 0.92 | It is a retrospective blameworthy-conduct detector: it fires strongly on marked illegal,... |
