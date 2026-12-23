@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **11012** · units: **5621** · NEEDS_REVISION: 5835 · REJECTED: 1983 · VERIFIED: 3194
+Experiments: **11017** · units: **5623** · NEEDS_REVISION: 5839 · REJECTED: 1984 · VERIFIED: 3194
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,11 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-23](Qwen--Qwen2.5-3B-L29-N1070-positive-20261223T172007Z) | [Qwen/Qwen2.5-3B L29/N1070+](Qwen--Qwen2.5-3B-L29-N1070-positive) | review | NEEDS_REVISION | 0.73 | Retrospective, sparse detector of sharply primed local continuations: it peaks when the current... |
+| [2026-12-23](Qwen--Qwen2.5-3B-L25-N8093-positive-20261223T170532Z) | [Qwen/Qwen2.5-3B L25/N8093+](Qwen--Qwen2.5-3B-L25-N8093-positive) | review | NEEDS_REVISION | 0.66 | This is a retrospective, sparse long-range token-repetition (induction) pole: it peaks on a... |
+| [2026-12-23](Qwen--Qwen2.5-3B-L27-N1702-positive-20261223T162800Z) | [Qwen/Qwen2.5-3B L27/N1702+](Qwen--Qwen2.5-3B-L27-N1702-positive) | review | NEEDS_REVISION | 0.93 | This is a broad retrospective non-English/non-Latin-script detector that also carries a weak... |
+| [2026-12-23](Qwen--Qwen2.5-3B-L25-N8093-positive-20261223T155634Z) | [Qwen/Qwen2.5-3B L25/N8093+](Qwen--Qwen2.5-3B-L25-N8093-positive) | review | REJECTED | 0.55 | Retrospective long-context canonical-completion pole: after an established context (input... |
+| [2026-12-23](Qwen--Qwen2.5-3B-L35-N10274-positive-20261223T145925Z) | [Qwen/Qwen2.5-3B L35/N10274+](Qwen--Qwen2.5-3B-L35-N10274-positive) | review | NEEDS_REVISION | 0.70 | Retrospective detector of short word-initial or inside-word BPE split fragments that Qwen emits... |
 | [2026-12-23](Qwen--Qwen2.5-3B-L26-N8745-positive-20261223T131842Z) | [Qwen/Qwen2.5-3B L26/N8745+](Qwen--Qwen2.5-3B-L26-N8745-positive) | review | REJECTED | 0.58 | This is a retrospective contextual-surprisal and marked-continuation pole: it peaks when the... |
 | [2026-12-23](EleutherAI--pythia-70m-L1-N1681-positive-20261223T111651Z) | [EleutherAI/pythia-70m L1/N1681+](EleutherAI--pythia-70m-L1-N1681-positive) | review | VERIFIED (self-reviewed) | 1.00 | Retrospective embedded-question pole, not a direct-question pole. It fires on a lowercase... |
 | [2026-12-23](Qwen--Qwen2.5-3B-L26-N8745-positive-20261223T105315Z) | [Qwen/Qwen2.5-3B L26/N8745+](Qwen--Qwen2.5-3B-L26-N8745-positive) | review | NEEDS_REVISION | 0.79 | This is a sparse retrospective elaborative-continuation pole: it rises when the local clause... |
