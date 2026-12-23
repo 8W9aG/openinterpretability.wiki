@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **10992** · units: **5605** · NEEDS_REVISION: 5829 · REJECTED: 1980 · VERIFIED: 3183
+Experiments: **10999** · units: **5612** · NEEDS_REVISION: 5830 · REJECTED: 1981 · VERIFIED: 3188
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,13 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L21-qwen2.5-0.5b-transcoders-F3001-20261223T060720Z) | [Qwen/Qwen2.5-0.5B L21/F3001 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L21-qwen2.5-0.5b-transcoders-F3001) | review | VERIFIED | 0.95 | Very sparse: it fires on the first piece of a few words split into subword tokens, never on a... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L20-qwen2.5-0.5b-transcoders-F13799-20261223T055830Z) | [Qwen/Qwen2.5-0.5B L20/F13799 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L20-qwen2.5-0.5b-transcoders-F13799) | review | VERIFIED | 0.90 | Fires on Spanish, Portuguese or Italian running text, with the peak usually on a possessive or... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L17-N2747-positive-20261223T055816Z) | [Qwen/Qwen2.5-0.5B L17/N2747+](Qwen--Qwen2.5-0.5B-L17-N2747-positive) | review | REJECTED | 0.55 | Sparse retrospective detector of the key word in a stock predicate phrase, in two tiers. Tier 1... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L17-qwen2.5-0.5b-transcoders-F10989-20261223T055546Z) | [Qwen/Qwen2.5-0.5B L17/F10989 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L17-qwen2.5-0.5b-transcoders-F10989) | review | VERIFIED | 0.90 | A sparse code-message latent with five triggers, each active: (1) the ' %' format verb (%s, %d,... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L10-N478-positive-20261223T055454Z) | [Qwen/Qwen2.5-0.5B L10/N478+](Qwen--Qwen2.5-0.5B-L10-N478-positive) | review | VERIFIED | 0.88 | Active only when a word refers back to a specific named thing that the same text already named... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L20-N3449-positive-20261223T054148Z) | [Qwen/Qwen2.5-0.5B L20/N3449+](Qwen--Qwen2.5-0.5B-L20-N3449-positive) | review | NEEDS_REVISION | 0.82 | Fires on the auxiliary verb (will be, has been, were, is, can be) right after a subject that is... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L21-N750-positive-20261223T053735Z) | [Qwen/Qwen2.5-0.5B L21/N750+](Qwen--Qwen2.5-0.5B-L21-N750-positive) | review | VERIFIED | 0.85 | Sparse, token-specific pole with a short trigger list. Active: 'Social'/'social' modifying a... |
 | [2026-12-23](EleutherAI--pythia-70m-L0-N1298-negative-20261223T051642Z) | [EleutherAI/pythia-70m L0/N1298−](EleutherAI--pythia-70m-L0-N1298-negative) | review | VERIFIED (self-reviewed) | 1.00 | Retrospective and broad, a scattered layer 0 token pole, not a semantic class. It is active on... |
 | [2026-12-23](Qwen--Qwen2.5-0.5B-L16-qwen2.5-0.5b-transcoders-F11700-20261223T051006Z) | [Qwen/Qwen2.5-0.5B L16/F11700 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L16-qwen2.5-0.5b-transcoders-F11700) | review | VERIFIED | 0.85 | Main trigger: the '(' or the ', ' space immediately before a number that is passed as an... |
 | [2026-12-23](stanford-crfm--arwen-gpt2-medium-x21-L12-N2732-positive-20261223T040142Z) | [stanford-crfm/arwen-gpt2-medium-x21 L12/N2732+](stanford-crfm--arwen-gpt2-medium-x21-L12-N2732-positive) | review | NEEDS_REVISION | 0.62 | General rule: this is a retrospective self-reference and personal-embodiment pole that fires... |
