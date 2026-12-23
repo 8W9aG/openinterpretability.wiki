@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **11011** · units: **5621** · NEEDS_REVISION: 5835 · REJECTED: 1982 · VERIFIED: 3194
+Experiments: **11012** · units: **5621** · NEEDS_REVISION: 5835 · REJECTED: 1983 · VERIFIED: 3194
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,7 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-23](Qwen--Qwen2.5-3B-L26-N8745-positive-20261223T131842Z) | [Qwen/Qwen2.5-3B L26/N8745+](Qwen--Qwen2.5-3B-L26-N8745-positive) | review | REJECTED | 0.58 | This is a retrospective contextual-surprisal and marked-continuation pole: it peaks when the... |
 | [2026-12-23](EleutherAI--pythia-70m-L1-N1681-positive-20261223T111651Z) | [EleutherAI/pythia-70m L1/N1681+](EleutherAI--pythia-70m-L1-N1681-positive) | review | VERIFIED (self-reviewed) | 1.00 | Retrospective embedded-question pole, not a direct-question pole. It fires on a lowercase... |
 | [2026-12-23](Qwen--Qwen2.5-3B-L26-N8745-positive-20261223T105315Z) | [Qwen/Qwen2.5-3B L26/N8745+](Qwen--Qwen2.5-3B-L26-N8745-positive) | review | NEEDS_REVISION | 0.79 | This is a sparse retrospective elaborative-continuation pole: it rises when the local clause... |
 | [2026-12-23](Qwen--Qwen2.5-3B-L26-N10205-positive-20261223T103149Z) | [Qwen/Qwen2.5-3B L26/N10205+](Qwen--Qwen2.5-3B-L26-N10205-positive) | review | NEEDS_REVISION | 0.85 | This is a retrospective detector for random-looking opaque machine strings once they are long or... |
