@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 03:58 | [20261223T035811Z](stanford-crfm--arwen-gpt2-medium-x21-L2-N3797-positive-20261223T035811Z) | review | VERIFIED | 0.75 | 0.12 | Retrospective entertainment-media reception and circulation detector: it peaks on... |
 | 2026-12-23 02:58 | [20261223T025837Z](stanford-crfm--arwen-gpt2-medium-x21-L2-N3797-positive-20261223T025837Z) | review | VERIFIED | 0.88 | 0.12 | Retrospective entertainment-media reception and circulation detector: it peaks on... |
 | 2026-12-23 02:00 | [20261223T020050Z](stanford-crfm--arwen-gpt2-medium-x21-L2-N3797-positive-20261223T020050Z) | review | VERIFIED | 0.88 | 0.12 | Retrospective entertainment-media reception and circulation detector: it peaks on... |
 

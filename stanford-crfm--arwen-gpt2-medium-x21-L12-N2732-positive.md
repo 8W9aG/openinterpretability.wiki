@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-12-22)
+**Latest status:** NEEDS_REVISION (2026-12-23)
 
 > General rule: this is a retrospective self-reference and personal-embodiment pole that fires strongly on self- compounds and singular reflexives (self-reliance, self-defense, herself, himself, myself, itself, yourself) and on possessed or concrete limb/torso nouns of the hand-arm-leg-torso cluster (arms, wrists, ankle, thumb, finger, paws, chest, elbow, knee, hands, shoulder, calves, leg); its weak band is broader and lexical, so running personal, instructional or procedural prose can cross the line on possessive/degree/comparative/infinitive/copula function words (her, too, than, to, be) or on concrete utility/action tokens such as desk, doors, offered, sat, chest, lane, leg, offer, guide, car, ladder, arm used literally or as a verb/code token, and the subword inf. It stays quiet on plural reflexives (themselves), isolated inanimate or metaphorical body-part uses (arm of a river, a short table-leg sentence), non-cluster or plural face/body words (shoulders, forehead, jaw, teeth), neutral impersonal formal prose without those weak tokens, and non-English text; note that a long procedural passage can highlight an embedded table leg, lane, offer or guide, while ordinary code fires only if it contains an arm-like token.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 04:01 | [20261223T040142Z](stanford-crfm--arwen-gpt2-medium-x21-L12-N2732-positive-20261223T040142Z), revises [20261222T152218Z](stanford-crfm--arwen-gpt2-medium-x21-L12-N2732-positive-20261222T152218Z) | review | NEEDS_REVISION | 0.62 | 0.12 | General rule: this is a retrospective self-reference and personal-embodiment pole that... |
 | 2026-12-22 15:38 | [20261222T153804Z](stanford-crfm--arwen-gpt2-medium-x21-L12-N2732-positive-20261222T153804Z), revises [20261222T152218Z](stanford-crfm--arwen-gpt2-medium-x21-L12-N2732-positive-20261222T152218Z) | review | VERIFIED | 0.82 | 0.12 | General rule: this is a retrospective self-reference and personal-embodiment pole that... |
 | 2026-12-22 15:22 | [20261222T152218Z](stanford-crfm--arwen-gpt2-medium-x21-L12-N2732-positive-20261222T152218Z) | review | NEEDS_REVISION | 0.80 | 0.12 | General rule: this is a retrospective self-and-personal-embodiment pole, strongest on... |
 

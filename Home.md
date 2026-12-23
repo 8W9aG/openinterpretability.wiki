@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **10980** · units: **5596** · NEEDS_REVISION: 5826 · REJECTED: 1980 · VERIFIED: 3174
+Experiments: **10992** · units: **5605** · NEEDS_REVISION: 5829 · REJECTED: 1980 · VERIFIED: 3183
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,8 +289,20 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-23](EleutherAI--pythia-70m-L0-N1298-negative-20261223T051642Z) | [EleutherAI/pythia-70m L0/N1298−](EleutherAI--pythia-70m-L0-N1298-negative) | review | VERIFIED (self-reviewed) | 1.00 | Retrospective and broad, a scattered layer 0 token pole, not a semantic class. It is active on... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L16-qwen2.5-0.5b-transcoders-F11700-20261223T051006Z) | [Qwen/Qwen2.5-0.5B L16/F11700 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L16-qwen2.5-0.5b-transcoders-F11700) | review | VERIFIED | 0.85 | Main trigger: the '(' or the ', ' space immediately before a number that is passed as an... |
+| [2026-12-23](stanford-crfm--arwen-gpt2-medium-x21-L12-N2732-positive-20261223T040142Z) | [stanford-crfm/arwen-gpt2-medium-x21 L12/N2732+](stanford-crfm--arwen-gpt2-medium-x21-L12-N2732-positive) | review | NEEDS_REVISION | 0.62 | General rule: this is a retrospective self-reference and personal-embodiment pole that fires... |
+| [2026-12-23](stanford-crfm--arwen-gpt2-medium-x21-L2-N3797-positive-20261223T035811Z) | [stanford-crfm/arwen-gpt2-medium-x21 L2/N3797+](stanford-crfm--arwen-gpt2-medium-x21-L2-N3797-positive) | review | VERIFIED | 0.75 | Retrospective entertainment-media reception and circulation detector: it peaks on content words... |
+| [2026-12-23](Qwen--Qwen2.5-3B-L26-N10205-positive-20261223T035319Z) | [Qwen/Qwen2.5-3B L26/N10205+](Qwen--Qwen2.5-3B-L26-N10205-positive) | review | NEEDS_REVISION | 0.90 | This is a retrospective detector for high-entropy opaque strings: URL slugs or path segments and... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L16-N2925-positive-20261223T031451Z) | [Qwen/Qwen2.5-0.5B L16/N2925+](Qwen--Qwen2.5-0.5B-L16-N2925-positive) | review | VERIFIED | 0.88 | Fires on the token 'content'/'Content'/'contents' (also the 'content' piece of 'contentions',... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L18-N1370-positive-20261223T031208Z) | [Qwen/Qwen2.5-0.5B L18/N1370+](Qwen--Qwen2.5-0.5B-L18-N1370-positive) | review | VERIFIED | 0.90 | Fires on the prepositions by, at and to (sometimes near/on after a placement or motion verb)... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L18-qwen2.5-0.5b-transcoders-F5480-20261223T031106Z) | [Qwen/Qwen2.5-0.5B L18/F5480 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L18-qwen2.5-0.5b-transcoders-F5480) | review | VERIFIED | 0.93 | Fires on a binary + or - operator that has an operand on its left, and most strongly on the bare... |
 | [2026-12-23](stanford-crfm--arwen-gpt2-medium-x21-L2-N3797-positive-20261223T025837Z) | [stanford-crfm/arwen-gpt2-medium-x21 L2/N3797+](stanford-crfm--arwen-gpt2-medium-x21-L2-N3797-positive) | review | VERIFIED | 0.88 | Retrospective entertainment-media reception and circulation detector: it peaks on content words... |
 | [2026-12-23](Qwen--Qwen2.5-0.5B-L17-qwen2.5-0.5b-transcoders-F2494-20261223T025617Z) | [Qwen/Qwen2.5-0.5B L17/F2494 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L17-qwen2.5-0.5b-transcoders-F2494) | review | NEEDS_REVISION | 0.60 | A near-dead latent, inactive on almost all text: ordinary prose and code, short excerpts,... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L2-N1749-positive-20261223T025447Z) | [Qwen/Qwen2.5-0.5B L2/N1749+](Qwen--Qwen2.5-0.5B-L2-N1749-positive) | review | VERIFIED | 0.90 | Fires (often only weakly, 0.3-0.5 of max, which still counts as active) on the subword fragment... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L2-qwen2.5-0.5b-transcoders-F6999-20261223T024946Z) | [Qwen/Qwen2.5-0.5B L2/F6999 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L2-qwen2.5-0.5b-transcoders-F6999) | review | VERIFIED | 0.90 | Sparse detector with two triggers: (1) the lowercase token ' intake' in any sense (dietary,... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L0-qwen2.5-0.5b-transcoders-F15387-20261223T024733Z) | [Qwen/Qwen2.5-0.5B L0/F15387 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L0-qwen2.5-0.5b-transcoders-F15387) | review | VERIFIED | 1.00 | Fires strongly on the singular word piece 'page' (page, Page, PAGE) in any meaning: web page,... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L0-N3846-positive-20261223T023645Z) | [Qwen/Qwen2.5-0.5B L0/N3846+](Qwen--Qwen2.5-0.5B-L0-N3846-positive) | review | NEEDS_REVISION | 0.80 | Layer-0 word detector, independent of topic: fires on a fixed list of word tokens, mostly... |
 | [2026-12-23](Qwen--Qwen2.5-0.5B-L3-N1071-positive-20261223T022442Z) | [Qwen/Qwen2.5-0.5B L3/N1071+](Qwen--Qwen2.5-0.5B-L3-N1071-positive) | review | VERIFIED | 0.78 | Predict inactive by default, even for legal, sports or technical nouns; predict active only when... |
 | [2026-12-23](Qwen--Qwen2.5-0.5B-L20-N3931-positive-20261223T022230Z) | [Qwen/Qwen2.5-0.5B L20/N3931+](Qwen--Qwen2.5-0.5B-L20-N3931-positive) | review | VERIFIED | 0.75 | Predict active: an abstract noun of benefit, risk, cause or care (benefits, risks, reason,... |
 | [2026-12-23](Qwen--Qwen2.5-0.5B-L17-N623-positive-20261223T021335Z) | [Qwen/Qwen2.5-0.5B L17/N623+](Qwen--Qwen2.5-0.5B-L17-N623-positive) | review | NEEDS_REVISION | 0.82 | Fires in formal, templated text (software license headers, LaTeX math, legal case citations,... |
