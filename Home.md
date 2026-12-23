@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **11017** · units: **5623** · NEEDS_REVISION: 5839 · REJECTED: 1984 · VERIFIED: 3194
+Experiments: **11029** · units: **5626** · NEEDS_REVISION: 5843 · REJECTED: 1985 · VERIFIED: 3201
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,18 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-23](Qwen--Qwen2.5-3B-L29-N1070-positive-20261223T200015Z) | [Qwen/Qwen2.5-3B L29/N1070+](Qwen--Qwen2.5-3B-L29-N1070-positive) | review | NEEDS_REVISION | 0.94 | Retrospective, very sparse detector of exact memorized stock formulas and their internal slot... |
+| [2026-12-23](Qwen--Qwen2.5-3B-L9-N5386-negative-20261223T195914Z) | [Qwen/Qwen2.5-3B L9/N5386−](Qwen--Qwen2.5-3B-L9-N5386-negative) | review | VERIFIED | 0.90 | The pole fires on a colon that joins a compact title or heading phrase to a substantive... |
+| [2026-12-23](stanford-crfm--arwen-gpt2-medium-x21-L12-N2732-positive-20261223T194510Z) | [stanford-crfm/arwen-gpt2-medium-x21 L12/N2732+](stanford-crfm--arwen-gpt2-medium-x21-L12-N2732-positive) | review | VERIFIED | 0.85 | General rule: this is a retrospective surface-lexical pole that fires strongly on the self-... |
+| [2026-12-23](Qwen--Qwen2.5-3B-L9-N5386-negative-20261223T193806Z) | [Qwen/Qwen2.5-3B L9/N5386−](Qwen--Qwen2.5-3B-L9-N5386-negative) | review | VERIFIED | 0.90 | The pole fires on a colon that joins a compact title or heading phrase to a substantive... |
+| [2026-12-23](stanford-crfm--arwen-gpt2-medium-x21-L2-N3569-positive-20261223T190103Z) | [stanford-crfm/arwen-gpt2-medium-x21 L2/N3569+](stanford-crfm--arwen-gpt2-medium-x21-L2-N3569-positive) | review | NEEDS_REVISION | 0.72 | Retrospective sparse English lexical/collocational detector for formal, technical, medical,... |
+| [2026-12-23](Qwen--Qwen2.5-3B-L26-N8745-positive-20261223T184345Z) | [Qwen/Qwen2.5-3B L26/N8745+](Qwen--Qwen2.5-3B-L26-N8745-positive) | review | REJECTED | 0.58 | This is a sparse retrospective unselected-continuation opener: it peaks on a locally... |
+| [2026-12-23](stanford-crfm--arwen-gpt2-medium-x21-L2-N3569-positive-20261223T182948Z) | [stanford-crfm/arwen-gpt2-medium-x21 L2/N3569+](stanford-crfm--arwen-gpt2-medium-x21-L2-N3569-positive) | review | NEEDS_REVISION | 0.65 | This is a retrospective early-layer lexical-collocation detector rather than a general event or... |
+| [2026-12-23](Qwen--Qwen2.5-3B-L29-N1070-positive-20261223T180320Z) | [Qwen/Qwen2.5-3B L29/N1070+](Qwen--Qwen2.5-3B-L29-N1070-positive) | review | NEEDS_REVISION | 0.71 | Retrospective, very sparse detector of high-confidence corpus-memorized template completions... |
+| [2026-12-23](Qwen--Qwen2.5-3B-L27-N1702-positive-20261223T175101Z) | [Qwen/Qwen2.5-3B L27/N1702+](Qwen--Qwen2.5-3B-L27-N1702-positive) | review | VERIFIED | 0.78 | General rule: this pole is a broad retrospective detector for non-English script and for... |
+| [2026-12-23](stanford-crfm--arwen-gpt2-medium-x21-L12-N2732-positive-20261223T172823Z) | [stanford-crfm/arwen-gpt2-medium-x21 L12/N2732+](stanford-crfm--arwen-gpt2-medium-x21-L12-N2732-positive) | review | VERIFIED | 0.82 | General rule: this is a retrospective surface-lexical pole that fires strongly on the self-... |
+| [2026-12-23](EleutherAI--pythia-70m-L2-N486-positive-20261223T172759Z) | [EleutherAI/pythia-70m L2/N486+](EleutherAI--pythia-70m-L2-N486-positive) | review | VERIFIED (self-reviewed) | 1.00 | Retrospective content-presentation pole, not a plain speech or plain colon pole. It fires... |
+| [2026-12-23](Qwen--Qwen2.5-3B-L27-N1702-positive-20261223T172449Z) | [Qwen/Qwen2.5-3B L27/N1702+](Qwen--Qwen2.5-3B-L27-N1702-positive) | review | VERIFIED | 0.90 | General rule: this pole is a broad retrospective detector for non-English script and for... |
 | [2026-12-23](Qwen--Qwen2.5-3B-L29-N1070-positive-20261223T172007Z) | [Qwen/Qwen2.5-3B L29/N1070+](Qwen--Qwen2.5-3B-L29-N1070-positive) | review | NEEDS_REVISION | 0.73 | Retrospective, sparse detector of sharply primed local continuations: it peaks when the current... |
 | [2026-12-23](Qwen--Qwen2.5-3B-L25-N8093-positive-20261223T170532Z) | [Qwen/Qwen2.5-3B L25/N8093+](Qwen--Qwen2.5-3B-L25-N8093-positive) | review | NEEDS_REVISION | 0.66 | This is a retrospective, sparse long-range token-repetition (induction) pole: it peaks on a... |
 | [2026-12-23](Qwen--Qwen2.5-3B-L27-N1702-positive-20261223T162800Z) | [Qwen/Qwen2.5-3B L27/N1702+](Qwen--Qwen2.5-3B-L27-N1702-positive) | review | NEEDS_REVISION | 0.93 | This is a broad retrospective non-English/non-Latin-script detector that also carries a weak... |
