@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **11008** · units: **5619** · NEEDS_REVISION: 5833 · REJECTED: 1982 · VERIFIED: 3193
+Experiments: **11009** · units: **5619** · NEEDS_REVISION: 5834 · REJECTED: 1982 · VERIFIED: 3193
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,7 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-23](Qwen--Qwen2.5-3B-L26-N10205-positive-20261223T103149Z) | [Qwen/Qwen2.5-3B L26/N10205+](Qwen--Qwen2.5-3B-L26-N10205-positive) | review | NEEDS_REVISION | 0.85 | This is a retrospective detector for random-looking opaque machine strings once they are long or... |
 | [2026-12-23](stanford-crfm--arwen-gpt2-medium-x21-L12-N2732-positive-20261223T083135Z) | [stanford-crfm/arwen-gpt2-medium-x21 L12/N2732+](stanford-crfm--arwen-gpt2-medium-x21-L12-N2732-positive) | review | NEEDS_REVISION | 0.70 | General rule: this is a retrospective, surface-lexical detector rather than a semantic self or... |
 | [2026-12-23](Qwen--Qwen2.5-3B-L35-N10274-positive-20261223T064559Z) | [Qwen/Qwen2.5-3B L35/N10274+](Qwen--Qwen2.5-3B-L35-N10274-positive) | review | NEEDS_REVISION | 0.75 | Retrospective detector of short subword/BPE fragments in running text that has already... |
 | [2026-12-23](Qwen--Qwen2.5-0.5B-L14-qwen2.5-0.5b-transcoders-F1043-20261223T062008Z) | [Qwen/Qwen2.5-0.5B L14/F1043 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L14-qwen2.5-0.5b-transcoders-F1043) | review | VERIFIED | 0.85 | Fires on the token on in the cookie-banner phrase (we use / this site uses) cookies ... to give... |
