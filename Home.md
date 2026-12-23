@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **10971** · units: **5588** · NEEDS_REVISION: 5824 · REJECTED: 1980 · VERIFIED: 3167
+Experiments: **10980** · units: **5596** · NEEDS_REVISION: 5826 · REJECTED: 1980 · VERIFIED: 3174
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,8 +289,17 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-23](stanford-crfm--arwen-gpt2-medium-x21-L2-N3797-positive-20261223T025837Z) | [stanford-crfm/arwen-gpt2-medium-x21 L2/N3797+](stanford-crfm--arwen-gpt2-medium-x21-L2-N3797-positive) | review | VERIFIED | 0.88 | Retrospective entertainment-media reception and circulation detector: it peaks on content words... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L17-qwen2.5-0.5b-transcoders-F2494-20261223T025617Z) | [Qwen/Qwen2.5-0.5B L17/F2494 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L17-qwen2.5-0.5b-transcoders-F2494) | review | NEEDS_REVISION | 0.60 | A near-dead latent, inactive on almost all text: ordinary prose and code, short excerpts,... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L3-N1071-positive-20261223T022442Z) | [Qwen/Qwen2.5-0.5B L3/N1071+](Qwen--Qwen2.5-0.5B-L3-N1071-positive) | review | VERIFIED | 0.78 | Predict inactive by default, even for legal, sports or technical nouns; predict active only when... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L20-N3931-positive-20261223T022230Z) | [Qwen/Qwen2.5-0.5B L20/N3931+](Qwen--Qwen2.5-0.5B-L20-N3931-positive) | review | VERIFIED | 0.75 | Predict active: an abstract noun of benefit, risk, cause or care (benefits, risks, reason,... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L17-N623-positive-20261223T021335Z) | [Qwen/Qwen2.5-0.5B L17/N623+](Qwen--Qwen2.5-0.5B-L17-N623-positive) | review | NEEDS_REVISION | 0.82 | Fires in formal, templated text (software license headers, LaTeX math, legal case citations,... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L17-qwen2.5-0.5b-transcoders-F9476-20261223T020927Z) | [Qwen/Qwen2.5-0.5B L17/F9476 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L17-qwen2.5-0.5b-transcoders-F9476) | review | VERIFIED | 0.93 | Sparse, idiosyncratic latent with no single theme: it fires (about 0.4-0.9 x max) only in a few... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L17-N2369-positive-20261223T020508Z) | [Qwen/Qwen2.5-0.5B L17/N2369+](Qwen--Qwen2.5-0.5B-L17-N2369-positive) | review | VERIFIED | 0.92 | Fires on a standalone space-prefixed ' !' token used as a code or markup marker after earlier... |
 | [2026-12-23](stanford-crfm--arwen-gpt2-medium-x21-L2-N3797-positive-20261223T020050Z) | [stanford-crfm/arwen-gpt2-medium-x21 L2/N3797+](stanford-crfm--arwen-gpt2-medium-x21-L2-N3797-positive) | review | VERIFIED | 0.88 | Retrospective entertainment-media reception and circulation detector: it peaks on content words... |
 | [2026-12-23](Qwen--Qwen2.5-3B-L25-N8093-positive-20261223T015130Z) | [Qwen/Qwen2.5-3B L25/N8093+](Qwen--Qwen2.5-3B-L25-N8093-positive) | review | REJECTED | 0.47 | Retrospective long-context continuation-confidence pole: once a coherent prose, code, math or... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L3-qwen2.5-0.5b-transcoders-F4287-20261223T014138Z) | [Qwen/Qwen2.5-0.5B L3/F4287 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L3-qwen2.5-0.5b-transcoders-F4287) | review | VERIFIED | 1.00 | Token detector for the capitalised word "Nobel": it fires strongly on every capital-N "Nobel" in... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L20-qwen2.5-0.5b-transcoders-F15724-20261223T013405Z) | [Qwen/Qwen2.5-0.5B L20/F15724 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L20-qwen2.5-0.5b-transcoders-F15724) | review | VERIFIED | 0.95 | Very sparse latent. Its clearest trigger is a JVM option setting (JAVA_OPTS, JAVA_TOOL_OPTIONS,... |
 | [2026-12-23](Qwen--Qwen2.5-0.5B-L9-N684-positive-20261223T011836Z) | [Qwen/Qwen2.5-0.5B L9/N684+](Qwen--Qwen2.5-0.5B-L9-N684-positive) | review | NEEDS_REVISION | 0.70 | Retrospective: fires on a moral, spiritual or civic value word (justice, peace, freedom, rights,... |
 | [2026-12-23](Qwen--Qwen2.5-0.5B-L12-N125-positive-20261223T011403Z) | [Qwen/Qwen2.5-0.5B L12/N125+](Qwen--Qwen2.5-0.5B-L12-N125-positive) | review | NEEDS_REVISION | 0.60 | Retrospective and sparse: fires on the head noun that closes a prepositional or verb-object... |
 | [2026-12-23](Qwen--Qwen2.5-0.5B-L22-N3136-positive-20261223T005723Z) | [Qwen/Qwen2.5-0.5B L22/N3136+](Qwen--Qwen2.5-0.5B-L22-N3136-positive) | review | NEEDS_REVISION | 0.78 | Fires on 'executive', 'cognitive', 'operational' or 'strategic' before a capacity noun... |
