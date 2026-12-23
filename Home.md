@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **10960** · units: **5577** · NEEDS_REVISION: 5819 · REJECTED: 1979 · VERIFIED: 3162
+Experiments: **10969** · units: **5586** · NEEDS_REVISION: 5824 · REJECTED: 1979 · VERIFIED: 3166
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,15 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L9-N684-positive-20261223T011836Z) | [Qwen/Qwen2.5-0.5B L9/N684+](Qwen--Qwen2.5-0.5B-L9-N684-positive) | review | NEEDS_REVISION | 0.70 | Retrospective: fires on a moral, spiritual or civic value word (justice, peace, freedom, rights,... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L12-N125-positive-20261223T011403Z) | [Qwen/Qwen2.5-0.5B L12/N125+](Qwen--Qwen2.5-0.5B-L12-N125-positive) | review | NEEDS_REVISION | 0.60 | Retrospective and sparse: fires on the head noun that closes a prepositional or verb-object... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L22-N3136-positive-20261223T005723Z) | [Qwen/Qwen2.5-0.5B L22/N3136+](Qwen--Qwen2.5-0.5B-L22-N3136-positive) | review | NEEDS_REVISION | 0.78 | Fires on 'executive', 'cognitive', 'operational' or 'strategic' before a capacity noun... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L23-N1660-positive-20261223T005307Z) | [Qwen/Qwen2.5-0.5B L23/N1660+](Qwen--Qwen2.5-0.5B-L23-N1660-positive) | review | NEEDS_REVISION | 0.68 | Fires mid-text on the first subword fragment of a rare, technical or foreign word that the... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L9-qwen2.5-0.5b-transcoders-F2737-20261223T005235Z) | [Qwen/Qwen2.5-0.5B L9/F2737 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L9-qwen2.5-0.5b-transcoders-F2737) | review | VERIFIED | 0.90 | Fires on ' version'/' Version' when a text lists at least two pieces of installed software as... |
+| [2026-12-23](Qwen--Qwen2.5-3B-L26-N10205-positive-20261223T004923Z) | [Qwen/Qwen2.5-3B L26/N10205+](Qwen--Qwen2.5-3B-L26-N10205-positive) | review | NEEDS_REVISION | 0.78 | Retrospective detector for rare tokenizer boundaries inside compact machine strings: it fires... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L23-qwen2.5-0.5b-transcoders-F6643-20261223T002507Z) | [Qwen/Qwen2.5-0.5B L23/F6643 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L23-qwen2.5-0.5b-transcoders-F6643) | review | VERIFIED | 0.93 | Fires on the first letter T/t of a biomedical or life-science term or acronym when the model... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L12-qwen2.5-0.5b-transcoders-F502-20261223T002458Z) | [Qwen/Qwen2.5-0.5B L12/F502 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L12-qwen2.5-0.5b-transcoders-F502) | review | VERIFIED | 0.90 | Fires on the word that opens an explanatory adjunct right after a complete clause stating an... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L22-qwen2.5-0.5b-transcoders-F12545-20261223T002018Z) | [Qwen/Qwen2.5-0.5B L22/F12545 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L22-qwen2.5-0.5b-transcoders-F12545) | review | VERIFIED | 0.97 | Fires on the last token of a word or phrase enclosed in single quotation marks (straight ' or... |
 | [2026-12-22](Qwen--Qwen2.5-0.5B-L4-N1987-positive-20261222T235524Z) | [Qwen/Qwen2.5-0.5B L4/N1987+](Qwen--Qwen2.5-0.5B-L4-N1987-positive) | review | VERIFIED | 0.82 | Fires on a small core set of term tokens, 'matter' in dark matter, 'marrow' in bone marrow, DNA,... |
 | [2026-12-22](Qwen--Qwen2.5-3B-L15-N5052-positive-20261222T235509Z) | [Qwen/Qwen2.5-3B L15/N5052+](Qwen--Qwen2.5-3B-L15-N5052-positive) | review | NEEDS_REVISION | 0.75 | General rule: this is a retrospective detector for compact specialist or formulaic strings... |
 | [2026-12-22](Qwen--Qwen2.5-0.5B-L4-qwen2.5-0.5b-transcoders-F7950-20261222T233358Z) | [Qwen/Qwen2.5-0.5B L4/F7950 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L4-qwen2.5-0.5b-transcoders-F7950) | review | VERIFIED | 0.95 | Fires on the third 0 in a row at the start of a number, i.e. zero-padded values such as 0001,... |
