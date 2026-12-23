@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **10999** · units: **5612** · NEEDS_REVISION: 5830 · REJECTED: 1981 · VERIFIED: 3188
+Experiments: **11005** · units: **5618** · NEEDS_REVISION: 5830 · REJECTED: 1982 · VERIFIED: 3193
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,9 +289,15 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L14-qwen2.5-0.5b-transcoders-F1043-20261223T062008Z) | [Qwen/Qwen2.5-0.5B L14/F1043 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L14-qwen2.5-0.5b-transcoders-F1043) | review | VERIFIED | 0.85 | Fires on the token on in the cookie-banner phrase (we use / this site uses) cookies ... to give... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L12-qwen2.5-0.5b-transcoders-F10886-20261223T061747Z) | [Qwen/Qwen2.5-0.5B L12/F10886 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L12-qwen2.5-0.5b-transcoders-F10886) | review | REJECTED | 0.57 | Predict active on 'more' (or 'further') when the text opens with a short subject (one to three... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L20-qwen2.5-0.5b-transcoders-F3648-20261223T060852Z) | [Qwen/Qwen2.5-0.5B L20/F3648 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L20-qwen2.5-0.5b-transcoders-F3648) | review | VERIFIED | 0.88 | Fires on short (abbreviated) month tokens such as Jan, Feb, Mar, Aug, Sept, Oct, Nov, Dec (also... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L14-N4747-positive-20261223T060744Z) | [Qwen/Qwen2.5-0.5B L14/N4747+](Qwen--Qwen2.5-0.5B-L14-N4747-positive) | review | VERIFIED | 0.75 | Fires on the word that opens a second, parallel item beside one just named: a rewording or... |
 | [2026-12-23](Qwen--Qwen2.5-0.5B-L21-qwen2.5-0.5b-transcoders-F3001-20261223T060720Z) | [Qwen/Qwen2.5-0.5B L21/F3001 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L21-qwen2.5-0.5b-transcoders-F3001) | review | VERIFIED | 0.95 | Very sparse: it fires on the first piece of a few words split into subword tokens, never on a... |
 | [2026-12-23](Qwen--Qwen2.5-0.5B-L20-qwen2.5-0.5b-transcoders-F13799-20261223T055830Z) | [Qwen/Qwen2.5-0.5B L20/F13799 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L20-qwen2.5-0.5b-transcoders-F13799) | review | VERIFIED | 0.90 | Fires on Spanish, Portuguese or Italian running text, with the peak usually on a possessive or... |
 | [2026-12-23](Qwen--Qwen2.5-0.5B-L17-N2747-positive-20261223T055816Z) | [Qwen/Qwen2.5-0.5B L17/N2747+](Qwen--Qwen2.5-0.5B-L17-N2747-positive) | review | REJECTED | 0.55 | Sparse retrospective detector of the key word in a stock predicate phrase, in two tiers. Tier 1... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L6-qwen2.5-0.5b-transcoders-F8508-20261223T055719Z) | [Qwen/Qwen2.5-0.5B L6/F8508 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L6-qwen2.5-0.5b-transcoders-F8508) | review | VERIFIED | 0.86 | Fires on the colon of a MediaWiki namespace prefix: mainly 'Category:' (any case, 'Categories:',... |
+| [2026-12-23](Qwen--Qwen2.5-0.5B-L6-N2127-positive-20261223T055614Z) | [Qwen/Qwen2.5-0.5B L6/N2127+](Qwen--Qwen2.5-0.5B-L6-N2127-positive) | review | VERIFIED | 0.93 | Fires on syllable tokens of romanized Chinese-diaspora (Mandarin, Cantonese, Hokkien),... |
 | [2026-12-23](Qwen--Qwen2.5-0.5B-L17-qwen2.5-0.5b-transcoders-F10989-20261223T055546Z) | [Qwen/Qwen2.5-0.5B L17/F10989 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L17-qwen2.5-0.5b-transcoders-F10989) | review | VERIFIED | 0.90 | A sparse code-message latent with five triggers, each active: (1) the ' %' format verb (%s, %d,... |
 | [2026-12-23](Qwen--Qwen2.5-0.5B-L10-N478-positive-20261223T055454Z) | [Qwen/Qwen2.5-0.5B L10/N478+](Qwen--Qwen2.5-0.5B-L10-N478-positive) | review | VERIFIED | 0.88 | Active only when a word refers back to a specific named thing that the same text already named... |
 | [2026-12-23](Qwen--Qwen2.5-0.5B-L20-N3449-positive-20261223T054148Z) | [Qwen/Qwen2.5-0.5B L20/N3449+](Qwen--Qwen2.5-0.5B-L20-N3449-positive) | review | NEEDS_REVISION | 0.82 | Fires on the auxiliary verb (will be, has been, were, is, can be) right after a subject that is... |
