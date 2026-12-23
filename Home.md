@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **10969** · units: **5586** · NEEDS_REVISION: 5824 · REJECTED: 1979 · VERIFIED: 3166
+Experiments: **10971** · units: **5588** · NEEDS_REVISION: 5824 · REJECTED: 1980 · VERIFIED: 3167
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,8 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-23](stanford-crfm--arwen-gpt2-medium-x21-L2-N3797-positive-20261223T020050Z) | [stanford-crfm/arwen-gpt2-medium-x21 L2/N3797+](stanford-crfm--arwen-gpt2-medium-x21-L2-N3797-positive) | review | VERIFIED | 0.88 | Retrospective entertainment-media reception and circulation detector: it peaks on content words... |
+| [2026-12-23](Qwen--Qwen2.5-3B-L25-N8093-positive-20261223T015130Z) | [Qwen/Qwen2.5-3B L25/N8093+](Qwen--Qwen2.5-3B-L25-N8093-positive) | review | REJECTED | 0.47 | Retrospective long-context continuation-confidence pole: once a coherent prose, code, math or... |
 | [2026-12-23](Qwen--Qwen2.5-0.5B-L9-N684-positive-20261223T011836Z) | [Qwen/Qwen2.5-0.5B L9/N684+](Qwen--Qwen2.5-0.5B-L9-N684-positive) | review | NEEDS_REVISION | 0.70 | Retrospective: fires on a moral, spiritual or civic value word (justice, peace, freedom, rights,... |
 | [2026-12-23](Qwen--Qwen2.5-0.5B-L12-N125-positive-20261223T011403Z) | [Qwen/Qwen2.5-0.5B L12/N125+](Qwen--Qwen2.5-0.5B-L12-N125-positive) | review | NEEDS_REVISION | 0.60 | Retrospective and sparse: fires on the head noun that closes a prepositional or verb-object... |
 | [2026-12-23](Qwen--Qwen2.5-0.5B-L22-N3136-positive-20261223T005723Z) | [Qwen/Qwen2.5-0.5B L22/N3136+](Qwen--Qwen2.5-0.5B-L22-N3136-positive) | review | NEEDS_REVISION | 0.78 | Fires on 'executive', 'cognitive', 'operational' or 'strategic' before a capacity noun... |
