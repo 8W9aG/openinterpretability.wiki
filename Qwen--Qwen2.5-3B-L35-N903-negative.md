@@ -4,12 +4,13 @@
 
 **Latest status:** NEEDS_REVISION (2026-12-23)
 
-> The pole is a retrospective, byte-token-sensitive detector of a space-preceded word-initial sound character: it peaks on the leading byte/subword of an intact 音/響 (often displayed as ' �') when that character starts a new word after whitespace or a newline, as in `// 音频…` and `\n 音響効果`, and it boosts sound/声. It does not fire on in-word 音 (`调音台`, `启动音频线程`), string-initial 音, the literal replacement character `�`, or the English word `sound`; rare high false positives occur on the same space-leading byte token for other non-ASCII characters (e.g. 部 in `开发, 部署` and η in `τραγουδίστρια, ηθοποιός`).
+> Retrospective detector of a space/newline-preceded torn multibyte lead-byte onset token (shown as ' �') in CJK/Japanese text: it fires strongly when that onset begins a sound morpheme (音/響/频, as in ' 音響' or ' 音频'), can sit in the weak band on newline-preceded split CJK onsets, and stays inactive on attached or unsplit sound words, on CJK sound words placed after English context, and on ordinary-prose non-sound onsets such as ' 部署' (the high keyword-list 部署 in the evidence is a list-punctuation exception). In Greek the same space-preceded torn onset (including a U+FFFD before θ) fires only when an explicit sound/hearing cue (ήχος, άκουσε, μουσικός) precedes it in the clause; performer nouns alone do not fire (the lone τραγουδίστρια top example is a distant-context exception), and sound cues placed after the candidate do not fire.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 22:50 | [20261223T225053Z](Qwen--Qwen2.5-3B-L35-N903-negative-20261223T225053Z), revises [20261223T220913Z](Qwen--Qwen2.5-3B-L35-N903-negative-20261223T220913Z) | review | NEEDS_REVISION | 0.49 | 0.12 | Retrospective detector of a space/newline-preceded torn multibyte lead-byte onset... |
 | 2026-12-23 22:09 | [20261223T220913Z](Qwen--Qwen2.5-3B-L35-N903-negative-20261223T220913Z) | review | NEEDS_REVISION | 1.00 | 0.12 | The pole is a retrospective, byte-token-sensitive detector of a space-preceded... |
 | 2026-12-23 21:07 | [20261223T210746Z](Qwen--Qwen2.5-3B-L35-N903-negative-20261223T210746Z) | review | VERIFIED | 0.94 | 0.12 | The pole is a retrospective, byte-token-sensitive detector of a space-preceded... |
 

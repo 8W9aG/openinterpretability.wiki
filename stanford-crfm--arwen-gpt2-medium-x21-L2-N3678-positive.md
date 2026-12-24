@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 22:59 | [20261223T225933Z](stanford-crfm--arwen-gpt2-medium-x21-L2-N3678-positive-20261223T225933Z), revises [20261223T213415Z](stanford-crfm--arwen-gpt2-medium-x21-L2-N3678-positive-20261223T213415Z) | review | VERIFIED | 0.85 | 0.12 | This is a retrospective lexical/register detector centered on plural service-recipient... |
 | 2026-12-23 22:01 | [20261223T220141Z](stanford-crfm--arwen-gpt2-medium-x21-L2-N3678-positive-20261223T220141Z), revises [20261223T213415Z](stanford-crfm--arwen-gpt2-medium-x21-L2-N3678-positive-20261223T213415Z) | review | VERIFIED | 0.90 | 0.12 | This is a retrospective lexical/register detector centered on plural service-recipient... |
 | 2026-12-23 21:34 | [20261223T213415Z](stanford-crfm--arwen-gpt2-medium-x21-L2-N3678-positive-20261223T213415Z) | review | NEEDS_REVISION | 0.78 | 0.12 | This is a narrow, mostly lexical retrospective detector of a formal health/education... |
 

@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **11043** · units: **5637** · NEEDS_REVISION: 5847 · REJECTED: 1985 · VERIFIED: 3211
+Experiments: **11056** · units: **5642** · NEEDS_REVISION: 5855 · REJECTED: 1986 · VERIFIED: 3215
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,19 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-24](Qwen--Qwen2.5-3B-L32-N6506-negative-20261224T023427Z) | [Qwen/Qwen2.5-3B L32/N6506−](Qwen--Qwen2.5-3B-L32-N6506-negative) | review | VERIFIED | 0.88 | Retrospective detector for dense, pre-1920 printed-book English prose (chiefly 18th–19th-century... |
+| [2026-12-24](Qwen--Qwen2.5-3B-L34-N4217-positive-20261224T013209Z) | [Qwen/Qwen2.5-3B L34/N4217+](Qwen--Qwen2.5-3B-L34-N4217-positive) | review | NEEDS_REVISION | 0.90 | This is a broad retrospective multilingual wordpiece/context pole: it reaches the weak band on... |
+| [2026-12-24](Qwen--Qwen2.5-3B-L1-N5674-negative-20261224T003713Z) | [Qwen/Qwen2.5-3B L1/N5674−](Qwen--Qwen2.5-3B-L1-N5674-negative) | review | REJECTED | 0.57 | General rule: this is a retrospective word-internal tokenization-anomaly detector. It fires on a... |
+| [2026-12-24](Qwen--Qwen2.5-3B-L34-N4217-positive-20261224T000319Z) | [Qwen/Qwen2.5-3B L34/N4217+](Qwen--Qwen2.5-3B-L34-N4217-positive) | review | NEEDS_REVISION | 0.73 | This is a retrospective lexical-context pole for physical features of a local settlement and... |
+| [2026-12-23](Qwen--Qwen2.5-3B-L1-N5674-negative-20261223T235447Z) | [Qwen/Qwen2.5-3B L1/N5674−](Qwen--Qwen2.5-3B-L1-N5674-negative) | review | NEEDS_REVISION | 0.75 | This is a retrospective word-internal tokenization detector: it peaks on a no-leading-space... |
+| [2026-12-23](Qwen--Qwen2.5-3B-L1-N5674-negative-20261223T232405Z) | [Qwen/Qwen2.5-3B L1/N5674−](Qwen--Qwen2.5-3B-L1-N5674-negative) | review | NEEDS_REVISION | 0.60 | Retrospective subword-boundary detector: it peaks on the continuation token immediately after a... |
+| [2026-12-23](EleutherAI--pythia-70m-L3-N334-positive-20261223T231935Z) | [EleutherAI/pythia-70m L3/N334+](EleutherAI--pythia-70m-L3-N334-positive) | review | VERIFIED (self-reviewed) | 1.00 | Retrospective ability, permission and intention pole, not a plain modal or plain to pole. It... |
+| [2026-12-23](stanford-crfm--arwen-gpt2-medium-x21-L2-N3678-positive-20261223T225933Z) | [stanford-crfm/arwen-gpt2-medium-x21 L2/N3678+](stanford-crfm--arwen-gpt2-medium-x21-L2-N3678-positive) | review | VERIFIED | 0.85 | This is a retrospective lexical/register detector centered on plural service-recipient nouns and... |
+| [2026-12-23](stanford-crfm--arwen-gpt2-medium-x21-L17-N3675-positive-20261223T225630Z) | [stanford-crfm/arwen-gpt2-medium-x21 L17/N3675+](stanford-crfm--arwen-gpt2-medium-x21-L17-N3675-positive) | review | NEEDS_REVISION | 0.70 | A broad retrospective English static/resultative-specification pole: in running prose, letters... |
+| [2026-12-23](Qwen--Qwen2.5-3B-L35-N903-negative-20261223T225053Z) | [Qwen/Qwen2.5-3B L35/N903−](Qwen--Qwen2.5-3B-L35-N903-negative) | review | NEEDS_REVISION | 0.49 | Retrospective detector of a space/newline-preceded torn multibyte lead-byte onset token (shown... |
+| [2026-12-23](stanford-crfm--arwen-gpt2-medium-x21-L17-N3675-positive-20261223T224343Z) | [stanford-crfm/arwen-gpt2-medium-x21 L17/N3675+](stanford-crfm--arwen-gpt2-medium-x21-L17-N3675-positive) | review | NEEDS_REVISION | 0.82 | A retrospective broad concrete-position/condition pole: strong peaks occur when a finite clause... |
+| [2026-12-23](stanford-crfm--arwen-gpt2-medium-x21-L17-N3675-positive-20261223T222528Z) | [stanford-crfm/arwen-gpt2-medium-x21 L17/N3675+](stanford-crfm--arwen-gpt2-medium-x21-L17-N3675-positive) | review | NEEDS_REVISION | 0.62 | A retrospective mid-clause specification pole: it fires when an ongoing English clause adds a... |
+| [2026-12-23](Qwen--Qwen2.5-3B-L7-N2333-negative-20261223T222349Z) | [Qwen/Qwen2.5-3B L7/N2333−](Qwen--Qwen2.5-3B-L7-N2333-negative) | review | VERIFIED | 0.76 | General rule: this is a broad, retrospective lexical-salience detector that fires on... |
 | [2026-12-23](Qwen--Qwen2.5-3B-L35-N903-negative-20261223T220913Z) | [Qwen/Qwen2.5-3B L35/N903−](Qwen--Qwen2.5-3B-L35-N903-negative) | review | NEEDS_REVISION | 1.00 | The pole is a retrospective, byte-token-sensitive detector of a space-preceded word-initial... |
 | [2026-12-23](stanford-crfm--arwen-gpt2-medium-x21-L2-N3678-positive-20261223T220141Z) | [stanford-crfm/arwen-gpt2-medium-x21 L2/N3678+](stanford-crfm--arwen-gpt2-medium-x21-L2-N3678-positive) | review | VERIFIED | 0.90 | This is a retrospective lexical/register detector centered on plural service-recipient nouns and... |
 | [2026-12-23](Qwen--Qwen2.5-3B-L7-N2333-negative-20261223T214650Z) | [Qwen/Qwen2.5-3B L7/N2333−](Qwen--Qwen2.5-3B-L7-N2333-negative) | review | VERIFIED | 0.70 | General rule: this is a broad, retrospective lexical-salience detector that fires on... |
