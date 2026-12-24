@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **11090** · units: **5666** · NEEDS_REVISION: 5863 · REJECTED: 1988 · VERIFIED: 3239
+Experiments: **11101** · units: **5676** · NEEDS_REVISION: 5870 · REJECTED: 1988 · VERIFIED: 3243
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,17 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-24](Qwen--Qwen2.5-3B-L4-N2553-negative-20261224T203250Z) | [Qwen/Qwen2.5-3B L4/N2553−](Qwen--Qwen2.5-3B-L4-N2553-negative) | review | NEEDS_REVISION | 0.72 | Retrospectively, this pole fires at a structured phrase or clause boundary: the final token of a... |
+| [2026-12-24](Qwen--Qwen2.5-0.5B-L18-qwen2.5-0.5b-transcoders-F10957-20261224T201659Z) | [Qwen/Qwen2.5-0.5B L18/F10957 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L18-qwen2.5-0.5b-transcoders-F10957) | review | NEEDS_REVISION | 0.95 | Fires mid-word on a Latinate verb stem that the tokenizer has cut off just before its ending,... |
+| [2026-12-24](Qwen--Qwen2.5-0.5B-L18-qwen2.5-0.5b-transcoders-F8926-20261224T191926Z) | [Qwen/Qwen2.5-0.5B L18/F8926 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L18-qwen2.5-0.5b-transcoders-F8926) | review | NEEDS_REVISION | 0.88 | Fires on a verb, in any tense, that says someone applies effort: trying (try, attempt, strive,... |
+| [2026-12-24](Qwen--Qwen2.5-0.5B-L18-qwen2.5-0.5b-transcoders-F6430-20261224T184115Z) | [Qwen/Qwen2.5-0.5B L18/F6430 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L18-qwen2.5-0.5b-transcoders-F6430) | review | NEEDS_REVISION | 0.72 | Fires on the root token of a word whose ending is split off by the tokenizer, when the root... |
+| [2026-12-24](Qwen--Qwen2.5-3B-L15-N10589-negative-20261224T183435Z) | [Qwen/Qwen2.5-3B L15/N10589−](Qwen--Qwen2.5-3B-L15-N10589-negative) | review | VERIFIED | 0.82 | This is a retrospective symbol-and-parameter detector for symbolic algebra and integer-taxonomy... |
+| [2026-12-24](Qwen--Qwen2.5-0.5B-L17-qwen2.5-0.5b-transcoders-F10688-20261224T180343Z) | [Qwen/Qwen2.5-0.5B L17/F10688 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L17-qwen2.5-0.5b-transcoders-F10688) | review | NEEDS_REVISION | 0.68 | Fires strongly on the word "single" in any ordinary sense (one item, not married, a baseball... |
+| [2026-12-24](Qwen--Qwen2.5-0.5B-L16-qwen2.5-0.5b-transcoders-F9865-20261224T174424Z) | [Qwen/Qwen2.5-0.5B L16/F9865 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L16-qwen2.5-0.5b-transcoders-F9865) | review | NEEDS_REVISION | 0.85 | Fires strongly on organised warfare, real, ancient or fictional: troops, armies, navies, rebels,... |
+| [2026-12-24](EleutherAI--pythia-70m-L4-N1080-positive-20261224T172158Z) | [EleutherAI/pythia-70m L4/N1080+](EleutherAI--pythia-70m-L4-N1080-positive) | review | VERIFIED (self-reviewed) | 1.00 | Retrospective French-language pole, with a mojibake offshoot and a weak text-initial band, not a... |
+| [2026-12-24](Qwen--Qwen2.5-0.5B-L16-qwen2.5-0.5b-transcoders-F4531-20261224T171731Z) | [Qwen/Qwen2.5-0.5B L16/F4531 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L16-qwen2.5-0.5b-transcoders-F4531) | review | VERIFIED | 0.85 | Active when a text (1) names an outlet, magazine, blog, podcast, website, .com web address, app... |
+| [2026-12-24](Qwen--Qwen2.5-0.5B-L16-qwen2.5-0.5b-transcoders-F766-20261224T164000Z) | [Qwen/Qwen2.5-0.5B L16/F766 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L16-qwen2.5-0.5b-transcoders-F766) | review | NEEDS_REVISION | 0.90 | Fires on the name of a command-line program or subcommand, strongest where it is invoked in a... |
+| [2026-12-24](Qwen--Qwen2.5-0.5B-L15-qwen2.5-0.5b-transcoders-F14514-20261224T161644Z) | [Qwen/Qwen2.5-0.5B L15/F14514 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L15-qwen2.5-0.5b-transcoders-F14514) | review | VERIFIED | 0.78 | Fires on names of software: programs, operating systems, programming and web languages,... |
 | [2026-12-24](Qwen--Qwen2.5-0.5B-L12-qwen2.5-0.5b-transcoders-F2921-20261224T155713Z) | [Qwen/Qwen2.5-0.5B L12/F2921 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L12-qwen2.5-0.5b-transcoders-F2921) | review | VERIFIED | 0.90 | Fires on the mark that closes a set-off remark of three or more words, where the text returns to... |
 | [2026-12-24](Qwen--Qwen2.5-0.5B-L7-qwen2.5-0.5b-transcoders-F12688-20261224T151513Z) | [Qwen/Qwen2.5-0.5B L7/F12688 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L7-qwen2.5-0.5b-transcoders-F12688) | review | VERIFIED | 0.93 | Fires on the connector (and, or, nor, but, to) that joins the second half of a pair which an... |
 | [2026-12-24](Qwen--Qwen2.5-0.5B-L6-qwen2.5-0.5b-transcoders-F12940-20261224T150037Z) | [Qwen/Qwen2.5-0.5B L6/F12940 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L6-qwen2.5-0.5b-transcoders-F12940) | review | VERIFIED | 0.93 | Fires on a country, state, city or region name, or a generic word for one ("country", "city",... |
