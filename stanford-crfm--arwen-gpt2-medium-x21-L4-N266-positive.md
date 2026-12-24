@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** REJECTED (2026-12-24)
+**Latest status:** NEEDS_REVISION (2026-12-24)
 
-> General rule: it fires on the short, non-initial resolving fragment of a rare, marked or split token—prefixed/compound words (ex|ult, tri|val|ent, lower|case, double|t, ex|ig|ente), names and foreign words the tokenizer breaks (Cal|yp|so, Broom|field in an address, Le|o), and code identifiers (Lin|q, cross-checking, InteropServices op)—plus weakly on the final particle of a two-word verb phrase (compounded by) and on the head noun of a compact short-modifier+noun phrase at a clause or list edge (best customer, high school, low prices, small boat). Quiet on ordinary running prose and common words even when the same surfaces recur (crowd, man, free samples, useful links, Broomfield council, English exigent, misunderstandings, shortcut, freezer), on particle verbs that do not split a rare word (started out, wound up, set off), and on German/French/Japanese/Chinese prose; in long plain texts the only weak tokens are samples, out, up and man (peaking 0.15–0.23), never the line.
+> Retrospective lexical-completion unit: it peaks on the resolving second piece of a compact, tightly bound multi-piece item—a split or compound-like word piece (Web|links, lower|case, tri|val|ent, doub|let, ex|ult|ing, free|zer in a list, InteropServices 'op', Blakeney 'aken', Broomfield 'om' in an address, Calypso 'yp', exigente 'ig', West|by, Lin|q) or the head of a compact short-modifier+noun phrase at a clause or list edge (high performance, low prices, several small towns, short test, small boat, best customer, old-fashioned cakes, across town at clause end), plus the particle in 'start out'. It is quiet on ordinary running prose and common unsplit words or generic rare words/names (small school, excellent customer service, old freezer, shortcut, spoon, engine, pharmacokinetics, recontextualized, antediluvian, Hochgeschwindigkeitsstrecke, Zdzisław, kaalikääryleitä, ordinary code without a split piece), on other phrasal particles ('set off', 'wound up') and on 'compounded by' (0.244, just below the line); borderline compact phrases can cross or miss (best customer 0.35, small boat 0.27, old-fashioned cakes 0.28 active; small school 0.18, excellent customer 0.17, old-fashioned dress 0.13, mid-sentence across town 0.15 quiet), and in long plain prose only isolated compact collocations cross while ordinary long prose stays below.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 07:17 | [20261224T071754Z](stanford-crfm--arwen-gpt2-medium-x21-L4-N266-positive-20261224T071754Z), revises [20261224T042431Z](stanford-crfm--arwen-gpt2-medium-x21-L4-N266-positive-20261224T042431Z) | review | NEEDS_REVISION | 0.65 | 0.12 | Retrospective lexical-completion unit: it peaks on the resolving second piece of a... |
 | 2026-12-24 04:24 | [20261224T042431Z](stanford-crfm--arwen-gpt2-medium-x21-L4-N266-positive-20261224T042431Z), revises [20261224T034328Z](stanford-crfm--arwen-gpt2-medium-x21-L4-N266-positive-20261224T034328Z) | review | REJECTED | 0.52 | 0.12 | General rule: it fires on the short, non-initial resolving fragment of a rare, marked... |
 | 2026-12-24 03:43 | [20261224T034328Z](stanford-crfm--arwen-gpt2-medium-x21-L4-N266-positive-20261224T034328Z) | review | NEEDS_REVISION | 0.75 | 0.12 | Retrospective word-splitting / phrase-completion unit: it fires at the moment the... |
 

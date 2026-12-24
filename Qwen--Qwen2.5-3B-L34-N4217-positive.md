@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 06:35 | [20261224T063538Z](Qwen--Qwen2.5-3B-L34-N4217-positive-20261224T063538Z), revises [20261224T013209Z](Qwen--Qwen2.5-3B-L34-N4217-positive-20261224T013209Z) | review | VERIFIED | 0.85 | 0.12 | This is a retrospective, tokenizer- and context-sensitive multilingual pole with two... |
 | 2026-12-24 03:41 | [20261224T034112Z](Qwen--Qwen2.5-3B-L34-N4217-positive-20261224T034112Z), revises [20261224T013209Z](Qwen--Qwen2.5-3B-L34-N4217-positive-20261224T013209Z) | review | VERIFIED | 0.81 | 0.12 | This is a retrospective, tokenizer- and context-sensitive multilingual pole with two... |
 | 2026-12-24 01:32 | [20261224T013209Z](Qwen--Qwen2.5-3B-L34-N4217-positive-20261224T013209Z), revises [20261224T000319Z](Qwen--Qwen2.5-3B-L34-N4217-positive-20261224T000319Z) | review | NEEDS_REVISION | 0.90 | 0.12 | This is a broad retrospective multilingual wordpiece/context pole: it reaches the weak... |
 | 2026-12-24 00:03 | [20261224T000319Z](Qwen--Qwen2.5-3B-L34-N4217-positive-20261224T000319Z) | review | NEEDS_REVISION | 0.73 | 0.12 | This is a retrospective lexical-context pole for physical features of a local... |

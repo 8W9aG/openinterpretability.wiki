@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **11063** · units: **5645** · NEEDS_REVISION: 5857 · REJECTED: 1987 · VERIFIED: 3219
+Experiments: **11073** · units: **5651** · NEEDS_REVISION: 5861 · REJECTED: 1987 · VERIFIED: 3225
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,7 +289,17 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-24](stanford-crfm--arwen-gpt2-medium-x21-L23-N2285-positive-20261224T085817Z) | [stanford-crfm/arwen-gpt2-medium-x21 L23/N2285+](stanford-crfm--arwen-gpt2-medium-x21-L23-N2285-positive) | reevaluation | VERIFIED | 0.93 | Broad retrospective detector for symbolic/notational structure in English code, math, and... |
+| [2026-12-24](Qwen--Qwen2.5-3B-L21-N5008-negative-20261224T084521Z) | [Qwen/Qwen2.5-3B L21/N5008−](Qwen--Qwen2.5-3B-L21-N5008-negative) | review | VERIFIED | 0.88 | General rule: this pole is a retrospective economic-domain detector; it fires when a span makes... |
+| [2026-12-24](stanford-crfm--arwen-gpt2-medium-x21-L4-N266-positive-20261224T071754Z) | [stanford-crfm/arwen-gpt2-medium-x21 L4/N266+](stanford-crfm--arwen-gpt2-medium-x21-L4-N266-positive) | review | NEEDS_REVISION | 0.65 | Retrospective lexical-completion unit: it peaks on the resolving second piece of a compact,... |
+| [2026-12-24](Qwen--Qwen2.5-3B-L26-N7120-positive-20261224T065807Z) | [Qwen/Qwen2.5-3B L26/N7120+](Qwen--Qwen2.5-3B-L26-N7120-positive) | review | VERIFIED | 0.95 | General rule: this is a broad retrospective climate/season-frame detector that fires when text... |
+| [2026-12-24](Qwen--Qwen2.5-3B-L34-N4217-positive-20261224T063538Z) | [Qwen/Qwen2.5-3B L34/N4217+](Qwen--Qwen2.5-3B-L34-N4217-positive) | review | VERIFIED | 0.85 | This is a retrospective, tokenizer- and context-sensitive multilingual pole with two linked... |
 | [2026-12-24](Qwen--Qwen2.5-3B-L26-N7120-positive-20261224T061958Z) | [Qwen/Qwen2.5-3B L26/N7120+](Qwen--Qwen2.5-3B-L26-N7120-positive) | review | VERIFIED | 0.80 | General rule: this is a broad retrospective climate/season-frame detector that fires when text... |
+| [2026-12-24](Qwen--Qwen2.5-0.5B-L20-qwen2.5-0.5b-transcoders-F294-20261224T055739Z) | [Qwen/Qwen2.5-0.5B L20/F294 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L20-qwen2.5-0.5b-transcoders-F294) | review | VERIFIED | 0.90 | Fires when the passage has already introduced a specific named subject (a person, company,... |
+| [2026-12-24](Qwen--Qwen2.5-0.5B-L22-qwen2.5-0.5b-transcoders-F4766-20261224T054600Z) | [Qwen/Qwen2.5-0.5B L22/F4766 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L22-qwen2.5-0.5b-transcoders-F4766) | review | NEEDS_REVISION | 0.95 | Prepares a paragraph break: fires on the last word, number or suffix before a possible blank... |
+| [2026-12-24](Qwen--Qwen2.5-0.5B-L20-qwen2.5-0.5b-transcoders-F1785-20261224T053754Z) | [Qwen/Qwen2.5-0.5B L20/F1785 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L20-qwen2.5-0.5b-transcoders-F1785) | review | NEEDS_REVISION | 0.93 | Fires on a plural subject that comes before its verb, just where a plural-agreeing verb (are,... |
+| [2026-12-24](Qwen--Qwen2.5-0.5B-L20-qwen2.5-0.5b-transcoders-F2510-20261224T053026Z) | [Qwen/Qwen2.5-0.5B L20/F2510 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L20-qwen2.5-0.5b-transcoders-F2510) | review | VERIFIED | 0.95 | Fires on a past, perfect or future form of 'be' (was, were, been, will be, or a 'not/also/later'... |
+| [2026-12-24](Qwen--Qwen2.5-0.5B-L21-qwen2.5-0.5b-transcoders-F396-20261224T052503Z) | [Qwen/Qwen2.5-0.5B L21/F396 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L21-qwen2.5-0.5b-transcoders-F396) | review | NEEDS_REVISION | 1.00 | The unit anticipates a range connector ('through', 'to', 'until', '-'): it fires on the START... |
 | [2026-12-24](EleutherAI--pythia-70m-L5-N369-positive-20261224T052141Z) | [EleutherAI/pythia-70m L5/N369+](EleutherAI--pythia-70m-L5-N369-positive) | review | VERIFIED (self-reviewed) | 1.00 | Broad retrospective first-boundary pole, not a plain sentence or plain adjective pole. It fires... |
 | [2026-12-24](stanford-crfm--arwen-gpt2-medium-x21-L4-N266-positive-20261224T042431Z) | [stanford-crfm/arwen-gpt2-medium-x21 L4/N266+](stanford-crfm--arwen-gpt2-medium-x21-L4-N266-positive) | review | REJECTED | 0.52 | General rule: it fires on the short, non-initial resolving fragment of a rare, marked or split... |
 | [2026-12-24](stanford-crfm--arwen-gpt2-medium-x21-L4-N266-positive-20261224T034328Z) | [stanford-crfm/arwen-gpt2-medium-x21 L4/N266+](stanford-crfm--arwen-gpt2-medium-x21-L4-N266-positive) | review | NEEDS_REVISION | 0.75 | Retrospective word-splitting / phrase-completion unit: it fires at the moment the second,... |
