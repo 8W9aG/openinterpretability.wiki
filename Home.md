@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **11101** · units: **5676** · NEEDS_REVISION: 5870 · REJECTED: 1988 · VERIFIED: 3243
+Experiments: **11102** · units: **5676** · NEEDS_REVISION: 5871 · REJECTED: 1988 · VERIFIED: 3243
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,7 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-24](Qwen--Qwen2.5-3B-L15-N10589-negative-20261224T220005Z) | [Qwen/Qwen2.5-3B L15/N10589−](Qwen--Qwen2.5-3B-L15-N10589-negative) | review | NEEDS_REVISION | 0.72 | This is a retrospective symbol-and-parameter detector for symbolic algebra and integer-taxonomy... |
 | [2026-12-24](Qwen--Qwen2.5-3B-L4-N2553-negative-20261224T203250Z) | [Qwen/Qwen2.5-3B L4/N2553−](Qwen--Qwen2.5-3B-L4-N2553-negative) | review | NEEDS_REVISION | 0.72 | Retrospectively, this pole fires at a structured phrase or clause boundary: the final token of a... |
 | [2026-12-24](Qwen--Qwen2.5-0.5B-L18-qwen2.5-0.5b-transcoders-F10957-20261224T201659Z) | [Qwen/Qwen2.5-0.5B L18/F10957 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L18-qwen2.5-0.5b-transcoders-F10957) | review | NEEDS_REVISION | 0.95 | Fires mid-word on a Latinate verb stem that the tokenizer has cut off just before its ending,... |
 | [2026-12-24](Qwen--Qwen2.5-0.5B-L18-qwen2.5-0.5b-transcoders-F8926-20261224T191926Z) | [Qwen/Qwen2.5-0.5B L18/F8926 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L18-qwen2.5-0.5b-transcoders-F8926) | review | NEEDS_REVISION | 0.88 | Fires on a verb, in any tense, that says someone applies effort: trying (try, attempt, strive,... |
