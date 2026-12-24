@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **11073** · units: **5651** · NEEDS_REVISION: 5861 · REJECTED: 1987 · VERIFIED: 3225
+Experiments: **11074** · units: **5651** · NEEDS_REVISION: 5861 · REJECTED: 1987 · VERIFIED: 3226
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,7 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-24](Qwen--Qwen2.5-3B-L18-N10406-positive-20261224T092441Z) | [Qwen/Qwen2.5-3B L18/N10406+](Qwen--Qwen2.5-3B-L18-N10406-positive) | reevaluation | VERIFIED | 0.72 | This is a broad, graded retrospective detector for dense population-label context: it crosses... |
 | [2026-12-24](stanford-crfm--arwen-gpt2-medium-x21-L23-N2285-positive-20261224T085817Z) | [stanford-crfm/arwen-gpt2-medium-x21 L23/N2285+](stanford-crfm--arwen-gpt2-medium-x21-L23-N2285-positive) | reevaluation | VERIFIED | 0.93 | Broad retrospective detector for symbolic/notational structure in English code, math, and... |
 | [2026-12-24](Qwen--Qwen2.5-3B-L21-N5008-negative-20261224T084521Z) | [Qwen/Qwen2.5-3B L21/N5008−](Qwen--Qwen2.5-3B-L21-N5008-negative) | review | VERIFIED | 0.88 | General rule: this pole is a retrospective economic-domain detector; it fires when a span makes... |
 | [2026-12-24](stanford-crfm--arwen-gpt2-medium-x21-L4-N266-positive-20261224T071754Z) | [stanford-crfm/arwen-gpt2-medium-x21 L4/N266+](stanford-crfm--arwen-gpt2-medium-x21-L4-N266-positive) | review | NEEDS_REVISION | 0.65 | Retrospective lexical-completion unit: it peaks on the resolving second piece of a compact,... |
