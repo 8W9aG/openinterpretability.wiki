@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **11102** · units: **5676** · NEEDS_REVISION: 5871 · REJECTED: 1988 · VERIFIED: 3243
+Experiments: **11104** · units: **5677** · NEEDS_REVISION: 5871 · REJECTED: 1988 · VERIFIED: 3245
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,8 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-25](Qwen--Qwen2.5-3B-L4-N2553-negative-20261225T003711Z) | [Qwen/Qwen2.5-3B L4/N2553−](Qwen--Qwen2.5-3B-L4-N2553-negative) | review | VERIFIED | 0.85 | Retrospectively, this pole fires at a boundary where a completed structured or heavy unit is... |
+| [2026-12-24](EleutherAI--pythia-70m-L2-N1199-positive-20261224T232421Z) | [EleutherAI/pythia-70m L2/N1199+](EleutherAI--pythia-70m-L2-N1199-positive) | review | VERIFIED (self-reviewed) | 1.00 | Lookahead scattered degree and evaluative-adjective pole, preparing upcoming tokens such as... |
 | [2026-12-24](Qwen--Qwen2.5-3B-L15-N10589-negative-20261224T220005Z) | [Qwen/Qwen2.5-3B L15/N10589−](Qwen--Qwen2.5-3B-L15-N10589-negative) | review | NEEDS_REVISION | 0.72 | This is a retrospective symbol-and-parameter detector for symbolic algebra and integer-taxonomy... |
 | [2026-12-24](Qwen--Qwen2.5-3B-L4-N2553-negative-20261224T203250Z) | [Qwen/Qwen2.5-3B L4/N2553−](Qwen--Qwen2.5-3B-L4-N2553-negative) | review | NEEDS_REVISION | 0.72 | Retrospectively, this pole fires at a structured phrase or clause boundary: the final token of a... |
 | [2026-12-24](Qwen--Qwen2.5-0.5B-L18-qwen2.5-0.5b-transcoders-F10957-20261224T201659Z) | [Qwen/Qwen2.5-0.5B L18/F10957 (qwen2.5-0.5b-transcoders)](Qwen--Qwen2.5-0.5B-L18-qwen2.5-0.5b-transcoders-F10957) | review | NEEDS_REVISION | 0.95 | Fires mid-word on a Latinate verb stem that the tokenizer has cut off just before its ending,... |
