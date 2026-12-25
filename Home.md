@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **11159** · units: **5702** · NEEDS_REVISION: 5897 · REJECTED: 1991 · VERIFIED: 3271
+Experiments: **11174** · units: **5710** · NEEDS_REVISION: 5903 · REJECTED: 1992 · VERIFIED: 3279
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,21 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L2-N2751-positive-20261225T233340Z) | [allenai/OLMo-2-0425-1B L2/N2751+](allenai--OLMo-2-0425-1B-L2-N2751-positive) | review | VERIFIED | 0.75 | Retrospective, very sparse fragment detector: it peaks on particular word-internal or... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L3-N4957-positive-20261225T232835Z) | [allenai/OLMo-2-0425-1B L3/N4957+](allenai--OLMo-2-0425-1B-L3-N4957-positive) | review | NEEDS_REVISION | 0.75 | This is a retrospective detector for high-specificity technical/domain noun pieces and code... |
+| [2026-12-25](Qwen--Qwen2.5-0.5B-L1-Sf558c7c5be1c-20261225T232513Z) | [Qwen/Qwen2.5-0.5B L1/Sf558c7c5be1c](Qwen--Qwen2.5-0.5B-L1-Sf558c7c5be1c) | review | VERIFIED | 0.93 | Fires on a fixed set of word forms, whatever their sense or topic: hide/hiding/hidden/hid (also... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L2-N2751-positive-20261225T231859Z) | [allenai/OLMo-2-0425-1B L2/N2751+](allenai--OLMo-2-0425-1B-L2-N2751-positive) | review | VERIFIED | 0.84 | Retrospective, very sparse fragment detector: it peaks on particular word-internal or... |
+| [2026-12-25](EleutherAI--pythia-70m-L1-N276-positive-20261225T231615Z) | [EleutherAI/pythia-70m L1/N276+](EleutherAI--pythia-70m-L1-N276-positive) | review | VERIFIED (self-reviewed) | 1.00 | Lookahead scattered fixed-phrase pole, preparing upcoming tokens such as to, a period, a comma,... |
+| [2026-12-25](Qwen--Qwen2.5-0.5B-L19-Sd888e3c90570-20261225T231334Z) | [Qwen/Qwen2.5-0.5B L19/Sd888e3c90570](Qwen--Qwen2.5-0.5B-L19-Sd888e3c90570) | review | VERIFIED | 0.85 | Fires strongly on 'hard' as an adjective, in a compound or as a split stem ('hard working... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L3-N7415-positive-20261225T230825Z) | [allenai/OLMo-2-0425-1B L3/N7415+](allenai--OLMo-2-0425-1B-L3-N7415-positive) | review | VERIFIED | 0.81 | General rule: this is a retrospective rare-word/tokenizer-boundary detector. At the 0.25×max... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L3-N7415-positive-20261225T225654Z) | [allenai/OLMo-2-0425-1B L3/N7415+](allenai--OLMo-2-0425-1B-L3-N7415-positive) | review | NEEDS_REVISION | 0.66 | General rule: this pole is a narrow retrospective detector of non-initial subword or... |
+| [2026-12-25](Qwen--Qwen2.5-0.5B-L16-S7bf6d6f412ee-20261225T225629Z) | [Qwen/Qwen2.5-0.5B L16/S7bf6d6f412ee](Qwen--Qwen2.5-0.5B-L16-S7bf6d6f412ee) | review | NEEDS_REVISION | 0.82 | Fires strongly on the verb "result" in any form ("may result in", "resulting in", "resulted... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L15-N1336-positive-20261225T225056Z) | [allenai/OLMo-2-0425-1B L15/N1336+](allenai--OLMo-2-0425-1B-L15-N1336-positive) | review | NEEDS_REVISION | 0.88 | Broad, sparse, graded retrospective detector for English (and occasionally technical Romance)... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L14-N2190-positive-20261225T224858Z) | [allenai/OLMo-2-0425-1B L14/N2190+](allenai--OLMo-2-0425-1B-L14-N2190-positive) | review | REJECTED | 0.47 | This is a broad, sparse retrospective semantic-integration pole: it is weakly active on ordinary... |
+| [2026-12-25](Qwen--Qwen2.5-0.5B-L15-S4c527219f6ec-20261225T223703Z) | [Qwen/Qwen2.5-0.5B L15/S4c527219f6ec](Qwen--Qwen2.5-0.5B-L15-S4c527219f6ec) | review | VERIFIED | 0.82 | ACTIVE on (1) a connective or stance phrase inserted mid-clause after its opening words (',... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L1-N1241-positive-20261225T222340Z) | [allenai/OLMo-2-0425-1B L1/N1241+](allenai--OLMo-2-0425-1B-L1-N1241-positive) | review | NEEDS_REVISION | 0.65 | Retrospective register/foregrounding detector: it fires at the first subword of a word or name... |
+| [2026-12-25](Qwen--Qwen2.5-0.5B-L15-Scf5fc7b70498-20261225T222119Z) | [Qwen/Qwen2.5-0.5B L15/Scf5fc7b70498](Qwen--Qwen2.5-0.5B-L15-Scf5fc7b70498) | review | VERIFIED | 0.90 | Fires on a later letter of a dotted capital initialism: strongly for unspaced ones of three or... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L11-N7686-positive-20261225T220805Z) | [allenai/OLMo-2-0425-1B L11/N7686+](allenai--OLMo-2-0425-1B-L11-N7686-positive) | review | NEEDS_REVISION | 0.61 | Broad retrospective detector of qualified, resultative, transactional or evaluative predication.... |
 | [2026-12-25](allenai--OLMo-2-0425-1B-L1-N1241-positive-20261225T214949Z) | [allenai/OLMo-2-0425-1B L1/N1241+](allenai--OLMo-2-0425-1B-L1-N1241-positive) | review | VERIFIED | 0.80 | Retrospective register/foregrounding detector: it fires at the first subword of a word or name... |
 | [2026-12-25](allenai--OLMo-2-0425-1B-L0-N3837-positive-20261225T214036Z) | [allenai/OLMo-2-0425-1B L0/N3837+](allenai--OLMo-2-0425-1B-L0-N3837-positive) | review | VERIFIED | 0.83 | Retrospective sparse token/context detector. Strong activation requires one of these exact-token... |
 | [2026-12-25](allenai--OLMo-2-0425-1B-L13-N1884-positive-20261225T213520Z) | [allenai/OLMo-2-0425-1B L13/N1884+](allenai--OLMo-2-0425-1B-L13-N1884-positive) | review | VERIFIED | 0.88 | Lookahead pole for an opening angle-bracket/tag delimiter (`<` / ` <`): it fires when the... |
