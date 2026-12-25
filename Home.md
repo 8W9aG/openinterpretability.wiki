@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **11108** · units: **5679** · NEEDS_REVISION: 5872 · REJECTED: 1988 · VERIFIED: 3248
+Experiments: **11124** · units: **5686** · NEEDS_REVISION: 5880 · REJECTED: 1988 · VERIFIED: 3256
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,22 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L6-N4579-positive-20261225T073031Z) | [allenai/OLMo-2-0425-1B L6/N4579+](allenai--OLMo-2-0425-1B-L6-N4579-positive) | review | VERIFIED | 0.94 | Retrospective detector of emphatic stress and terse machine-formatted strings. It fires when the... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L7-N2899-positive-20261225T072316Z) | [allenai/OLMo-2-0425-1B L7/N2899+](allenai--OLMo-2-0425-1B-L7-N2899-positive) | review | NEEDS_REVISION | 0.75 | General rule: a retrospective detector for dense, rare word-internal naming material — fragments... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L6-N4579-positive-20261225T065940Z) | [allenai/OLMo-2-0425-1B L6/N4579+](allenai--OLMo-2-0425-1B-L6-N4579-positive) | review | VERIFIED | 0.78 | Retrospective detector of emphatic stress and terse machine-formatted strings. It fires when the... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L5-N846-positive-20261225T064028Z) | [allenai/OLMo-2-0425-1B L5/N846+](allenai--OLMo-2-0425-1B-L5-N846-positive) | review | VERIFIED | 0.82 | This is a retrospective English treatment-and-remedy detector: it fires strongly when a span... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L3-N7415-positive-20261225T063111Z) | [allenai/OLMo-2-0425-1B L3/N7415+](allenai--OLMo-2-0425-1B-L3-N7415-positive) | review | VERIFIED | 0.89 | General rule: this pole fires on conspicuous split-token continuations inside rare or... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L5-N846-positive-20261225T061543Z) | [allenai/OLMo-2-0425-1B L5/N846+](allenai--OLMo-2-0425-1B-L5-N846-positive) | review | VERIFIED | 0.82 | This is a retrospective English treatment-and-remedy detector: it fires strongly when a span... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L4-N5961-positive-20261225T060128Z) | [allenai/OLMo-2-0425-1B L4/N5961+](allenai--OLMo-2-0425-1B-L4-N5961-positive) | review | NEEDS_REVISION | 0.66 | This is a sparse, retrospective memorized-local-continuation detector: it fires on the later... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L4-N5961-positive-20261225T054554Z) | [allenai/OLMo-2-0425-1B L4/N5961+](allenai--OLMo-2-0425-1B-L4-N5961-positive) | review | NEEDS_REVISION | 0.95 | This is a retrospective, extremely sparse memorized-string detector: it peaks on the second... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L4-N5961-positive-20261225T052358Z) | [allenai/OLMo-2-0425-1B L4/N5961+](allenai--OLMo-2-0425-1B-L4-N5961-positive) | review | NEEDS_REVISION | 0.78 | This is a narrow retrospective completion detector for a sparse set of memorized lexicalized... |
+| [2026-12-25](EleutherAI--pythia-70m-L2-N1961-positive-20261225T051457Z) | [EleutherAI/pythia-70m L2/N1961+](EleutherAI--pythia-70m-L2-N1961-positive) | review | VERIFIED (self-reviewed) | 1.00 | Retrospective broad scattered pole, active on 3.3% of scan tokens, not a single-topic or... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L3-N7415-positive-20261225T045851Z) | [allenai/OLMo-2-0425-1B L3/N7415+](allenai--OLMo-2-0425-1B-L3-N7415-positive) | review | NEEDS_REVISION | 0.69 | General rule: it fires on rare, non-initial subword fragments created when a low-frequency or... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L2-N5246-positive-20261225T044906Z) | [allenai/OLMo-2-0425-1B L2/N5246+](allenai--OLMo-2-0425-1B-L2-N5246-positive) | review | VERIFIED | 0.85 | General rule: this pole is a retrospective phrase-completion detector for fixed English... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L3-N7415-positive-20261225T044349Z) | [allenai/OLMo-2-0425-1B L3/N7415+](allenai--OLMo-2-0425-1B-L3-N7415-positive) | review | NEEDS_REVISION | 0.73 | Retrospective detector of rare non-initial tokenizer/byte-fallback continuation fragments inside... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L2-N5246-positive-20261225T042624Z) | [allenai/OLMo-2-0425-1B L2/N5246+](allenai--OLMo-2-0425-1B-L2-N5246-positive) | review | VERIFIED | 0.90 | General rule: this pole is a retrospective phrase-completion detector for fixed English... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L1-N3794-positive-20261225T041501Z) | [allenai/OLMo-2-0425-1B L1/N3794+](allenai--OLMo-2-0425-1B-L1-N3794-positive) | review | NEEDS_REVISION | 0.68 | General rule: this pole is a retrospective detector of rare BPE continuation pieces and rare... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L1-N3794-positive-20261225T040359Z) | [allenai/OLMo-2-0425-1B L1/N3794+](allenai--OLMo-2-0425-1B-L1-N3794-positive) | review | NEEDS_REVISION | 0.72 | General rule: this pole is a retrospective detector of rare or language-mismatched BPE subwords... |
 | [2026-12-25](allenai--OLMo-2-0425-1B-L0-N4433-positive-20261225T034249Z) | [allenai/OLMo-2-0425-1B L0/N4433+](allenai--OLMo-2-0425-1B-L0-N4433-positive) | review | VERIFIED | 0.94 | General rule: a retrospective, context-sensitive lexical/subword detector that fires on English... |
 | [2026-12-25](allenai--OLMo-2-0425-1B-L1-N3794-positive-20261225T033636Z) | [allenai/OLMo-2-0425-1B L1/N3794+](allenai--OLMo-2-0425-1B-L1-N3794-positive) | review | NEEDS_REVISION | 0.77 | General rule: this pole is a retrospective rare-subword detector: it fires on a non-initial,... |
 | [2026-12-25](allenai--OLMo-2-0425-1B-L0-N4433-positive-20261225T031751Z) | [allenai/OLMo-2-0425-1B L0/N4433+](allenai--OLMo-2-0425-1B-L0-N4433-positive) | review | VERIFIED | 0.78 | General rule: a retrospective, context-sensitive lexical/subword detector that fires on English... |
