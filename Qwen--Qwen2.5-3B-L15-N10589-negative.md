@@ -2,14 +2,15 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-24)
+**Latest status:** VERIFIED (2026-12-25)
 
-> This is a retrospective symbol-and-parameter detector for symbolic algebra and integer-taxonomy language: it fires strongly when an algebraic unknown or parameter is introduced or operated on—Greek letters, numeric subscripts, solve-for-x equations, variable-defining equations—and on positive/natural-integer number theory such as 'positive divisors' or '正整数/自然数包括零', reaching the line weakly in dense formal math/physics prose that manipulates symbolic quantities or power-counting notation even when the peak lands on a nearby suffix or blank. It stays quiet on ordinary prose (including long plain prose, where only diffuse weak-band activity on ordinary content words appears), code identifiers, ordinary non-English text, and concrete arithmetic or named formulas whose quantities are already plugged in.
+> The rule is: ACTIVE (at or above the line) when the already-read span contains either (a) a named formal or mathematical object, law, or task with a stated quantitative property or result—slant asymptote, SU(2)/special unitary group, prime number/positive divisors, group order and positive power, natural number, eigenvalues of a 2x2 matrix, second-law energy conversion, iterative optimization, resource-theory free operations, or a compute/count instruction such as summing listed numbers or counting with floor—or (b) a multi-symbol or multi-step algebraic expression being written, solved, or constrained, such as y=(e^x)-x, 5x+2=10^3 then 5x+2=1000, f(x)=ax^2+bx+c and its coefficients, a_{n+1}=2a_n+1, allowable values of m, a subscripted K_1/r_{max1}, β̂₁ with standard error, or saying a variable must be isolated from a constant. It is QUIET on ordinary prose and code, on single-symbol or single-parameter/undefined-coefficient introductions (α₁,α₂,α₃; θ with ε₀; μ; n as unknown; n as parameter), on static one-line identities or definitions (inline $x+2=5$, a trivial Chinese 2x+3=7, integral x^n=1/(n+1), map T(v)=Av, free module over R, sum of a_k b_k, k·2^n+1 in a bibliography, power-counting g²εⁿ suppression, positive determinant), on 'incorrect equality' and measurement-system narrative, and on a unitary transformation of a density matrix without a special unitary/group construction; weak offshoots are the top examples' comment-close/newline formatting and dense math windows that do not yet meet (a) or (b).
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-25 02:18 | [20261225T021815Z](Qwen--Qwen2.5-3B-L15-N10589-negative-20261225T021815Z), revises [20261224T220005Z](Qwen--Qwen2.5-3B-L15-N10589-negative-20261224T220005Z) | review | VERIFIED | 0.75 | 0.13 | The rule is: ACTIVE (at or above the line) when the already-read span contains either... |
 | 2026-12-24 22:00 | [20261224T220005Z](Qwen--Qwen2.5-3B-L15-N10589-negative-20261224T220005Z) | review | NEEDS_REVISION | 0.72 | 0.13 | This is a retrospective symbol-and-parameter detector for symbolic algebra and... |
 | 2026-12-24 18:34 | [20261224T183435Z](Qwen--Qwen2.5-3B-L15-N10589-negative-20261224T183435Z) | review | VERIFIED | 0.82 | 0.13 | This is a retrospective symbol-and-parameter detector for symbolic algebra and... |
 
