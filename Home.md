@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **11124** · units: **5686** · NEEDS_REVISION: 5880 · REJECTED: 1988 · VERIFIED: 3256
+Experiments: **11129** · units: **5688** · NEEDS_REVISION: 5882 · REJECTED: 1989 · VERIFIED: 3258
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,11 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L7-N2899-positive-20261225T150003Z) | [allenai/OLMo-2-0425-1B L7/N2899+](allenai--OLMo-2-0425-1B-L7-N2899-positive) | review | NEEDS_REVISION | 0.71 | Retrospective detector of a high-surprisal subword piece inside a low-frequency or... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L3-N7415-positive-20261225T134343Z) | [allenai/OLMo-2-0425-1B L3/N7415+](allenai--OLMo-2-0425-1B-L3-N7415-positive) | review | REJECTED | 0.56 | General rule: this unit is a broad, mostly weak retrospective detector of non-initial subword or... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L3-N7415-positive-20261225T125651Z) | [allenai/OLMo-2-0425-1B L3/N7415+](allenai--OLMo-2-0425-1B-L3-N7415-positive) | review | NEEDS_REVISION | 0.72 | General rule: this pole fires on conspicuous split-token continuations inside rare or... |
+| [2026-12-25](EleutherAI--pythia-70m-L4-N1833-positive-20261225T114106Z) | [EleutherAI/pythia-70m L4/N1833+](EleutherAI--pythia-70m-L4-N1833-positive) | review | VERIFIED (self-reviewed) | 1.00 | Retrospective broad scattered pole, active on 0.8% of scan tokens, with a weak text-initial band... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L8-N7467-positive-20261225T113537Z) | [allenai/OLMo-2-0425-1B L8/N7467+](allenai--OLMo-2-0425-1B-L8-N7467-positive) | review | VERIFIED | 0.95 | The unit is a weak context-sensitive detector for unbounded increase or exceptional elaboration:... |
 | [2026-12-25](allenai--OLMo-2-0425-1B-L6-N4579-positive-20261225T073031Z) | [allenai/OLMo-2-0425-1B L6/N4579+](allenai--OLMo-2-0425-1B-L6-N4579-positive) | review | VERIFIED | 0.94 | Retrospective detector of emphatic stress and terse machine-formatted strings. It fires when the... |
 | [2026-12-25](allenai--OLMo-2-0425-1B-L7-N2899-positive-20261225T072316Z) | [allenai/OLMo-2-0425-1B L7/N2899+](allenai--OLMo-2-0425-1B-L7-N2899-positive) | review | NEEDS_REVISION | 0.75 | General rule: a retrospective detector for dense, rare word-internal naming material — fragments... |
 | [2026-12-25](allenai--OLMo-2-0425-1B-L6-N4579-positive-20261225T065940Z) | [allenai/OLMo-2-0425-1B L6/N4579+](allenai--OLMo-2-0425-1B-L6-N4579-positive) | review | VERIFIED | 0.78 | Retrospective detector of emphatic stress and terse machine-formatted strings. It fires when the... |
