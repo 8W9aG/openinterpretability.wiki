@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-25 18:44 | [20261225T184451Z](allenai--OLMo-2-0425-1B-L10-N7769-positive-20261225T184451Z), revises [20261225T155328Z](allenai--OLMo-2-0425-1B-L10-N7769-positive-20261225T155328Z) | review | VERIFIED | 0.93 | 0.13 | This sparse retrospective pole is a lexically constrained clause/result-closure... |
 | 2026-12-25 16:06 | [20261225T160638Z](allenai--OLMo-2-0425-1B-L10-N7769-positive-20261225T160638Z), revises [20261225T155328Z](allenai--OLMo-2-0425-1B-L10-N7769-positive-20261225T155328Z) | review | VERIFIED | 0.75 | 0.13 | This sparse retrospective pole is a lexically constrained clause/result-closure... |
 | 2026-12-25 15:53 | [20261225T155328Z](allenai--OLMo-2-0425-1B-L10-N7769-positive-20261225T155328Z) | review | NEEDS_REVISION | 0.68 | 0.13 | This sparse English-prose pole is retrospective and integrates the preceding clause to... |
 
