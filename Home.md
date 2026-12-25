@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **11129** · units: **5688** · NEEDS_REVISION: 5882 · REJECTED: 1989 · VERIFIED: 3258
+Experiments: **11135** · units: **5690** · NEEDS_REVISION: 5885 · REJECTED: 1990 · VERIFIED: 3260
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,12 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L7-N2899-positive-20261225T163636Z) | [allenai/OLMo-2-0425-1B L7/N2899+](allenai--OLMo-2-0425-1B-L7-N2899-positive) | review | REJECTED | 0.39 | General rule: this pole is a retrospective high-surprisal subword/name detector. It fires when a... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L9-N6754-positive-20261225T162614Z) | [allenai/OLMo-2-0425-1B L9/N6754+](allenai--OLMo-2-0425-1B-L9-N6754-positive) | review | NEEDS_REVISION | 0.70 | Retrospective, sparse publication/update-metadata detector: it peaks above threshold on... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L10-N7769-positive-20261225T160638Z) | [allenai/OLMo-2-0425-1B L10/N7769+](allenai--OLMo-2-0425-1B-L10-N7769-positive) | review | VERIFIED | 0.75 | This sparse retrospective pole is a lexically constrained clause/result-closure detector rather... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L10-N7769-positive-20261225T155328Z) | [allenai/OLMo-2-0425-1B L10/N7769+](allenai--OLMo-2-0425-1B-L10-N7769-positive) | review | NEEDS_REVISION | 0.68 | This sparse English-prose pole is retrospective and integrates the preceding clause to mark a... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L9-N6754-positive-20261225T153037Z) | [allenai/OLMo-2-0425-1B L9/N6754+](allenai--OLMo-2-0425-1B-L9-N6754-positive) | review | NEEDS_REVISION | 0.65 | Retrospective sparse detector of dateline/format-memory patterns: it fires on (i) English... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L8-N7467-positive-20261225T150826Z) | [allenai/OLMo-2-0425-1B L8/N7467+](allenai--OLMo-2-0425-1B-L8-N7467-positive) | review | VERIFIED | 0.88 | The unit is a weak context-sensitive detector for unbounded increase or exceptional elaboration:... |
 | [2026-12-25](allenai--OLMo-2-0425-1B-L7-N2899-positive-20261225T150003Z) | [allenai/OLMo-2-0425-1B L7/N2899+](allenai--OLMo-2-0425-1B-L7-N2899-positive) | review | NEEDS_REVISION | 0.71 | Retrospective detector of a high-surprisal subword piece inside a low-frequency or... |
 | [2026-12-25](allenai--OLMo-2-0425-1B-L3-N7415-positive-20261225T134343Z) | [allenai/OLMo-2-0425-1B L3/N7415+](allenai--OLMo-2-0425-1B-L3-N7415-positive) | review | REJECTED | 0.56 | General rule: this unit is a broad, mostly weak retrospective detector of non-initial subword or... |
 | [2026-12-25](allenai--OLMo-2-0425-1B-L3-N7415-positive-20261225T125651Z) | [allenai/OLMo-2-0425-1B L3/N7415+](allenai--OLMo-2-0425-1B-L3-N7415-positive) | review | NEEDS_REVISION | 0.72 | General rule: this pole fires on conspicuous split-token continuations inside rare or... |
