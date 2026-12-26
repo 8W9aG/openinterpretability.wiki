@@ -2,14 +2,16 @@
 
 [← wiki home](Home)
 
-**Latest status:** NEEDS_REVISION (2026-12-26)
+**Latest status:** VERIFIED (2026-12-26)
 
-> This retrospective pole fires on a compact supplementary-pointer construction: an attachment or attached file/document presented as the source of following content (`See attachment for`, `the attached file for`, `the attached document for`), an appendix explicitly located `at the end` that `lists ...`, or the literal `.images` token in an imageshack-style URL leading to an image scan. Bare attachment/appendix mentions, appendix content without the compact `at the end lists` frame, long paragraphs merely containing appendix/diagram/list references, top-of-page locatives, ordinary URLs, synthetic replacement-character runs, dense short corruption, and clean non-Latin text stay below; the many corrupted-script peaks in the top examples are residual byte-fallback token-identity outliers rather than evidence for a general corruption detector.
+> Retrospective fragment-completion detector: it fires when the current token is a rare non-initial subword fragment embedded in a longer word, name, URL or identifier that continues immediately — especially a replacement/virama fragment inside non-Latin text (Tamil, Bengali, Chinese and Thai cases; some Devanagari/Georgian fragments stay below), the ' GN' of GNUnet, '.images' in an imageshack hostname, or '_nav' only inside the long compound allclasses_navbar_top. It stays below on long ordinary prose (competing word-initial tokens peak at ≤0.08), isolated or pure U+FFFD runs, clean non-Latin prose, ordinary words and short identifiers such as menu_navbar_top and allclassesnavbar, and bare attachment/appendix mentions. One exception fires weakly: compact appendix/attachment pointer frames with 'appendix at the end/back contains/lists' or 'See attachment for'.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-26 13:48 | [20261226T134850Z](allenai--OLMo-2-0425-1B-L6-N5929-positive-20261226T134850Z), revises [20261226T023323Z](allenai--OLMo-2-0425-1B-L6-N5929-positive-20261226T023323Z) | review | VERIFIED | 0.85 | 0.13 | Retrospective fragment-completion detector: it fires when the current token is a rare... |
+| 2026-12-26 11:02 | [20261226T110227Z](allenai--OLMo-2-0425-1B-L6-N5929-positive-20261226T110227Z), revises [20261226T023323Z](allenai--OLMo-2-0425-1B-L6-N5929-positive-20261226T023323Z) | review | VERIFIED | 0.89 | 0.13 | Retrospective fragment-completion detector: it fires when the current token is a rare... |
 | 2026-12-26 02:33 | [20261226T023323Z](allenai--OLMo-2-0425-1B-L6-N5929-positive-20261226T023323Z), revises [20261226T015719Z](allenai--OLMo-2-0425-1B-L6-N5929-positive-20261226T015719Z) | review | NEEDS_REVISION | 0.65 | 0.13 | This retrospective pole fires on a compact supplementary-pointer construction: an... |
 | 2026-12-26 01:57 | [20261226T015719Z](allenai--OLMo-2-0425-1B-L6-N5929-positive-20261226T015719Z) | review | REJECTED | 0.57 | 0.13 | This retrospective pole fires on deictic document-content signposting: English... |
 
