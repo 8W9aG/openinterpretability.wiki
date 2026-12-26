@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-12-25)
+**Latest status:** VERIFIED (2026-12-26)
 
 > Retrospectively, this pole fires at a boundary where a completed structured or heavy unit is about to be followed by its next item or continuation: a lexical main-clause subject before 'will then' (pronoun or conditional 'will then' only weak, at or below the line), the Latin family suffix '-aceae' on its final 'ae', and code/HTML structure boundaries such as tab or indent before the closing ');' of a multiline array or before a '///' doc comment after a closed method, or the newline/'><' junction between repeated linked list items. It also has a weak offshoot band (0.25–0.40) that crosses the line on some corpus items — a duration or elapsed-time clause immediately followed by 'later' with a singular lexical subject, a comma closing a heavy technical subject or appositive in dense technical prose, a numeral- or date-adjacent citation ' by', a newline after a completed list entry, isolated CJK noun suffixes/measures (上, 度, 縣, a final digit) — while it stays below line on pronoun 'will then', conditional 'will then', 'later' after a comma or with plural or immediate subjects, short personal-name appositive commas, plain unlinked or inline HTML lists, bare indentation with no preceding closed block, ordinary two-item coordinations and short noun lists, short CJK prose, and long plain narrative prose, which shows only ordinary noun/comma/conjunction peaks weakly (0.03–0.18).
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-26 22:14 | [20261226T221413Z](Qwen--Qwen2.5-3B-L4-N2553-negative-20261226T221413Z), revises [20261224T203250Z](Qwen--Qwen2.5-3B-L4-N2553-negative-20261224T203250Z) | review | VERIFIED | 0.88 | 0.13 | Retrospectively, this pole fires at a boundary where a completed structured or heavy... |
 | 2026-12-25 00:37 | [20261225T003711Z](Qwen--Qwen2.5-3B-L4-N2553-negative-20261225T003711Z), revises [20261224T203250Z](Qwen--Qwen2.5-3B-L4-N2553-negative-20261224T203250Z) | review | VERIFIED | 0.85 | 0.13 | Retrospectively, this pole fires at a boundary where a completed structured or heavy... |
 | 2026-12-24 20:32 | [20261224T203250Z](Qwen--Qwen2.5-3B-L4-N2553-negative-20261224T203250Z), revises [20261224T133953Z](Qwen--Qwen2.5-3B-L4-N2553-negative-20261224T133953Z) | review | NEEDS_REVISION | 0.72 | 0.13 | Retrospectively, this pole fires at a structured phrase or clause boundary: the final... |
 | 2026-12-24 13:39 | [20261224T133953Z](Qwen--Qwen2.5-3B-L4-N2553-negative-20261224T133953Z) | review | REJECTED | 0.54 | 0.13 | Retrospectively, this pole fires at a boundary where a completed structured or... |

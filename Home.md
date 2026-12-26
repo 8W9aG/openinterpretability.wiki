@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **11260** · units: **5748** · NEEDS_REVISION: 5935 · REJECTED: 2007 · VERIFIED: 3318
+Experiments: **11265** · units: **5749** · NEEDS_REVISION: 5937 · REJECTED: 2007 · VERIFIED: 3321
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,11 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L12-N7848-positive-20261226T225538Z) | [allenai/OLMo-2-0425-1B L12/N7848+](allenai--OLMo-2-0425-1B-L12-N7848-positive) | review | NEEDS_REVISION | 0.60 | Retrospective, English-only detector of macro public-information/service domain labels—health,... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L12-N7848-positive-20261226T222747Z) | [allenai/OLMo-2-0425-1B L12/N7848+](allenai--OLMo-2-0425-1B-L12-N7848-positive) | review | VERIFIED | 0.88 | Retrospective, English-only detector of macro public-information/service domain labels—health,... |
+| [2026-12-26](Qwen--Qwen2.5-3B-L4-N2553-negative-20261226T221413Z) | [Qwen/Qwen2.5-3B L4/N2553−](Qwen--Qwen2.5-3B-L4-N2553-negative) | review | VERIFIED | 0.88 | Retrospectively, this pole fires at a boundary where a completed structured or heavy unit is... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L11-N4754-positive-20261226T214518Z) | [allenai/OLMo-2-0425-1B L11/N4754+](allenai--OLMo-2-0425-1B-L11-N4754-positive) | review | VERIFIED | 0.70 | General rule: retrospectively and across the whole span, this pole fires on encyclopedic or... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L10-N7-positive-20261226T214139Z) | [allenai/OLMo-2-0425-1B L10/N7+](allenai--OLMo-2-0425-1B-L10-N7-positive) | review | NEEDS_REVISION | 0.64 | Retrospective detector of a token that completes a designation, mention or formal closure after... |
 | [2026-12-26](allenai--OLMo-2-0425-1B-L11-N4754-positive-20261226T212906Z) | [allenai/OLMo-2-0425-1B L11/N4754+](allenai--OLMo-2-0425-1B-L11-N4754-positive) | review | VERIFIED | 0.85 | General rule: retrospectively and across the whole span, this pole fires on encyclopedic or... |
 | [2026-12-26](allenai--OLMo-2-0425-1B-L10-N7-positive-20261226T211435Z) | [allenai/OLMo-2-0425-1B L10/N7+](allenai--OLMo-2-0425-1B-L10-N7-positive) | review | NEEDS_REVISION | 0.72 | Broad retrospective detector of locally novel symbolic/information-bearing tokens: it fires... |
 | [2026-12-26](allenai--OLMo-2-0425-1B-L9-N1417-positive-20261226T211313Z) | [allenai/OLMo-2-0425-1B L9/N1417+](allenai--OLMo-2-0425-1B-L9-N1417-positive) | review | VERIFIED | 0.86 | This is a broad retrospective neuron pole: it is weakly active on ordinary punctuation/function... |
