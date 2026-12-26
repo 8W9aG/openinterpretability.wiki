@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **11174** · units: **5710** · NEEDS_REVISION: 5903 · REJECTED: 1992 · VERIFIED: 3279
+Experiments: **11183** · units: **5713** · NEEDS_REVISION: 5907 · REJECTED: 1994 · VERIFIED: 3282
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,15 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L1-N1241-positive-20261226T021237Z) | [allenai/OLMo-2-0425-1B L1/N1241+](allenai--OLMo-2-0425-1B-L1-N1241-positive) | review | NEEDS_REVISION | 0.70 | Retrospective, sparse detector for a specific family of marked name-like or foreign word pieces... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L6-N5929-positive-20261226T015719Z) | [allenai/OLMo-2-0425-1B L6/N5929+](allenai--OLMo-2-0425-1B-L6-N5929-positive) | review | REJECTED | 0.57 | This retrospective pole fires on deictic document-content signposting: English sentences that... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L3-N4957-positive-20261226T012309Z) | [allenai/OLMo-2-0425-1B L3/N4957+](allenai--OLMo-2-0425-1B-L3-N4957-positive) | review | VERIFIED | 0.94 | This is a retrospective rare-tokenization detector with two linked faces: it is active on... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L5-N7381-positive-20261226T011713Z) | [allenai/OLMo-2-0425-1B L5/N7381+](allenai--OLMo-2-0425-1B-L5-N7381-positive) | review | VERIFIED | 0.85 | General rule: this pole fires retrospectively once the text has already expressed a physical... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L4-N7449-positive-20261226T010405Z) | [allenai/OLMo-2-0425-1B L4/N7449+](allenai--OLMo-2-0425-1B-L4-N7449-positive) | review | NEEDS_REVISION | 0.82 | This is a retrospective detector for a compact English youth-development, child-schooling or... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L5-N7381-positive-20261226T004427Z) | [allenai/OLMo-2-0425-1B L5/N7381+](allenai--OLMo-2-0425-1B-L5-N7381-positive) | review | NEEDS_REVISION | 0.80 | The pole fires retrospectively on English descriptions of physical fastening, attaching, or... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L4-N7449-positive-20261226T001419Z) | [allenai/OLMo-2-0425-1B L4/N7449+](allenai--OLMo-2-0425-1B-L4-N7449-positive) | review | NEEDS_REVISION | 0.91 | The pole is a sparse, retrospective detector for a child-development or child-schooling category... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L3-N4957-positive-20261225T234857Z) | [allenai/OLMo-2-0425-1B L3/N4957+](allenai--OLMo-2-0425-1B-L3-N4957-positive) | review | VERIFIED | 0.74 | This is a retrospective rare-tokenization detector with two linked faces: it is active on... |
+| [2026-12-25](allenai--OLMo-2-0425-1B-L1-N1241-positive-20261225T233550Z) | [allenai/OLMo-2-0425-1B L1/N1241+](allenai--OLMo-2-0425-1B-L1-N1241-positive) | review | REJECTED | 0.57 | Retrospective detector for moderately uncommon, marked English lexical pieces used in narrative... |
 | [2026-12-25](allenai--OLMo-2-0425-1B-L2-N2751-positive-20261225T233340Z) | [allenai/OLMo-2-0425-1B L2/N2751+](allenai--OLMo-2-0425-1B-L2-N2751-positive) | review | VERIFIED | 0.75 | Retrospective, very sparse fragment detector: it peaks on particular word-internal or... |
 | [2026-12-25](allenai--OLMo-2-0425-1B-L3-N4957-positive-20261225T232835Z) | [allenai/OLMo-2-0425-1B L3/N4957+](allenai--OLMo-2-0425-1B-L3-N4957-positive) | review | NEEDS_REVISION | 0.75 | This is a retrospective detector for high-specificity technical/domain noun pieces and code... |
 | [2026-12-25](Qwen--Qwen2.5-0.5B-L1-Sf558c7c5be1c-20261225T232513Z) | [Qwen/Qwen2.5-0.5B L1/Sf558c7c5be1c](Qwen--Qwen2.5-0.5B-L1-Sf558c7c5be1c) | review | VERIFIED | 0.93 | Fires on a fixed set of word forms, whatever their sense or topic: hide/hiding/hidden/hid (also... |
