@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **11183** · units: **5713** · NEEDS_REVISION: 5907 · REJECTED: 1994 · VERIFIED: 3282
+Experiments: **11191** · units: **5716** · NEEDS_REVISION: 5909 · REJECTED: 1994 · VERIFIED: 3288
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,14 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-26](EleutherAI--pythia-70m-L3-N736-positive-20261226T051655Z) | [EleutherAI/pythia-70m L3/N736+](EleutherAI--pythia-70m-L3-N736-positive) | review | VERIFIED (self-reviewed) | 1.00 | Retrospective broad modal and infinitival auxiliary pole: it fires strongly on a modal auxiliary... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L8-N5767-positive-20261226T035252Z) | [allenai/OLMo-2-0425-1B L8/N5767+](allenai--OLMo-2-0425-1B-L8-N5767-positive) | review | VERIFIED | 0.82 | Retrospectively, the pole has two jobs. Its main job fires on a central event in which solid... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L5-N7381-positive-20261226T034129Z) | [allenai/OLMo-2-0425-1B L5/N7381+](allenai--OLMo-2-0425-1B-L5-N7381-positive) | review | VERIFIED | 0.95 | General rule: this pole fires retrospectively once the text has already expressed a physical... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L7-N4648-positive-20261226T033741Z) | [allenai/OLMo-2-0425-1B L7/N4648+](allenai--OLMo-2-0425-1B-L7-N4648-positive) | review | VERIFIED | 0.86 | This is a sparse retrospective detector for an explicit derivation, inheritance, dependency, or... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L3-N7415-positive-20261226T033052Z) | [allenai/OLMo-2-0425-1B L3/N7415+](allenai--OLMo-2-0425-1B-L3-N7415-positive) | review | VERIFIED | 0.86 | General rule: this is a retrospective rare-word/tokenizer-boundary detector. At the 0.25×max... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L7-N4648-positive-20261226T032239Z) | [allenai/OLMo-2-0425-1B L7/N4648+](allenai--OLMo-2-0425-1B-L7-N4648-positive) | review | VERIFIED | 0.75 | This is a sparse retrospective detector for an explicit derivation, inheritance, dependency, or... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L4-N7449-positive-20261226T024941Z) | [allenai/OLMo-2-0425-1B L4/N7449+](allenai--OLMo-2-0425-1B-L4-N7449-positive) | review | NEEDS_REVISION | 0.73 | Retrospective, sparse phrase/lexeme detector for a dependent child or school-age learner in a... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L6-N5929-positive-20261226T023323Z) | [allenai/OLMo-2-0425-1B L6/N5929+](allenai--OLMo-2-0425-1B-L6-N5929-positive) | review | NEEDS_REVISION | 0.65 | This retrospective pole fires on a compact supplementary-pointer construction: an attachment or... |
 | [2026-12-26](allenai--OLMo-2-0425-1B-L1-N1241-positive-20261226T021237Z) | [allenai/OLMo-2-0425-1B L1/N1241+](allenai--OLMo-2-0425-1B-L1-N1241-positive) | review | NEEDS_REVISION | 0.70 | Retrospective, sparse detector for a specific family of marked name-like or foreign word pieces... |
 | [2026-12-26](allenai--OLMo-2-0425-1B-L6-N5929-positive-20261226T015719Z) | [allenai/OLMo-2-0425-1B L6/N5929+](allenai--OLMo-2-0425-1B-L6-N5929-positive) | review | REJECTED | 0.57 | This retrospective pole fires on deictic document-content signposting: English sentences that... |
 | [2026-12-26](allenai--OLMo-2-0425-1B-L3-N4957-positive-20261226T012309Z) | [allenai/OLMo-2-0425-1B L3/N4957+](allenai--OLMo-2-0425-1B-L3-N4957-positive) | review | VERIFIED | 0.94 | This is a retrospective rare-tokenization detector with two linked faces: it is active on... |

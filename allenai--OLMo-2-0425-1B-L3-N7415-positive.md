@@ -2,7 +2,7 @@
 
 [← wiki home](Home)
 
-**Latest status:** VERIFIED (2026-12-25)
+**Latest status:** VERIFIED (2026-12-26)
 
 > General rule: this is a retrospective rare-word/tokenizer-boundary detector. At the 0.25×max line it fires on rare non-initial subword or byte-fallback pieces in foreign-script or technical words, and only weakly there: 'qu' in Paquillo, 'iv' in Pivoxa, 'ın' after sat-, 'ap' in unhyphenated periapical, 'і' inside long Ukrainian words such as спілкування and міждисциплінарних, Cyrillic 'ан' in планетарную or накопителю, Greek accented split vowels like 'έ' in πέρας/πέθανε and 'α' in Παχειά, damaged-script pieces including 'ा�' and dense U+FFFD replacement runs in Korean, the hyphen piece '-Clause' in code-comment licence headers or explicit 'licensed/released under BSD-n-Clause' wording, and PROCUREMENT only inside a long all-caps liability formula. It stays below the line on the same fragments in common words (Roquillo, peri-apical, Aquilino, apical, the quick brown fox), on short fluent Ukrainian 'і' or 'Ми йшли', on Greek word-initial 'έφυγε'/'άνοιξε' and ordinary Greek prose, on sparse single U+FFFD in ordinary Korean/Bangla, ordinary Hindi matras at 0.24, isolated PIOTR/pivoxa15, plain lowercase procurement or all-caps PROCUREMENT outside the disclaimer, loose BSD-4-Clause mentions, the formal 'Whilst ... realised' rhetorical sentence, and long plain English prose. Borderline exceptions I call active when they reach the line: list-like strings with several triggers, dense corrupted Korean, long Ukrainian compounds, Greek πέρας/πέθανε/Παχειά, 'ा�' in damaged Hindi, and long disclaimer PROCUREMENT at 0.26.
 
@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-26 03:30 | [20261226T033052Z](allenai--OLMo-2-0425-1B-L3-N7415-positive-20261226T033052Z), revises [20261225T225654Z](allenai--OLMo-2-0425-1B-L3-N7415-positive-20261225T225654Z) | review | VERIFIED | 0.86 | 0.13 | General rule: this is a retrospective rare-word/tokenizer-boundary detector. At the... |
 | 2026-12-25 23:08 | [20261225T230825Z](allenai--OLMo-2-0425-1B-L3-N7415-positive-20261225T230825Z), revises [20261225T225654Z](allenai--OLMo-2-0425-1B-L3-N7415-positive-20261225T225654Z) | review | VERIFIED | 0.81 | 0.13 | General rule: this is a retrospective rare-word/tokenizer-boundary detector. At the... |
 | 2026-12-25 22:56 | [20261225T225654Z](allenai--OLMo-2-0425-1B-L3-N7415-positive-20261225T225654Z), revises [20261225T134343Z](allenai--OLMo-2-0425-1B-L3-N7415-positive-20261225T134343Z) | review | NEEDS_REVISION | 0.66 | 0.13 | General rule: this pole is a narrow retrospective detector of non-initial subword or... |
 | 2026-12-25 21:13 | [20261225T211310Z](allenai--OLMo-2-0425-1B-L3-N7415-positive-20261225T211310Z), revises [20261225T134343Z](allenai--OLMo-2-0425-1B-L3-N7415-positive-20261225T134343Z) | review | VERIFIED | 0.72 | 0.13 | General rule: this pole is a narrow retrospective detector of non-initial subword or... |

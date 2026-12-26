@@ -10,6 +10,7 @@
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-26 03:41 | [20261226T034129Z](allenai--OLMo-2-0425-1B-L5-N7381-positive-20261226T034129Z), revises [20261226T004427Z](allenai--OLMo-2-0425-1B-L5-N7381-positive-20261226T004427Z) | review | VERIFIED | 0.95 | 0.13 | General rule: this pole fires retrospectively once the text has already expressed a... |
 | 2026-12-26 01:17 | [20261226T011713Z](allenai--OLMo-2-0425-1B-L5-N7381-positive-20261226T011713Z), revises [20261226T004427Z](allenai--OLMo-2-0425-1B-L5-N7381-positive-20261226T004427Z) | review | VERIFIED | 0.85 | 0.13 | General rule: this pole fires retrospectively once the text has already expressed a... |
 | 2026-12-26 00:44 | [20261226T004427Z](allenai--OLMo-2-0425-1B-L5-N7381-positive-20261226T004427Z) | review | NEEDS_REVISION | 0.80 | 0.13 | The pole fires retrospectively on English descriptions of physical fastening,... |
 
