@@ -4,12 +4,13 @@
 
 **Latest status:** NEEDS_REVISION (2026-12-26)
 
-> Retrospective tokenizer-fragmentation detector for non-Latin and rare split subwords: the general rule is that the pole fires when the current token is a byte-fallback '�' or a low-frequency word-internal split inside non-Latin running text or a rare technical/compound word. It is broad across substantial Hindi, Japanese, Korean, Chinese, Russian, Hebrew, Vietnamese, Tamil, and Thai passages, and it can cross weakly in long plain prose when a rare multisyllabic word splits (for example English ' months' and Indonesian 'ad'); it stays quiet on ordinary well-tokenized Latin-script prose, simple code and lists, some short clean Greek or Arabic passages, and short fragmentary non-Latin snippets whose only trigger is a stray '�' without enough running non-Latin context.
+> Broad retrospective detector of rare or word-internal subword material: it is active across most ordinary non-Latin running text (Japanese, Hindi, Korean, Russian, Greek, Thai, Hebrew, undiacritized Arabic, and often Chinese/Tamil) and on European text containing a low-frequency split (German compounds, French expériences, drug names infliximab/mycophenolate), with the strongest peaks on a cluster of byte-fallback '�' and rare pieces or on a single rare split such as Japanese よ in による. It stays below the line on long well-tokenized English prose, code, lists, Vietnamese and diacritized Arabic, and on short non-Latin passages whose pieces are mostly frequent except for one isolated '�' or one common split (the quiet Korean, Chinese, Russian and Tamil borderline examples); Chinese, Tamil and undiacritized Arabic often sit just below or just above the line, so their concrete rare tokens decide activation.
 
 ## Experiment history
 
 | Date | Experiment | Kind | Status | Balanced acc. | Protocol | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-26 19:59 | [20261226T195926Z](allenai--OLMo-2-0425-1B-L6-N692-positive-20261226T195926Z), revises [20261226T192427Z](allenai--OLMo-2-0425-1B-L6-N692-positive-20261226T192427Z) | review | NEEDS_REVISION | 0.68 | 0.13 | Broad retrospective detector of rare or word-internal subword material: it is active... |
 | 2026-12-26 19:24 | [20261226T192427Z](allenai--OLMo-2-0425-1B-L6-N692-positive-20261226T192427Z), revises [20261226T191049Z](allenai--OLMo-2-0425-1B-L6-N692-positive-20261226T191049Z) | review | NEEDS_REVISION | 0.63 | 0.13 | Retrospective tokenizer-fragmentation detector for non-Latin and rare split subwords:... |
 | 2026-12-26 19:10 | [20261226T191049Z](allenai--OLMo-2-0425-1B-L6-N692-positive-20261226T191049Z) | review | NEEDS_REVISION | 0.62 | 0.13 | Retrospective tokenizer-fragment detector: it fires on non-Latin-script text and on... |
 

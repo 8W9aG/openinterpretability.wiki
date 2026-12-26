@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **11250** · units: **5744** · NEEDS_REVISION: 5931 · REJECTED: 2004 · VERIFIED: 3315
+Experiments: **11255** · units: **5746** · NEEDS_REVISION: 5933 · REJECTED: 2006 · VERIFIED: 3316
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,11 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L9-N1417-positive-20261226T201757Z) | [allenai/OLMo-2-0425-1B L9/N1417+](allenai--OLMo-2-0425-1B-L9-N1417-positive) | review | VERIFIED | 0.85 | This is a broad retrospective neuron pole: it is weakly active on ordinary punctuation/function... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L7-N6350-positive-20261226T200158Z) | [allenai/OLMo-2-0425-1B L7/N6350+](allenai--OLMo-2-0425-1B-L7-N6350-positive) | review | REJECTED | 0.50 | This is a retrospective specialist-term introduction detector: it peaks on a rare domain... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L6-N692-positive-20261226T195926Z) | [allenai/OLMo-2-0425-1B L6/N692+](allenai--OLMo-2-0425-1B-L6-N692-positive) | review | NEEDS_REVISION | 0.68 | Broad retrospective detector of rare or word-internal subword material: it is active across most... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L3-N196-positive-20261226T194727Z) | [allenai/OLMo-2-0425-1B L3/N196+](allenai--OLMo-2-0425-1B-L3-N196-positive) | review | NEEDS_REVISION | 0.83 | Retrospective detector of a small set of exact continuation/elaboration subword tokens in... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L8-N17-positive-20261226T194623Z) | [allenai/OLMo-2-0425-1B L8/N17+](allenai--OLMo-2-0425-1B-L8-N17-positive) | review | REJECTED | 0.45 | Broad retrospective rare-lexical/fragment accumulator: N17+ is weakly active (about 0.25–0.4 ×... |
 | [2026-12-26](allenai--OLMo-2-0425-1B-L7-N6350-positive-20261226T193709Z) | [allenai/OLMo-2-0425-1B L7/N6350+](allenai--OLMo-2-0425-1B-L7-N6350-positive) | review | REJECTED | 0.55 | A retrospective topical-noun confirmation detector: it fires when a common or domain topic noun... |
 | [2026-12-26](allenai--OLMo-2-0425-1B-L5-N3295-positive-20261226T193120Z) | [allenai/OLMo-2-0425-1B L5/N3295+](allenai--OLMo-2-0425-1B-L5-N3295-positive) | review | NEEDS_REVISION | 0.66 | General rule: this is a retrospective rare-tokenizer-piece detector—any window containing an... |
 | [2026-12-26](allenai--OLMo-2-0425-1B-L6-N692-positive-20261226T192427Z) | [allenai/OLMo-2-0425-1B L6/N692+](allenai--OLMo-2-0425-1B-L6-N692-positive) | review | NEEDS_REVISION | 0.63 | Retrospective tokenizer-fragmentation detector for non-Latin and rare split subwords: the... |
