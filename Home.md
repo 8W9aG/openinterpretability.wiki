@@ -4,7 +4,7 @@ Every completed Open Interpretability experiment, newest first. Pages are writte
 
 The protocol is in [docs/PROTOCOL.md](https://github.com/8W9aG/openinterpretability/blob/main/docs/PROTOCOL.md).
 
-Experiments: **11255** · units: **5746** · NEEDS_REVISION: 5933 · REJECTED: 2006 · VERIFIED: 3316
+Experiments: **11260** · units: **5748** · NEEDS_REVISION: 5935 · REJECTED: 2007 · VERIFIED: 3318
 ## Scans that stopped on units with no experiment
 
 These attempts tested no hypothesis, so they give no verdict. Each unit below has no experiment on this pole, so it has no index of its own.
@@ -289,6 +289,11 @@ These attempts tested no hypothesis, so they give no verdict. Each unit below ha
 
 | Date | Unit | Kind | Status | Balanced acc. | Hypothesis |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L11-N4754-positive-20261226T212906Z) | [allenai/OLMo-2-0425-1B L11/N4754+](allenai--OLMo-2-0425-1B-L11-N4754-positive) | review | VERIFIED | 0.85 | General rule: retrospectively and across the whole span, this pole fires on encyclopedic or... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L10-N7-positive-20261226T211435Z) | [allenai/OLMo-2-0425-1B L10/N7+](allenai--OLMo-2-0425-1B-L10-N7-positive) | review | NEEDS_REVISION | 0.72 | Broad retrospective detector of locally novel symbolic/information-bearing tokens: it fires... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L9-N1417-positive-20261226T211313Z) | [allenai/OLMo-2-0425-1B L9/N1417+](allenai--OLMo-2-0425-1B-L9-N1417-positive) | review | VERIFIED | 0.86 | This is a broad retrospective neuron pole: it is weakly active on ordinary punctuation/function... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L7-N6350-positive-20261226T210318Z) | [allenai/OLMo-2-0425-1B L7/N6350+](allenai--OLMo-2-0425-1B-L7-N6350-positive) | review | REJECTED | 0.50 | Retrospective, very sparse memorized-corpus phrase-completion detector: it fires only when an... |
+| [2026-12-26](allenai--OLMo-2-0425-1B-L10-N7-positive-20261226T204129Z) | [allenai/OLMo-2-0425-1B L10/N7+](allenai--OLMo-2-0425-1B-L10-N7-positive) | review | NEEDS_REVISION | 0.67 | Retrospective detector of a token at the end of an information-dense specialized span: it fires... |
 | [2026-12-26](allenai--OLMo-2-0425-1B-L9-N1417-positive-20261226T201757Z) | [allenai/OLMo-2-0425-1B L9/N1417+](allenai--OLMo-2-0425-1B-L9-N1417-positive) | review | VERIFIED | 0.85 | This is a broad retrospective neuron pole: it is weakly active on ordinary punctuation/function... |
 | [2026-12-26](allenai--OLMo-2-0425-1B-L7-N6350-positive-20261226T200158Z) | [allenai/OLMo-2-0425-1B L7/N6350+](allenai--OLMo-2-0425-1B-L7-N6350-positive) | review | REJECTED | 0.50 | This is a retrospective specialist-term introduction detector: it peaks on a rare domain... |
 | [2026-12-26](allenai--OLMo-2-0425-1B-L6-N692-positive-20261226T195926Z) | [allenai/OLMo-2-0425-1B L6/N692+](allenai--OLMo-2-0425-1B-L6-N692-positive) | review | NEEDS_REVISION | 0.68 | Broad retrospective detector of rare or word-internal subword material: it is active across most... |
